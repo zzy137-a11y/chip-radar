@@ -48,7 +48,7 @@
     },
     {
       "name": "摩尔线程",
-      "url": "https://www.mthreads.com/jobs",
+      "url": "https://mthreads.zhiye.com/campus/jobs",
       "kind": "官网"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "name": "芯海科技",
-      "url": "https://chipsea.zhiye.com/jobs",
+      "url": "https://chipsea.zhiye.com/intern/jobs",
       "kind": "官网"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "name": "汇顶科技",
-      "url": "https://www.goodix.com/zh/about_goodix/careers",
+      "url": "https://www.goodix.com/zh/about_goodix/careers/campus/jobs",
       "kind": "官网"
     },
     {
@@ -108,7 +108,7 @@
     },
     {
       "name": "元始智能",
-      "url": "https://www.rwkvos.com/careers/job?id=110",
+      "url": "https://www.rwkvos.com/careers",
       "kind": "官网"
     },
     {
@@ -148,7 +148,7 @@
     },
     {
       "name": "奕斯伟",
-      "url": "https://eswin.zhiye.com/campusXpfa",
+      "url": "https://eswin.zhiye.com/intern",
       "kind": "官网"
     },
     {
@@ -184,6 +184,26 @@
     {
       "name": "高通",
       "url": "https://careers.qualcomm.com/careers?query=Intern&location=Shenzhen",
+      "kind": "官网"
+    },
+    {
+      "name": "量旋科技",
+      "url": "https://spinq.zhiye.com/intern/detail?jobAdId=159668fc-835b-44bd-b35a-63432942264e",
+      "kind": "官网"
+    },
+    {
+      "name": "安克创新",
+      "url": "https://anker-in.jobs.feishu.cn/campushirecn/position?keywords=%E8%8A%AF%E7%89%87",
+      "kind": "官网"
+    },
+    {
+      "name": "小米集团",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position?keywords=%E8%8A%AF%E7%89%87",
+      "kind": "官网"
+    },
+    {
+      "name": "经纬恒润",
+      "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/job/f336a4d6-36cc-4176-9710-4ec19bb3a44c",
       "kind": "官网"
     },
     {
@@ -223,6 +243,16 @@
     {
       "name": "昕原半导体（招聘检索）",
       "url": "https://gdc.stu.edu.cn/Job/27115",
+      "kind": "平台"
+    },
+    {
+      "name": "锦鲤求职 · 深圳电子硬件实习",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shixi/dianzi-yingjiankaifa/",
+      "kind": "平台"
+    },
+    {
+      "name": "锦鲤求职 · 深圳数字前端第 2 页",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shuziqianduanshejishi/p2.html",
       "kind": "平台"
     }
   ],
@@ -269,7 +299,18 @@
     "SoC Design Engineer"
   ],
   "release": {
-    "version": "Cloud 2.1",
-    "summary": "收起来源目录并移除看板采集统计。增加 14 个企业官网及 BOSS 直聘、猎聘、实习僧、牛客公开搜索。新增 40 个岗位关键词，按职位地点核对深圳实习。"
-  }
+    "version": "Cloud 2.2",
+    "summary": "逐项复测原 41 个入口，修正招聘页和动态详情解析，补充官网核验与深圳实习线索。日期注明具体来源，卡片仅保留公司名和方向。"
+  },
+  "details": [
+    {
+      "company": "小米集团",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7687577932026186011/detail"
+    },
+    {
+      "company": "安克创新",
+      "url": "https://anker-in.jobs.feishu.cn/campushirecn/position/7699688019418253595/detail"
+    }
+  ],
+  "public_postings": []
 }
