@@ -13,7 +13,10 @@
     "深圳 芯片设计 实习 site:career.huawei.com",
     "深圳 数字芯片 实习 site:zhiye.com",
     "深圳 数字IC设计 实习生 site:liepin.com",
-    "深圳 SoC ASIC 实习 site:jobs.feishu.cn"
+    "深圳 SoC ASIC 实习 site:jobs.feishu.cn",
+    "上海 数字IC设计 RTL 实习生",
+    "上海 SoC ASIC 实习生 site:jobs.bytedance.com",
+    "Shanghai ASIC Design Intern site:myworkdayjobs.com"
   ],
   "sources": [
     {
@@ -254,6 +257,21 @@
       "name": "锦鲤求职 · 深圳数字前端第 2 页",
       "url": "https://jinliqiuzhi.com/jobs/shenzhen/shuziqianduanshejishi/p2.html",
       "kind": "平台"
+    },
+    {
+      "name": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+      "kind": "官网"
+    },
+    {
+      "name": "Cadence",
+      "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+      "kind": "官网"
+    },
+    {
+      "name": "Marvell",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+      "kind": "官网"
     }
   ],
   "keywords": [
@@ -299,8 +317,8 @@
     "SoC Design Engineer"
   ],
   "release": {
-    "version": "Cloud 2.2",
-    "summary": "逐项复测原 41 个入口，修正招聘页和动态详情解析，补充官网核验与深圳实习线索。日期注明具体来源，卡片仅保留公司名和方向。"
+    "version": "Cloud 3.0",
+    "summary": "增加深圳与上海 Base 地点筛选，精简四项筛选，补充芯片企业官网职位和 Windows 本地 BOSS 采集入口。"
   },
   "details": [
     {
@@ -310,6 +328,34 @@
     {
       "company": "安克创新",
       "url": "https://anker-in.jobs.feishu.cn/campushirecn/position/7699688019418253595/detail"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Design-Verification-Intern---2027_JR2031097"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Design-and-Verification-Intern--SOC---2027_JR2024860"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Physical-Design-Intern---2027_JR2023914"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Engineering-Intern--Networking-Chip-Design---2027_JR2023920-1"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/SOC-Design-Team-Methodology-Intern---2027_JR2024861"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-TOP-Floorplan-Intern--2027_JR2027469"
     }
   ],
   "public_postings": []

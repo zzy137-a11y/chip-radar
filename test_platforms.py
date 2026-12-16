@@ -18,10 +18,10 @@ class PlatformTests(unittest.TestCase):
         self.assertEqual((j['company'],j['published'],j['deadline']),('甲公司','','2026-12-31'))
 
     def test_liepin_city(self):
-        for city in ['上海','深圳']:
+        for city in ['上海','深圳','北京']:
             page=t.Page(f'<title>【{city} 数字IC设计工程师（实习生）招聘】-深圳市甲公司{city}招聘信息-猎聘</title><p>90天前更新</p>')
             items=t.parse_jobs(page,'https://www.liepin.com/job/123.shtml','平台')
-            self.assertEqual(bool(items),city=='深圳')
+            self.assertEqual(bool(items),city in ('上海','深圳'))
 
     def test_boss(self):
         url='https://www.zhipin.com/web/geek/jobs'

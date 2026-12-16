@@ -14,7 +14,7 @@ class CloudTest(unittest.TestCase):
             with patch.object(tracker,'ROOT',root), patch.object(cloud,'ROOT',root), patch.object(tracker,'api_discover',return_value=[]), patch.object(tracker,'fetch',return_value=page):
                 self.assertTrue(tracker.update()); cloud.build()
                 self.assertEqual(tracker.read('state.json',{})['new_count'],1)
-                self.assertTrue((root/'site/index.html').exists()); self.assertEqual(len(json.loads((root/'site/jobs.json').read_text())['jobs']),1)
+                self.assertTrue((root/'site/index.html').exists()); self.assertEqual(len(json.loads((root/'site/jobs.json').read_text(encoding='utf-8'))['jobs']),1)
                 self.assertTrue(tracker.update()); self.assertEqual(tracker.read('state.json',{})['new_count'],0)
                 with patch.object(tracker,'fetch',side_effect=RuntimeError('blocked')):
                     self.assertFalse(tracker.update()); state=tracker.read('state.json',{}); self.assertEqual(len(state['jobs']),1); self.assertTrue(state['last_success']); self.assertEqual(state['report'][0]['outcome'],'error')

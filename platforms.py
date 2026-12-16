@@ -98,3 +98,6 @@ def metadata(host, text):
         m = re.search(r'「([^\s「」]+)\s+(.+?)招聘」[-_](.+?)招聘-BOSS直聘', head)
         if m and '实习' in m[2]:
             return m[2], m[1], m[3]
+
+def boss_detail(url):
+    return bool(re.fullmatch(r'https://www\.zhipin\.com/job_detail/(?!l)[\w-]+\.html',url))

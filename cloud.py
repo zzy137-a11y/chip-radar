@@ -1,5 +1,5 @@
 """Build a static site and persist the public job database. No local browser/scheduler."""
-import argparse, json, shutil
+import argparse, json, shutil, os
 from pathlib import Path
 import tracker
 
@@ -15,10 +15,36 @@ def build():
     (site/'jobs.json').write_text(json.dumps({'jobs': state['jobs'], 'last_attempt': state.get('last_attempt'), 'last_success': state.get('last_success')}, ensure_ascii=False, indent=2), encoding='utf-8')
     print('Built website:', len(state['jobs']), 'records')
 
+def publish_snapshot():
+    """Publish reviewed changes immediately. Scheduled and manual runs still crawl."""
+    from local_feed import import_jobs
+    state=tracker.read('state.json',{'jobs':[]})
+    rows=tracker.read('boss.json',[])
+    before=len(state['jobs'])
+    tracker.merge(state['jobs'],list(import_jobs(rows,tracker.job)))
+    state['jobs'].sort(key=lambda j:j.get('published',''),reverse=True)
+    release=tracker.read('config.json',{})['release']
+    message=release['version']+' · '+release['summary']
+    event=os.getenv('GITHUB_EVENT_PATH')
+    if event:
+        commit=json.loads(Path(event).read_text('utf8')).get('head_commit') or {}
+        if commit.get('message','').startswith('同步 BOSS 直聘'):
+            state['new_count']=len(state['jobs'])-before
+            message='同步 BOSS 直聘本机核实记录，新增 '+str(state['new_count'])+' 条，保留历史。'
+    state['deployment']=tracker.now().strftime('%Y-%m-%d %H:%M:%S')+' 北京时间 · '+message
+    tracker.save('state.json',state)
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf8') as f:
+            print('## 芯职雷达更新说明',state['deployment'],sep='\n\n',file=f)
+
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
     p.add_argument('--update', action='store_true', help='Read sources then build')
     args = p.parse_args()
     if args.update:
-        tracker.update()
+        if os.getenv('GITHUB_EVENT_NAME')=='push':
+            publish_snapshot()
+        else:
+            tracker.update()
     build()
