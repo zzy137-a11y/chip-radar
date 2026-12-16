@@ -1,0 +1,493 @@
+{
+  "jobs": [
+    {
+      "company": "字节跳动",
+      "title": "IP设计实习生（AI芯片） - 芯片研发",
+      "location": "北京 / 上海 / 深圳",
+      "published": "2026-09-14",
+      "date_note": "来源明确发布日期",
+      "deadline": "",
+      "source": "公开网页 · jinliqiuzhi.com",
+      "url": "https://jinliqiuzhi.com/jobs/564087.html",
+      "official": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "结构化岗位数据；实际招聘名额需确认",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "辉芒微电子",
+      "title": "数字IC设计工程师",
+      "location": "深圳",
+      "published": "",
+      "date_note": "未公开发布日期",
+      "deadline": "",
+      "source": "锦鲤求职",
+      "url": "https://jinliqiuzhi.com/jobs/767252.html",
+      "official": "https://www.fremontmicro.com/",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "平台记录，原始公告和当前HC需确认",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "山东产研微电子",
+      "title": "数字芯片设计工程师（实习）",
+      "location": "深圳",
+      "published": "",
+      "date_note": "仅有刷新日期 2026-01-08",
+      "deadline": "2026-12-31",
+      "source": "实习僧",
+      "url": "https://www.shixiseng.com/intern/inn_7cvgcct0pn3e",
+      "official": "",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "RTL及SoC集成；150–200元/天；页面截止日期不等于仍有名额",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "恒一纪元科技",
+      "title": "数字IC前端设计（实习）",
+      "location": "深圳",
+      "published": "",
+      "date_note": "未公开发布日期",
+      "deadline": "",
+      "source": "牛客",
+      "url": "https://www.nowcoder.com/jobs/detail/452605",
+      "official": "",
+      "category": "核心设计",
+      "status": "已结束",
+      "note": "页面明确显示已结束；保留历史记录",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
+      "company": "小米集团",
+      "title": "SoC芯片验证实习生-2027届",
+      "location": "深圳",
+      "published": "2026-10-13",
+      "deadline": "",
+      "url": "https://jinliqiuzhi.com/jobs/911591.html",
+      "source": "公开网页 · jinliqiuzhi.com",
+      "official": "",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "结构化岗位数据；实际招聘名额需确认",
+      "date_note": "来源明确发布日期",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    }
+  ],
+  "report": [
+    {
+      "name": "锦鲤求职 · 深圳芯片实习",
+      "result": "读取 0 个匹配岗位，发现 6 个详情候选",
+      "matched": 0,
+      "candidates": 6,
+      "outcome": "candidates"
+    },
+    {
+      "name": "锦鲤求职 · 深圳数字前端",
+      "result": "读取 0 个匹配岗位，发现 27 个详情候选",
+      "matched": 0,
+      "candidates": 27,
+      "outcome": "candidates"
+    },
+    {
+      "name": "华为海思",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "字节跳动",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "睿思芯科",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "清微智能",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "云豹智能",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "芯网动力",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "摩尔线程",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "中兴微电子",
+      "result": "无法读取：HTTP Error 302: Found",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "瑞芯微",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "芯海科技",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "星宸科技",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "汇顶科技",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "紫光同创",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "大普微",
+      "result": "无法读取：HTTP Error 302: Found",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "国民技术",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "大疆",
+      "result": "无法读取：HTTP Error 302: Found",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "昕原半导体（招聘检索）",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "爱协生",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "敦泰科技",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "元始智能",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "一生一芯",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "全网搜索 API",
+      "result": "未配置；仅扫描已列公开来源"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/564087.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/767252.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://www.shixiseng.com/intern/inn_7cvgcct0pn3e",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/1139141.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/926575.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/742873.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/911591.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/1057835.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/1064537.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/953609.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/1059274.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/814115.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/1055573.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/722908.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/845941.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/571209.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/577579.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/843290.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/843315.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/592904.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/592908.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/825866.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/844016.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850226.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850227.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850273.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850270.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850267.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850258.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850256.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850243.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850242.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850241.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/850235.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    }
+  ],
+  "last_attempt": "2026-12-16 18:08:28",
+  "last_success": "2026-12-16 18:08:28",
+  "new_count": 1,
+  "run_message": "本轮解析 3 条匹配记录（含重复）；新增 1 条；3 个页面解析出岗位。"
+}
