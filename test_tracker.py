@@ -3,7 +3,7 @@ from tracker import Page, parse_jobs, discover, merge, job, date, category
 
 class TrackerTest(unittest.TestCase):
     def test_aggregator(self):
-        p=Page('''<h1>IP设计实习生（AI芯片）</h1><p>字节跳动招聘「IP设计实习生（AI芯片）」，招聘类型：实习，工作地点：北京 / 上海 / 深圳，学历要求：本科及以上。</p><li>时间：2026-09-14</li><h2>岗位描述</h2><p>RTL</p><a href="https://jobs.bytedance.com/campus/position/123/detail">去官网手动填写</a>''')
+        p=Page('''<h1>IP设计实习生（AI芯片）</h1><p>字节跳动招聘「IP设计实习生（AI芯片）」，招聘类型：实习，工作地点：北京 / 上海 / 深圳，学历要求：本科及以上。</p><li>发布时间：2026-09-14</li><h2>岗位描述</h2><p>RTL</p><a href="https://jobs.bytedance.com/campus/position/123/detail">去官网手动填写</a>''')
         x=parse_jobs(p,'https://jinliqiuzhi.com/jobs/564087.html','平台')[0]
         self.assertEqual(x['company'],'字节跳动'); self.assertEqual(x['published'],'2026-09-14'); self.assertEqual(x['category'],'核心设计'); self.assertIn('jobs.bytedance.com',x['official'])
     def test_other_city(self):

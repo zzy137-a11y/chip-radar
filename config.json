@@ -17,23 +17,13 @@
   ],
   "sources": [
     {
-      "name": "锦鲤求职 · 深圳芯片实习",
-      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shixi/bandaoti-xinpian/",
-      "kind": "平台"
-    },
-    {
-      "name": "锦鲤求职 · 深圳数字前端",
-      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shuziqianduanshejishi/",
-      "kind": "平台"
-    },
-    {
       "name": "华为海思",
       "url": "https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=INTERN",
       "kind": "官网"
     },
     {
       "name": "字节跳动",
-      "url": "https://jobs.bytedance.com/campus/",
+      "url": "https://jobs.bytedance.com/campus/position?keywords=%E8%8A%AF%E7%89%87",
       "kind": "官网"
     },
     {
@@ -107,11 +97,6 @@
       "kind": "官网"
     },
     {
-      "name": "昕原半导体（招聘检索）",
-      "url": "https://gdc.stu.edu.cn/Job/27115",
-      "kind": "平台"
-    },
-    {
       "name": "爱协生",
       "url": "https://www.aixiesheng.com/sss",
       "kind": "官网"
@@ -130,6 +115,21 @@
       "name": "一生一芯",
       "url": "https://ysyx.oscc.cc/job/team.html",
       "kind": "官网"
+    },
+    {
+      "name": "锦鲤求职 · 深圳芯片实习",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shixi/bandaoti-xinpian/",
+      "kind": "平台"
+    },
+    {
+      "name": "锦鲤求职 · 深圳数字前端",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shuziqianduanshejishi/",
+      "kind": "平台"
+    },
+    {
+      "name": "昕原半导体（招聘检索）",
+      "url": "https://gdc.stu.edu.cn/Job/27115",
+      "kind": "平台"
     }
   ]
 }

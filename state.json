@@ -1,20 +1,37 @@
 {
   "jobs": [
     {
+      "company": "小米集团",
+      "title": "SoC芯片验证实习生-2027届",
+      "location": "深圳",
+      "published": "2026-10-13",
+      "deadline": "",
+      "url": "https://jinliqiuzhi.com/jobs/911591.html",
+      "source": "公开网页 · jinliqiuzhi.com",
+      "official": "",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "结构化岗位数据；实际招聘名额需确认",
+      "date_note": "第三方标注日期，官网日期未核实",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
       "company": "字节跳动",
       "title": "IP设计实习生（AI芯片） - 芯片研发",
-      "location": "北京 / 上海 / 深圳",
+      "location": "北京、上海、深圳",
       "published": "2026-09-14",
-      "date_note": "来源明确发布日期",
+      "date_note": "第三方标注日期，官网日期未核实",
       "deadline": "",
-      "source": "公开网页 · jinliqiuzhi.com",
-      "url": "https://jinliqiuzhi.com/jobs/564087.html",
+      "source": "官网 · 字节跳动",
+      "url": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
       "official": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
       "category": "核心设计",
       "status": "待核实",
-      "note": "结构化岗位数据；实际招聘名额需确认",
+      "note": "官网职位 A168168，深圳名额待核实",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "platform_url": "https://jinliqiuzhi.com/jobs/564087.html"
     },
     {
       "company": "辉芒微电子",
@@ -25,7 +42,7 @@
       "deadline": "",
       "source": "锦鲤求职",
       "url": "https://jinliqiuzhi.com/jobs/767252.html",
-      "official": "https://www.fremontmicro.com/",
+      "official": "",
       "category": "核心设计",
       "status": "待核实",
       "note": "平台记录，原始公告和当前HC需确认",
@@ -65,18 +82,18 @@
       "last_seen": "2026-12-16"
     },
     {
-      "company": "小米集团",
-      "title": "SoC芯片验证实习生-2027届",
-      "location": "深圳",
-      "published": "2026-10-13",
+      "company": "字节跳动",
+      "title": "SoC设计实习生（AI芯片） - 芯片研发",
+      "location": "北京、上海、深圳、西安",
+      "published": "",
       "deadline": "",
-      "url": "https://jinliqiuzhi.com/jobs/911591.html",
-      "source": "公开网页 · jinliqiuzhi.com",
-      "official": "",
-      "category": "相关方向",
+      "url": "https://jobs.bytedance.com/campus/position/7597296621126273333/detail",
+      "source": "官网 · 字节跳动",
+      "official": "https://jobs.bytedance.com/campus/position/7597296621126273333/detail",
+      "category": "核心设计",
       "status": "待核实",
-      "note": "结构化岗位数据；实际招聘名额需确认",
-      "date_note": "来源明确发布日期",
+      "note": "官网职位 A134911，深圳名额待核实",
+      "date_note": "未公开发布日期",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
     }
@@ -484,10 +501,24 @@
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
+    },
+    {
+      "name": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
+      "result": "官网详情复核，匹配 1 条，深圳名额待核实",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://jobs.bytedance.com/campus/position/7597296621126273333/detail",
+      "result": "官网详情复核，匹配 1 条，深圳名额待核实",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
     }
   ],
-  "last_attempt": "2026-12-16 18:08:28",
-  "last_success": "2026-12-16 18:08:28",
+  "last_attempt": "2026-12-16 18:13:46",
+  "last_success": "2026-12-16 18:13:46",
   "new_count": 1,
-  "run_message": "本轮解析 3 条匹配记录（含重复）；新增 1 条；3 个页面解析出岗位。"
+  "run_message": "在上轮云端采集基础上补查字节官网 2 个实习详情，招聘名额待核实。"
 }
