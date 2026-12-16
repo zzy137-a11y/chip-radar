@@ -41,7 +41,7 @@ def integration():
             errors=[]
             popup.on('pageerror',lambda e:errors.append(str(e)))
             popup.goto(base+'index.html')
-            assert popup.evaluate('chrome.runtime.getManifest().version')=='1.0.0'
+            assert popup.evaluate('chrome.runtime.getManifest().version')=='1.0.1'
             page=ctx.new_page()
             sample=''
             page.route('**/*',lambda r:r.fulfill(content_type='text/html; charset=utf-8',body=sample))
@@ -58,6 +58,25 @@ def integration():
                 return f"""<li><a class="job-name" href="/job_detail/{code}.html?securityId=secret">{title}</a>
                     <span class="company-name">{company}</span><span class="job-area">{city}</span>
                     <p>5天/周 6个月</p><p>2026-12-01 刷新</p></li>"""
+            # The title and requirements can be nested separately from the footer.
+            preview('zhipin.com/web/geek/jobs', """
+              <ul>
+                <li><div class="job-card-box"><a href="/job_detail/one.html">【实习生】数字IC中端/后端工程师(J14534)</a>
+                  <div>4天/周 3个月 学历不限</div></div>
+                  <div class="job-card-footer"><span>众星微</span><span>深圳·南山区·西丽</span></div></li>
+                <li><a href="/job_detail/two.html">数字ic验证工程师（实习）</a>
+                  <div>5天/周 8个月 本科视梵微电子深圳·南山区·科技园</div></li>
+                <li><a href="/job_detail/three.html">ASIC设计实习生</a>
+                  <div><a href="/gongsi/abc.html" title="深圳市甲芯科技有限公司">深圳市甲芯...</a>
+                  <span class="job-card-location">上海·浦东新区</span></div></li>
+                <li><a href="/job_detail/four.html">RTL实习生</a>
+                  <div>5天/周 6个月 本科</div><span>张女士·HR</span><span>深圳·南山</span></li>
+                <li><a href="/job_detail/five.html">RTL实习生</a><div>5天/周 6个月 本科</div></li>
+              </ul>""")
+            fields=popup.locator('article').evaluate_all("""cards=>cards.map(c=>[
+                c.querySelectorAll('input[type=text]')[1].value,c.querySelector('select').value])""")
+            assert fields==[['众星微','深圳'],['视梵微电子','深圳'],['深圳市甲芯科技有限公司','上海'],
+                            ['','深圳'],['','请选择']],fields
             html='<ul>'+card('aa','RTL设计实习生','深圳·南山')*2+card('bb','数字IC验证实习生','上海')+card('cc','ASIC实习生','北京','深圳甲')+card('dd','机械设计实习生','上海')+card('ee','数字IC实习生 已结束','深圳')+'</ul>'
             preview('zhipin.com/web/geek/jobs',html)
             assert popup.locator('article').count()==2

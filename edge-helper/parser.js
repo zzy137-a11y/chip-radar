@@ -21,6 +21,60 @@ function scanPage() {
   };
   if (/安全验证|访问过于频繁|请完成验证|滑动验证|请先登录|扫码登录/.test(document.body.innerText.slice(0,600)))
     return {error:'请在原页面自行完成登录或验证后重试。'};
+  // Some BOSS layouts put the company and city outside the title box.
+  // Never extend to a parent containing a different posting.
+  function bossCard(link) {
+    let card=link;
+    for (let el=link.parentElement,depth=0; el && depth<9; el=el.parentElement,depth++){
+      if (el.matches('ul,ol,body,main,[role=list]')) break;
+      const anchors=el.querySelectorAll('a[href*="/job_detail/"]');
+      if ([...anchors].some(a=>a.pathname!==link.pathname && detail.test(a.pathname))) break;
+      card=el;
+      if (el.matches('li,[role=listitem],.job-card-wrapper,.job-card-wrap,.job-card-pc-container')) break;
+    }
+    return card;
+  }
+  function bossFields(card) {
+    const clean = s => (s||'').trim().replace(/^(?:公司名称|公司|企业名称)[：:]\s*/, '');
+    const plausible = s => s.length>=2 && s.length<=80 &&
+      !/先生|女士|招聘者|招聘经理|人事|人力资源|猎头|招聘专员|HRBP|\bHR\b|实习|学历|本科|硕士|博士|大专|工作地点|天\s*[/／]|个月|元[/／]|立即沟通|在线|活跃|融资|上市公司|[·•@<>]|\d{7}|\d+人/i.test(s);
+    let company='';
+    for (const selector of ['.company-name','.boss-name-company','.company-info h3','.company-name-text',
+      '.company-title','.job-company','.company-text','.company-info .name','.company-logo img[alt]',
+      'a[href*="/gongsi/"]','[class*="company-name"]','[class*="brand-name"]','.company a','.company']) {
+      for (const el of card.querySelectorAll(selector)) {
+        if (!visible(el)) continue;
+        const label=clean(el.innerText?.split('\n')[0] || el.alt);
+        const full=clean(el.title);
+        if (full && full.startsWith(label.replace(/(?:\.{3}|…)$/,'')) && plausible(full)) company=full;
+        else if (plausible(label)) company=label;
+        if (company) break;
+      }
+      if (company) break;
+    }
+    let place=first(card,'.job-area,.job-area-text,.job-address,.job-location,.job-address-text,.job-card-location,.job-card-area,.city,.location,.address,.job-area-wrapper,[class*="job-area"],[class*="job-location"]');
+    // Split visible inline labels as well as block-level text. Only accept
+    // a bare city or a city followed by a district separator, never a company prefix.
+    const text=card.innerText.trim();
+    const locationPattern=/^(深圳|上海|北京|杭州|广州|南京|成都|苏州|武汉|西安|合肥|长沙|厦门)(?:市)?(?:\s*[·•\-｜|]\s*[^ \n]+|\s+[\u4e00-\u9fa5]{2,8}区)?$/;
+    const labels=[...card.querySelectorAll('span,div,p,a,b,em,h3,h4,strong')]
+      .filter(el=>!el.childElementCount && visible(el)).map(el=>clean(el.innerText)).filter(Boolean);
+    const cityIndex=labels.findLastIndex(s=>locationPattern.test(s));
+    if (!place && cityIndex>=0) place=labels[cityIndex];
+    const tail=text.match(/(?:学历不限|本科及以上|硕士及以上|本科|硕士|博士|大专|研究生|专科)\s*([^\n]{2,65}?)\s*(深圳|上海|北京|杭州|广州|南京|成都|苏州|武汉|西安|合肥|长沙|厦门)(?:市)?(?:\s*[·•\-｜|][^\n]*)?(?:\n|$)/);
+    if (!place && tail) place=tail[2];
+    if (!place) place=text.split('\n').map(s=>s.trim()).reverse().find(s=>locationPattern.test(s)) || '';
+    if (!company && tail && plausible(clean(tail[1]))) company=clean(tail[1]);
+    if (!company && cityIndex>0) {
+      const before=labels[cityIndex-1];
+      if (plausible(before) && !locationPattern.test(before) &&
+          (/^(?:学历不限|本科|硕士|博士|大专|研究生|专科)(及以上)?$/.test(labels[cityIndex-2]||'') ||
+           /(?:科技|电子|公司|半导体|芯片|集团|微电子)$/.test(before) ||
+           [...card.querySelectorAll('[class*="footer"],[class*="company"]')].some(el=>el.innerText.includes(before) && el.innerText.includes(labels[cityIndex]))))
+        company=before;
+    }
+    return {company,place};
+  }
   const items = new Map();
   let count = 0;
   const cards = single ? [null] : [...document.links].filter(a =>
@@ -30,15 +84,17 @@ function scanPage() {
     const url = location.origin + path;
     if (items.has(url)) continue;
     const root = single ? document.querySelector('.job-banner,.job-header,.job-title-box,.job-detail-header,.job-info-header,main') || document.body :
-      link.closest('li,.job-card-wrapper,.job-card-wrap,.job-card-box,.job-card,.job-list-item,.intern-wrap,.intern-item,.job-item,.job-card-pc-container') || link;
+      source==='BOSS直聘' ? bossCard(link) : link.closest('li,.job-card-wrapper,.job-card-wrap,.job-card-box,.job-card,.job-list-item,.intern-wrap,.intern-item,.job-item,.job-card-pc-container') || link;
     if (root.innerText.length > 2000 && !single) continue;
     count++;
     const heading = source==='BOSS直聘' && single && document.title.match(/「(\S+)\s+(.+?)招聘」[-_](.+?)招聘-BOSS直聘/);
     const title = first(root,'.job-name,.job-title,.intern-name,.job-title-text,h1') ||
       heading?.[2] || link?.innerText.trim().split('\n')[0] || '';
-    const company = first(root,'.company-name,.company-info h3,.job-company,.company-title,.com-name,.company-name-text,.company-text,.company a,.company') ||
+    if (!single && !/实习|intern|天\s*[/／]\s*周/i.test(root.innerText)) continue;
+    const boss = !single && source==='BOSS直聘' ? bossFields(root) : null;
+    const company = boss ? boss.company : first(root,'.company-name,.company-info h3,.job-company,.company-title,.com-name,.company-name-text,.company-text,.company a,.company') ||
       heading?.[3] || (single ? first(document,'.sider-company .company-info a,.sider-company .company-name,.company-info .name') : '');
-    const place = first(root,'.job-area,.job-area-wrapper,.job-address,.job-location,.job-address-text,.job-area-text,.city,.address,.location,.job-limit p span:first-child') || heading?.[1] || '';
+    const place = boss ? boss.place : first(root,'.job-area,.job-area-wrapper,.job-address,.job-location,.job-address-text,.job-area-text,.city,.address,.location,.job-limit p span:first-child') || heading?.[1] || '';
     const text = root.innerText.split(/职位描述|岗位职责|职位介绍|相关推荐|相似职位/)[0].slice(0,550);
     const date = text.match(/(?:发布时间|发布日期|发布于)\s*[：:]?\s*(20\d\d)[年./-](\d{1,2})[月./-](\d{1,2})/);
     const days = text.match(/\d\s*天\s*[/／]\s*周/);

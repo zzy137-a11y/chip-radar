@@ -54,13 +54,18 @@ async function scan(){
       j.published=safeDate(j.published);
       if (j.closed || (!classify(j.title) && !result.single)) continue;
       const old=saved[key(j)];
-      if(old)existing++;
+      if(old){
+        existing++;
+        j.company ||= old.company;
+        j.city ||= old.city;
+      }
       const card=node($('rows'),'article');
       const bar=node(card,'div','','bar');
       const pick=check(bar,old?'已收录 · 选中可更新':j.source,!old && !!j.city && !!j.company && j.intern);
       link(bar,j,'查看原页 ↗');
       const title=edit(card,'职位',j.title);
       const company=edit(card,'公司',j.company);
+      if(!j.company) company.placeholder='未识别公司，请核对原卡片后补全';
       const city=node(node(card,'label','工作地点　'),'select');
       for(const name of ['请选择','深圳','上海','深圳 / 上海'])node(city,'option',name);
       city.value=j.city==='上海 / 深圳'?'深圳 / 上海':j.city||'请选择';
