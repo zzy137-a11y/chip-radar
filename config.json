@@ -1,0 +1,135 @@
+{
+  "max_detail_pages_per_run": 60,
+  "search_queries": [
+    "深圳 数字IC设计 实习生 RTL 芯片",
+    "深圳 SoC IP 芯片设计 实习生",
+    "深圳 CPU GPU NPU RISC-V AI芯片 设计 实习生",
+    "深圳 ASIC design intern RTL Shenzhen",
+    "深圳 芯片前端设计 实习 site:zhipin.com",
+    "深圳 数字芯片设计 实习 site:nowcoder.com",
+    "深圳 芯片设计 实习 site:shixiseng.com",
+    "深圳 数字IC RTL 实习 site:jinliqiuzhi.com",
+    "深圳 芯片设计 实习 site:jobs.bytedance.com",
+    "深圳 芯片设计 实习 site:career.huawei.com",
+    "深圳 数字芯片 实习 site:zhiye.com",
+    "深圳 芯片 RTL 实习 site:mokahr.com",
+    "深圳 SoC ASIC 实习 site:jobs.feishu.cn"
+  ],
+  "sources": [
+    {
+      "name": "锦鲤求职 · 深圳芯片实习",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shixi/bandaoti-xinpian/",
+      "kind": "平台"
+    },
+    {
+      "name": "锦鲤求职 · 深圳数字前端",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shuziqianduanshejishi/",
+      "kind": "平台"
+    },
+    {
+      "name": "华为海思",
+      "url": "https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=INTERN",
+      "kind": "官网"
+    },
+    {
+      "name": "字节跳动",
+      "url": "https://jobs.bytedance.com/campus/",
+      "kind": "官网"
+    },
+    {
+      "name": "睿思芯科",
+      "url": "https://rivai-ic.com.cn/careers",
+      "kind": "官网"
+    },
+    {
+      "name": "清微智能",
+      "url": "https://tsingmicro.zhiye.com/campus/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "云豹智能",
+      "url": "https://www.jaguarmicro.com/contact.html",
+      "kind": "官网"
+    },
+    {
+      "name": "芯网动力",
+      "url": "https://www.sidynamic.com/recruitment.html",
+      "kind": "官网"
+    },
+    {
+      "name": "摩尔线程",
+      "url": "https://www.mthreads.com/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "中兴微电子",
+      "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705",
+      "kind": "官网"
+    },
+    {
+      "name": "瑞芯微",
+      "url": "https://www.rock-chips.com/a/cn/jobs/xiaoyuanzhaopin/index.html",
+      "kind": "官网"
+    },
+    {
+      "name": "芯海科技",
+      "url": "https://chipsea.zhiye.com/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "星宸科技",
+      "url": "https://sigmastar.zhiye.com/campus/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "汇顶科技",
+      "url": "https://www.goodix.com/zh/about_goodix/careers",
+      "kind": "官网"
+    },
+    {
+      "name": "紫光同创",
+      "url": "https://campus.51job.com/Pango/job.html",
+      "kind": "官网"
+    },
+    {
+      "name": "大普微",
+      "url": "https://app.mokahr.com/campus-recruitment/dapustor/54046",
+      "kind": "官网"
+    },
+    {
+      "name": "国民技术",
+      "url": "https://nsingtech.jobs.feishu.cn/campus",
+      "kind": "官网"
+    },
+    {
+      "name": "大疆",
+      "url": "https://apply.careers.dji.com/social-recruitment/dji/168240",
+      "kind": "官网"
+    },
+    {
+      "name": "昕原半导体（招聘检索）",
+      "url": "https://gdc.stu.edu.cn/Job/27115",
+      "kind": "平台"
+    },
+    {
+      "name": "爱协生",
+      "url": "https://www.aixiesheng.com/sss",
+      "kind": "官网"
+    },
+    {
+      "name": "敦泰科技",
+      "url": "https://focaltech-electronics.com/zh-CN/University/index",
+      "kind": "官网"
+    },
+    {
+      "name": "元始智能",
+      "url": "https://www.rwkvos.com/careers/job?id=110",
+      "kind": "官网"
+    },
+    {
+      "name": "一生一芯",
+      "url": "https://ysyx.oscc.cc/job/team.html",
+      "kind": "官网"
+    }
+  ]
+}

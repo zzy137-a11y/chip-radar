@@ -1,0 +1,309 @@
+"""Local job tracker, Python 3.10+, standard library only."""
+import ipaddress, socket
+import argparse, datetime as dt, html, json, os, re, subprocess, sys, time, webbrowser
+from pathlib import Path
+from urllib import request, parse, error, robotparser
+from html.parser import HTMLParser
+
+ROOT = Path(__file__).resolve().parent
+BEIJING = dt.timezone(dt.timedelta(hours=8))
+UA = 'SZICInternTracker/2.0 (public job monitoring)'
+ROLE = re.compile(r'数字\s*(?:IC|芯片|前端|逻辑|设计)|芯片.{0,8}(?:前端|设计|架构)|(?<![A-Za-z0-9])(?:RTL|SoC|ASIC|CPU|GPU|NPU|RISC-V|FPGA|IP)(?![A-Za-z0-9])|AI\s*芯片|微架构', re.I)
+INTERN = re.compile(r'实习|\bintern(?:ship)?\b', re.I)
+OTHER = re.compile(r'固件|驱动|SDK|软件|算法工程师|编译器|模拟IC|模拟电路|射频|封装|销售|测试工程师|版图', re.I)
+ADJ = re.compile(r'验证|后端|中端|综合|FPGA|verification|physical design|synthesis', re.I)
+CLOSED = re.compile(r'停止招聘|招聘已结束|岗位已下架|职位已下线|职位已关闭|岗位已结束|不再接受申请|收藏\s*已结束|no longer accepting applications|job is no longer available', re.I)
+CITY = re.compile(r'深圳|Shenzhen', re.I)
+DATE = r'(20\d{2})[-年/.](\d{1,2})[-月/.](\d{1,2})日?'
+ROBOTS = {}
+LAST = {}
+
+def now(): return dt.datetime.now(BEIJING)
+def read(name, default):
+    p = ROOT / name
+    return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
+
+def atomic(name, data):
+    p = ROOT/name; tmp = p.with_suffix(p.suffix+'.tmp'); tmp.write_text(data, encoding='utf-8'); tmp.replace(p)
+
+def save(name, obj): atomic(name, json.dumps(obj, ensure_ascii=False, indent=2))
+def norm(s): return re.sub(r'\s+', ' ', str(s or '')).strip()
+def date(s):
+    m = re.search(DATE, str(s or ''))
+    if m:
+        try: return dt.date(*map(int,m.groups())).isoformat()
+        except ValueError: pass
+    return ''
+def clean_url(u):
+    p = parse.urlsplit(u)
+    if p.scheme not in ('http','https') or not p.hostname or p.username: return ''
+    q = [(k,v) for k,v in parse.parse_qsl(p.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k not in ('urlSource','pcm','from','source')]
+    return parse.urlunsplit((p.scheme,p.netloc,p.path or '/',parse.urlencode(q),''))
+
+def public_url(url):
+    p = parse.urlsplit(url)
+    if p.scheme not in ('http','https') or not p.hostname or p.username or p.password or p.port not in (None, 80, 443):
+        raise ValueError('不支持的网址')
+    if not all(ipaddress.ip_address(info[4][0]).is_global for info in socket.getaddrinfo(p.hostname, p.port or (443 if p.scheme=='https' else 80), type=socket.SOCK_STREAM)):
+        raise ValueError('非公网地址')
+    return url
+
+def raw(url, headers=None):
+    public_url(url)
+    host = parse.urlsplit(url).netloc
+    wait = 1.2 - (time.monotonic()-LAST.get(host,0))
+    if wait>0: time.sleep(wait)
+    LAST[host] = time.monotonic()
+    with request.build_opener(NoRedirect()).open(request.Request(url,headers={'User-Agent':UA, **(headers or {})}), timeout=12) as r:
+        data = r.read(2_000_001)
+        if len(data)>2_000_000: raise ValueError('页面过大')
+        return data.decode(r.headers.get_content_charset() or 'utf-8',errors='replace')
+
+class NoRedirect(request.HTTPRedirectHandler):
+    def redirect_request(self,*a,**k): return None
+
+def allowed(url):
+    p = parse.urlsplit(url); base = p.scheme+'://'+p.netloc
+    if base not in ROBOTS:
+        rp=robotparser.RobotFileParser(); rp.set_url(base+'/robots.txt')
+        try: rp.parse(raw(base+'/robots.txt').splitlines()); ROBOTS[base]=rp
+        except error.HTTPError as e:
+            if e.code in (404,410): rp.parse([]); ROBOTS[base]=rp
+            else: ROBOTS[base]=None
+        except Exception: ROBOTS[base]=None
+    return ROBOTS[base] is not None and ROBOTS[base].can_fetch(UA,url)
+
+def fetch(url):
+    # Respect robots and do not bypass redirects, login, anti-bot or access restrictions.
+    public_url(url)
+    if not allowed(url): raise ValueError('robots 未允许或无法读取')
+    host=parse.urlsplit(url).netloc
+    wait=1.2-(time.monotonic()-LAST.get(host,0))
+    if wait>0: time.sleep(wait)
+    LAST[host]=time.monotonic()
+    opener=request.build_opener(NoRedirect())
+    with opener.open(request.Request(url,headers={'User-Agent':UA,'Accept':'text/html,application/xhtml+xml'}),timeout=12) as r:
+        b=r.read(2_000_001)
+        if len(b)>2_000_000: raise ValueError('页面过大')
+        return b.decode(r.headers.get_content_charset() or 'utf-8',errors='replace')
+
+class Page(HTMLParser):
+    def __init__(self, body):
+        super().__init__(convert_charrefs=True); self.parts=[]; self.links=[]; self.h1=[]; self.ld=[]; self.skip=''; self.script=[]; self.isld=False; self.anchor=None; self.heading=False
+        self.feed(body)
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag in ('script','style'): self.skip=tag; self.isld=tag=='script' and 'ld+json' in a.get('type',''); self.script=[]
+        if self.skip: return
+        if tag=='a': self.anchor=[a.get('href',''),[]]
+        if tag=='h1': self.heading=True
+        if tag in ('p','div','li','h1','h2','h3','br','tr','section'): self.parts.append('\n')
+    def handle_endtag(self,tag):
+        if tag==self.skip:
+            if self.isld:
+                try: self.ld.append(json.loads(''.join(self.script)))
+                except (ValueError,TypeError): pass
+            self.skip=''; self.isld=False; return
+        if self.skip: return
+        if tag=='a' and self.anchor:
+            self.links.append((self.anchor[0],norm(''.join(self.anchor[1])))); self.anchor=None
+        if tag=='h1': self.heading=False
+        if tag in ('p','div','li','h1','h2','h3','tr','section'): self.parts.append('\n')
+    def handle_data(self,d):
+        if self.skip:
+            if self.isld: self.script.append(d)
+            return
+        self.parts.append(d)
+        if self.anchor: self.anchor[1].append(d)
+        if self.heading: self.h1.append(d)
+    @property
+    def text(self): return '\n'.join(norm(x) for x in ''.join(self.parts).splitlines() if norm(x))
+    @property
+    def title(self): return norm(' '.join(self.h1))
+
+def nodes(obj):
+    if isinstance(obj,list):
+        for v in obj: yield from nodes(v)
+    elif isinstance(obj,dict):
+        typ=obj.get('@type',[]); typ=[typ] if isinstance(typ,str) else typ
+        if 'JobPosting' in typ: yield obj
+        for v in obj.get('@graph',[]): yield from nodes(v)
+
+def category(title, body):
+    if OTHER.search(title) or not (ROLE.search(title) or (re.search(r'芯片|IC|ASIC',title,re.I) and ROLE.search(body))): return ''
+    return '相关方向' if ADJ.search(title) and not re.search(r'设计.{0,3}[与及/]?验证|design.{0,5}verification',title,re.I) else '核心设计'
+
+def job(company,title,loc,pub,deadline,url,source,official='',note='',status='待核实',date_note='',body=''):
+    title,loc,company=map(norm,(title,loc,company)); cat=category(title,body)
+    if not cat or not CITY.search(loc) or not title: return None
+    pub=date(pub); deadline=date(deadline)
+    if pub and pub>now().date().isoformat(): pub=''; date_note='来源日期异常，待核实'
+    if deadline and deadline<now().date().isoformat(): status='已结束'
+    d=now().date().isoformat()
+    return dict(company=company or '未标明公司',title=title,location=loc,published=pub,deadline=deadline,url=clean_url(url),source=source,official=clean_url(official),category=cat,status=status,note=note,date_note=date_note or ('来源明确发布日期' if pub else '未公开发布日期'),first_seen=d,last_seen=d)
+
+def parse_jobs(page,url,source):
+    out=[]; t=page.text; host=parse.urlsplit(url).hostname or ''; title=page.title
+    for ld in page.ld:
+        for j in nodes(ld):
+            title=norm(j.get('title')); typ=norm(j.get('employmentType'))
+            if not (INTERN.search(title) or re.search(r'INTERN|实习',typ,re.I)): continue
+            loc=j.get('jobLocation',[]); loc=[loc] if isinstance(loc,dict) else loc; cities=[]
+            for x in loc or []:
+                a=x.get('address',{}) if isinstance(x,dict) else {}; a=a if isinstance(a,dict) else {'addressLocality':a}
+                cities.append(norm(a.get('addressLocality') or a.get('addressRegion') or a.get('streetAddress')))
+            org=j.get('hiringOrganization',{}); company=org.get('name','') if isinstance(org,dict) else str(org)
+            obj=job(company,title,' / '.join(cities),j.get('datePosted'),j.get('validThrough'),parse.urljoin(url,j.get('url') or url),source,official=url if source.startswith('官网') else '',status='已结束' if CLOSED.search(t) else '待核实',note='结构化岗位数据；实际招聘名额需确认',body=str(j.get('description','')))
+            if obj: out.append(obj)
+    if out: return out
+    # Site-specific conservative extraction: location and type from the job's own metadata only.
+    if host.endswith('jinliqiuzhi.com') and re.fullmatch(r'/jobs/\d+\.html',parse.urlsplit(url).path):
+        m=re.search(r'([^\n]{1,80}?)招聘「([^」]+)」[，,]\s*招聘类型[：:]\s*([^，,。\n]+)[，,]\s*工作地点[：:]\s*([^，,。\n]+)',t)
+        if m and INTERN.search(m[3]):
+            company, title, _, loc=m.groups(); header=t.split('岗位描述')[0]
+            pub=re.search(r'(?:发布时间|发布日期|时间)\s*[：:]?\s*'+DATE,header)
+            deadline=re.search(r'(?:截止日期|截止时间)\s*[：:]?\s*'+DATE,header)
+            official=next((parse.urljoin(url,u) for u,a in page.links if '去官网手动填写' in a), '')
+            if official and parse.urlsplit(official).hostname==host: official=''
+            obj=job(company,title,loc,pub.group(0) if pub else '',deadline.group(0) if deadline else '',url,'锦鲤求职',official, '平台记录，原始公告和当前HC需确认', '已结束' if CLOSED.search(header) else '待核实','第三方标注日期；官网未核实' if pub else '',body=t.split('其他公司在招')[0])
+            if obj: out.append(obj)
+    elif host.endswith('shixiseng.com') and '/intern/inn_' in url:
+        header=t.split('职位描述')[0]; m=re.search(r'(?:元|\d)\s*/\s*天\s*([^\n]+)',header)
+        loc='深圳' if CITY.search(header) and re.search(r'实习\s*\d|天\s*[／/]\s*周',header) else ''
+        comp=re.search(r'公司简介\s*\n([^\n]+)',t); deadline=re.search(r'截止日期\s*[：:]\s*'+DATE,t); refresh=re.search(DATE+r'[^\n]*刷新',header)
+        obj=job(comp[1] if comp else '',title,loc,'',deadline.group(0) if deadline else '',url,'实习僧',note='实习僧页面；实际名额待确认',status='已结束' if CLOSED.search(header) else '待核实',date_note='仅有刷新日期 '+date(refresh.group(0)) if refresh else '',body=t)
+        if obj: out.append(obj)
+    elif host.endswith('nowcoder.com') and '/jobs/detail/' in url:
+        header=t.split('岗位职责')[0]; loc='深圳' if re.search(r'(?m)^\s*深圳\s*$',header) else ''; comp=re.search(r'([^\n]{2,60}有限公司)\s*·\s*HR',header)
+        if re.search(r'最少\s*\d+\s*个月|\d\s*天/周|实习',header):
+            obj=job(comp[1].strip() if comp else '',title,loc,'','',url,'牛客',note='实习平台记录',status='已结束' if CLOSED.search(header) or '已结束' in header else '待核实',body=t)
+            if obj: out.append(obj)
+    else:
+        # Only accept generic detail pages with an explicit title, location and internship label.
+        header=t[:2000]; loc=re.search(r'(?:工作地点|工作城市|职位地点|Job Location|Location)\s*[：:]\s*([^\n]{1,100})',header,re.I)
+        kind=re.search(r'(?:招聘类型|职位类型|岗位类型|Employment Type)\s*[：:]\s*([^\n]{1,70})',header,re.I)
+        if title and len(title)<120 and loc and (INTERN.search(title) or (kind and INTERN.search(kind[1]))) and ROLE.search(title):
+            p=re.search(r'(?:发布日期|发布时间|Date Posted)\s*[：:]?\s*'+DATE,header,re.I)
+            deadline=re.search(r'(?:截止日期|截止时间)\s*[：:]?\s*'+DATE,header)
+            obj=job(source.removeprefix('官网 · ') if source.startswith('官网') else '',title,loc[1],p.group(0) if p else '',deadline.group(0) if deadline else '',url,source,url if source.startswith('官网') else '',note='公开详情页；名额待核实',status='已结束' if CLOSED.search(header) else '待核实',body=t)
+            if obj: out.append(obj)
+    return out
+
+def discover(page,url):
+    out=[]; host=parse.urlsplit(url).hostname
+    for href, label in page.links:
+        u=clean_url(parse.urljoin(url,href)); p=parse.urlsplit(u)
+        if not u or p.hostname!=host or u==clean_url(url): continue
+        is_detail=bool(re.search(r'/jobs/\d+\.html$|/jobs/detail/|/position/[^/]+/detail|/job[-_/]?detail|/intern/inn_|/job/[^/]+',p.path,re.I))
+        if is_detail and (ROLE.search(label) or INTERN.search(label) or '查看职位' in label): out.append(u)
+    return list(dict.fromkeys(out))
+
+def api_discover(cfg,report):
+    key=os.environ.get('BRAVE_API_KEY','')
+    if not key: report.append({'name':'全网搜索 API','result':'未配置；仅扫描已列公开来源'}); return []
+    found=[]
+    for q in cfg['search_queries']:
+        try:
+            params=parse.urlencode({'q':q,'country':'CN','search_lang':'zh-hans','count':10,'freshness':'pm'})
+            res=json.loads(raw('https://api.search.brave.com/res/v1/web/search?'+params,{'X-Subscription-Token':key,'Accept':'application/json'}))
+            # Only use API for transient discovery; no API snippets or metadata stored.
+            for r in res.get('web',{}).get('results',[]):
+                if ROLE.search(r.get('title','')+' '+r.get('description','')): found.append(clean_url(r.get('url','')))
+        except Exception as e: report.append({'name':'全网搜索 API','result':'请求失败：'+type(e).__name__}); break
+    report.append({'name':'全网搜索 API','result':f'发现 {len(set(found))} 个候选网址，须进一步读取原网页'}); return list(dict.fromkeys(x for x in found if x))
+
+def source_for(url,cfg):
+    host=parse.urlsplit(url).hostname
+    for s in cfg['sources']:
+        if s['kind']=='官网' and host==parse.urlsplit(s['url']).hostname:
+            if host in ('app.mokahr.com','campus.51job.com') and not parse.urlsplit(url).path.startswith(parse.urlsplit(s['url']).path.rsplit('/',1)[0]+'/'): continue
+            return '官网 · '+s['name']
+    return '公开网页 · '+str(host)
+
+def identity(x):
+    title=re.sub(r'[\s（）()\-]|实习生|实习|芯片研发','',x['title']).lower()
+    company=re.sub(r'[\s（）()]+|深圳市|深圳|股份有限公司|有限责任公司|有限公司','',x['company'])
+    return company+'|'+title
+
+def merge(old,new):
+    for x in new:
+        idx=next((i for i,y in enumerate(old) if clean_url(y['url'])==clean_url(x['url']) or (x['official'] and x['official'] in (y.get('official'),y['url'])) or (x['company']!='未标明公司' and identity(x)==identity(y))),None)
+        if idx is None: old.append(x); continue
+        y=old[idx]; z={**y,**{k:v for k,v in x.items() if v}}
+        z['first_seen']=y['first_seen']; z['last_seen']=x['last_seen']
+        if x['company']=='未标明公司': z['company']=y['company']
+        if y.get('official') and not x.get('official'): z['official']=y['official']
+        if y.get('published') and (not x['published'] or (y.get('source','').startswith('官网') and not x.get('source','').startswith('官网'))):
+            z['published']=y['published']; z['date_note']=y.get('date_note','')
+        if y.get('source','').startswith('官网') and not x.get('source','').startswith('官网'):
+            z['source']=y['source']; z['url']=y['url']
+        if y.get('status')=='已结束' and x['status']!='已结束': z['status']='待核实' if x.get('published','')>y.get('published','') and x.get('published') else '已结束'
+        old[idx]=z
+    return old
+
+def update():
+    cfg=read('config.json',{}); state=read('state.json',{'jobs':read('seed.json',[]),'report':[]}); report=[]; new=[]; queue=[]; visited=set(); ok=0
+    def scan(url,source,name,follow):
+        nonlocal ok
+        if url in visited: return
+        visited.add(url)
+        try:
+            page=Page(fetch(url)); jobs=parse_jobs(page,url,source); links=discover(page,url) if follow else []; queue.extend(links); new.extend(jobs)
+            if jobs: ok+=1
+            msg=f'读取 {len(jobs)} 个匹配岗位，发现 {len(links)} 个详情候选' if jobs or links else '未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认'
+        except Exception as e:
+            msg='无法读取：'+str(e)[:125]; jobs=[]; links=[]
+        report.append({'name':name,'result':msg,'matched':len(jobs),'candidates':len(links),'outcome':'error' if msg.startswith('无法读取') else ('matched' if jobs else ('candidates' if links else 'unparsed'))})
+    for s in cfg['sources']: scan(s['url'],('官网 · ' if s['kind']=='官网' else '')+s['name'],s['name'],True)
+    # Known jobs first for closing signals, then fresh candidate details. Deduplicate URL.
+    api=api_discover(cfg,report)
+    candidates=list(dict.fromkeys([x['url'] for x in state['jobs'] if x.get('status')!='已结束']+queue+api))
+    for u in candidates[:int(cfg.get('max_detail_pages_per_run',40))]: scan(u,source_for(u,cfg),u,False)
+    if len(candidates)>int(cfg.get('max_detail_pages_per_run',40)): report.append({'name':'详情上限','result':f'本轮仅处理前 {cfg["max_detail_pages_per_run"]} 个候选，其余未核实'})
+    old_count=len(state['jobs']); jobs=merge(state['jobs'],new)
+    for x in jobs:
+        if x.get('deadline') and x['deadline']<now().date().isoformat(): x['status']='已结束'
+    state={'jobs':jobs,'report':report,'last_attempt':now().strftime('%Y-%m-%d %H:%M:%S'),'last_success':now().strftime('%Y-%m-%d %H:%M:%S') if ok else state.get('last_success',''),'new_count':len(jobs)-old_count,'run_message':f'本轮解析 {len(new)} 条匹配记录（含重复）；新增 {len(jobs)-old_count} 条；{ok} 个页面解析出岗位。' if ok else '本轮未取得可识别结果；保留历史记录，不能视为没有岗位。'}
+    save('state.json',state); render(state,cfg)
+    return bool(ok)
+
+def render(state=None,cfg=None):
+    cfg=cfg or read('config.json',{}); state=state or read('state.json',{'jobs':read('seed.json',[]),'report':[],'run_message':'初始历史资料：2026-12-16；尚未执行云端采集。'})
+    payload=json.dumps({'state':state,'sources':cfg['sources'],'today':now().date().isoformat()},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    atomic('dashboard.html',(ROOT/'template.html').read_text(encoding='utf-8').replace('__PAYLOAD__',payload))
+
+def scheduled():
+    n=now(); st=read('state.json',{})
+    last=st.get('last_attempt','')
+    if n.hour<12 or (last.startswith(n.date().isoformat()) and last[11:13]>='12'): return
+    update()
+
+def install():
+    if os.name!='nt': raise RuntimeError('此安装入口仅适用 Windows')
+    exe=Path(sys.executable); pyw=exe.with_name('pythonw.exe'); exe=pyw if pyw.exists() else exe
+    cmd=subprocess.list2cmdline([str(exe),str(ROOT/'tracker.py'),'--scheduled'])
+    subprocess.run(['schtasks','/Create','/TN','SZ_IC_Intern_Tracker','/SC','MINUTE','/MO','15','/ST','00:00','/TR',cmd,'/F'],check=True)
+    print('已注册本地调度：北京时间12:00后每天检查一次，电脑关机时无法运行。')
+
+def main():
+    p=argparse.ArgumentParser(); g=p.add_mutually_exclusive_group(); g.add_argument('--update',action='store_true'); g.add_argument('--scheduled',action='store_true'); g.add_argument('--install',action='store_true'); g.add_argument('--remove',action='store_true'); g.add_argument('--render',action='store_true'); a=p.parse_args()
+    if a.install: install(); return
+    if a.remove: subprocess.run(['schtasks','/Delete','/TN','SZ_IC_Intern_Tracker','/F'],check=True); return
+    if a.update or a.scheduled:
+        # Prevent manual and scheduled updates running simultaneously. Stale lock recovers after 30 minutes.
+        lock=ROOT/'update.lock'
+        if lock.exists() and time.time()-lock.stat().st_mtime>1800: lock.unlink(missing_ok=True)
+        try: fd=os.open(lock,os.O_CREAT|os.O_EXCL|os.O_WRONLY); os.close(fd)
+        except FileExistsError: print('已有更新在运行'); return
+        try:
+            if a.scheduled: scheduled()
+            else: update(); print(read('state.json',{}).get('run_message')); webbrowser.open((ROOT/'dashboard.html').as_uri())
+        except Exception as exc:
+            with (ROOT/'errors.log').open('a',encoding='utf-8') as f: f.write(f'{now().isoformat()} {type(exc).__name__}: {exc}\n')
+            raise
+        finally: lock.unlink(missing_ok=True)
+    else:
+        render()
+        if not a.render: webbrowser.open((ROOT/'dashboard.html').as_uri())
+
+if __name__=='__main__': main()
