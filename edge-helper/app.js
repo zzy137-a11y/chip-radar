@@ -61,21 +61,24 @@ async function scan(){
       }
       const card=node($('rows'),'article');
       const bar=node(card,'div','','bar');
-      const pick=check(bar,old?'已收录 · 选中可更新':j.source,!old && !!j.city && !!j.company && j.intern);
-      link(bar,j,'查看原页 ↗');
+      const pick=check(bar,old?'已收录 · 选中可更新':j.source,!!j.url && !old && !!j.city && !!j.company && j.intern);
+      if(j.url) link(bar,j,'查看原页 ↗');
+      else node(bar,'span','原卡片未提供详情链接','meta');
       const title=edit(card,'职位',j.title);
       const company=edit(card,'公司',j.company);
       if(!j.company) company.placeholder='未识别公司，请核对原卡片后补全';
       const city=node(node(card,'label','工作地点　'),'select');
       for(const name of ['请选择','深圳','上海','深圳 / 上海'])node(city,'option',name);
       city.value=j.city==='上海 / 深圳'?'深圳 / 上海':j.city||'请选择';
+      const manual=j.url?null:edit(card,'粘贴对应的 BOSS 职位详情链接后可保存','');
+      if(manual) manual.placeholder='https://www.zhipin.com/job_detail/…';
       const confirm=j.intern?null:check(card,'已核实为实习岗位',false);
       node(card,'div',[classify(j.title)||'请核对方向',j.duration,j.published||'未公开发布日期','待核实'].filter(Boolean).join(' · '),'meta');
-      entries.push({j,pick,title,company,city,confirm});
+      entries.push({j,pick,title,company,city,confirm,manual});
     }
     $('actions').hidden=!entries.length;
     $('all').checked=entries.length>0 && entries.every(e=>e.pick.checked);
-    message('检查 '+result.count+' 条，候选 '+entries.length+' 条，已收录 '+existing+' 条。'+
+    message('检查 '+result.count+' 条，缺少实习标识 '+result.noIntern+' 条，候选 '+entries.length+' 条，已收录 '+existing+' 条。'+
       (entries.length?'请核对信息后保存。':'请打开单个职位详情再试。已结束或不匹配的岗位不会保存。'));
   }catch{ message('未能读取页面。请刷新职位页，再打开扩展。') }
   finally{$('scan').disabled=false}
@@ -87,7 +90,14 @@ async function save(){
   const saved=await store.get(null);
   const changes={};
   const today=new Date(Date.now()+28800000).toISOString().slice(0,10);
-  for (const {j,title,company,city,confirm} of picked){
+  for (const {j:original,title,company,city,confirm,manual} of picked){
+    const j={...original};
+    if(manual){
+      const match=manual.value.trim().match(/^https:\/\/www\.zhipin\.com(\/job_detail\/[\w-]+\.html)(?:[?#].*)?$/);
+      if(!match){message('请填写对应岗位的 BOSS 直聘详情链接，或取消勾选。');manual.focus();return}
+      j.url='https://www.zhipin.com'+match[1];
+    }
+    if(changes[key(j)]){message('两条记录使用了相同的详情链接，请核对。');return}
     const name=title.value.trim(), org=company.value.trim();
     const category=classify(name);
     const invalid=!category?title:!org || /…|\.{3}/.test(org)?company:city.selectedIndex<=0?city:confirm&&!confirm.checked?confirm:null;

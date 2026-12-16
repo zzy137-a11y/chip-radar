@@ -317,8 +317,8 @@
     "SoC Design Engineer"
   ],
   "release": {
-    "version": "Cloud 3.1.1",
-    "summary": "修复 BOSS 直聘部分列表中公司和工作地点为空的问题，增加整张卡片识别和公司全名读取。已安装用户请更新并重新加载扩展。"
+    "version": "Cloud 3.1.2",
+    "summary": "扩展支持 BOSS 首页精选职位和最新职位卡片，提示缺少实习标识的数量，无链接卡片可补填详情网址。"
   },
   "details": [
     {

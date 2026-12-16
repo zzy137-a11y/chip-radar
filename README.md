@@ -1,4 +1,4 @@
-# 芯职雷达 Cloud 3.1.1 · 深圳与上海数字 IC 实习
+# 芯职雷达 Cloud 3.1.2 · 深圳与上海数字 IC 实习
 
 项目在原仓库 [zzy137-a11y/chip-radar](https://github.com/zzy137-a11y/chip-radar) 持续开发。查看 [Actions](https://github.com/zzy137-a11y/chip-radar/actions) 的 deploy 结果确认发布状态。初始 4 条记录仅用于历史跟踪。页面可读取、出现投递按钮或截止日未到，都不能确认当地仍有名额。
 
@@ -73,7 +73,7 @@ BOSS 的带参数搜索仅供手动使用。本机检查无参数职位页发现
 Workday 入口检查各企业公开站点地图，列表可能只覆盖部分岗位。已找到的职位使用官网 JobPosting 的 datePosted 字段，未知日期不做推算。
 
 
-## Edge 助手 1.0.1
+## Edge 助手 1.0.2
 
 [安装与使用](edge-helper/使用说明.txt) · [下载 ZIP](https://zzy137-a11y.github.io/chip-radar/chip-radar-edge.zip)
 

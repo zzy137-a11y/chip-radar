@@ -41,7 +41,7 @@ def integration():
             errors=[]
             popup.on('pageerror',lambda e:errors.append(str(e)))
             popup.goto(base+'index.html')
-            assert popup.evaluate('chrome.runtime.getManifest().version')=='1.0.1'
+            assert popup.evaluate('chrome.runtime.getManifest().version')=='1.0.2'
             page=ctx.new_page()
             sample=''
             page.route('**/*',lambda r:r.fulfill(content_type='text/html; charset=utf-8',body=sample))
@@ -58,6 +58,33 @@ def integration():
                 return f"""<li><a class="job-name" href="/job_detail/{code}.html?securityId=secret">{title}</a>
                     <span class="company-name">{company}</span><span class="job-area">{city}</span>
                     <p>5天/周 6个月</p><p>2026-12-01 刷新</p></li>"""
+            home="""<h2>精选职位</h2><h2>最新职位</h2><ul>
+              <li><a href="/job_detail/home1.html?ka=private">
+               <div class="job-name" title="AI FPGA开发实习生">AI FPGA开发实习生…</div>
+               <span>200-400元/天</span><div>3个月 本科</div></a>
+               <div class="job-card-footer"><span class="company-name">深圳市元芯动力科技</span>
+               <span class="area">深圳·南山区</span></div></li>
+              <li><a class="job-name" href="/job_detail/home2.html">数字IC前端工程师</a>25-50K·14薪</li>
+              <li><div class="job-name">ASIC实习生</div><div class="company-name">乙公司</div><div class="job-area">上海</div></li>
+              <li style="display:none"><a href="/job_detail/hidden.html">RTL实习生</a></li></ul>"""
+            for path in ['','shenzhen/','web/geek/recommend']:
+                preview('zhipin.com/'+path,home)
+                assert popup.locator('article').count()==2
+                row=popup.locator('article').first
+                assert row.locator('input[type=text]').first.input_value()=='AI FPGA开发实习生'
+                assert row.locator('input[type=text]').nth(1).input_value()=='深圳市元芯动力科技'
+                assert row.locator('select').input_value()=='深圳'
+                assert '3个月' in row.inner_text()
+                assert '缺少实习标识 1 条' in popup.inner_text('#msg')
+            popup.evaluate("""document.querySelector('#all').click(); document.querySelector('#save').click()""")
+            expect(popup.locator('#msg')).to_contain_text('请填写对应岗位')
+            popup.evaluate("""document.querySelector('article:last-child input[placeholder^="https"]').value=
+              'https://www.zhipin.com/job_detail/xyz.html?secret=1';document.querySelector('#save').click()""")
+            expect(popup.locator('#msg')).to_contain_text('新增 2')
+            assert popup.evaluate("async()=>Object.keys(await chrome.storage.local.get(null)).every(k=>!k.includes('?'))")
+            popup.evaluate("chrome.storage.local.clear()")
+            preview('zhipin.com/web/geek/chat',home)
+            assert not popup.locator('article').count()
             # The title and requirements can be nested separately from the footer.
             preview('zhipin.com/web/geek/jobs', """
               <ul>
