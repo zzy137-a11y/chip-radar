@@ -45,7 +45,7 @@
       "official": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7687577932026186011/detail",
       "category": "相关方向",
       "status": "已结束",
-      "note": "小米官网明确显示该职位已下线",
+      "note": "官网明确显示该职位已下线或关闭",
       "date_note": "锦鲤求职标注日期",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
@@ -167,6 +167,20 @@
   ],
   "report": [
     {
+      "name": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7687577932026186011/detail",
+      "result": "官网明确显示该职位已下线或关闭",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "closed"
+    },
+    {
+      "name": "https://anker-in.jobs.feishu.cn/campushirecn/position/7699688019418253595/detail",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
       "name": "华为海思",
       "result": "无法读取：robots 未允许或无法读取",
       "matched": 0,
@@ -175,9 +189,9 @@
     },
     {
       "name": "字节跳动",
-      "result": "读取 0 个匹配岗位，发现 2 个详情候选",
+      "result": "读取 0 个匹配岗位，发现 3 个详情候选",
       "matched": 0,
-      "candidates": 2,
+      "candidates": 3,
       "outcome": "candidates"
     },
     {
@@ -217,10 +231,10 @@
     },
     {
       "name": "中兴微电子",
-      "result": "无法读取：HTTP Error 302: Found",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
-      "outcome": "error"
+      "outcome": "unparsed"
     },
     {
       "name": "瑞芯微",
@@ -259,10 +273,10 @@
     },
     {
       "name": "大普微",
-      "result": "无法读取：HTTP Error 302: Found",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
-      "outcome": "error"
+      "outcome": "unparsed"
     },
     {
       "name": "国民技术",
@@ -273,10 +287,10 @@
     },
     {
       "name": "大疆",
-      "result": "无法读取：HTTP Error 302: Found",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
-      "outcome": "error"
+      "outcome": "unparsed"
     },
     {
       "name": "爱协生",
@@ -301,17 +315,17 @@
     },
     {
       "name": "一生一芯",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "联发科",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
-    },
-    {
-      "name": "联发科",
-      "result": "无法读取：HTTP Error 307: Temporary Redirect",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "error"
     },
     {
       "name": "芯原股份",
@@ -405,8 +419,43 @@
       "outcome": "error"
     },
     {
+      "name": "量旋科技",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "安克创新",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "小米集团",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "经纬恒润",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
       "name": "BOSS直聘",
-      "result": "无法读取：来源跳转，停止读取",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "BOSS直聘 · 数字前端设计工程师",
+      "result": "无法读取：需要登录或验证，停止读取",
       "matched": 0,
       "candidates": 0,
       "outcome": "error"
@@ -448,9 +497,9 @@
     },
     {
       "name": "锦鲤求职 · 深圳芯片实习",
-      "result": "读取 0 个匹配岗位，发现 3 个详情候选",
+      "result": "读取 0 个匹配岗位，发现 4 个详情候选",
       "matched": 0,
-      "candidates": 3,
+      "candidates": 4,
       "outcome": "candidates"
     },
     {
@@ -468,8 +517,29 @@
       "outcome": "unparsed"
     },
     {
+      "name": "锦鲤求职 · 深圳电子硬件实习",
+      "result": "读取 0 个匹配岗位，发现 1 个详情候选",
+      "matched": 0,
+      "candidates": 1,
+      "outcome": "candidates"
+    },
+    {
+      "name": "锦鲤求职 · 深圳数字前端第 2 页",
+      "result": "读取 0 个匹配岗位，发现 10 个详情候选",
+      "matched": 0,
+      "candidates": 10,
+      "outcome": "candidates"
+    },
+    {
       "name": "全网搜索 API",
       "result": "未配置；仅扫描已列公开来源"
+    },
+    {
+      "name": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
     },
     {
       "name": "https://jobs.bytedance.com/campus/position/7597296621126273333/detail",
@@ -479,7 +549,7 @@
       "outcome": "matched"
     },
     {
-      "name": "https://jobs.bytedance.com/campus/position/7628831297960495365/detail",
+      "name": "https://jobs.bytedance.com/campus/position/7628834529873381637/detail",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
@@ -584,6 +654,13 @@
       "outcome": "matched"
     },
     {
+      "name": "https://jinliqiuzhi.com/jobs/926575.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
       "name": "https://jinliqiuzhi.com/jobs/911591.html",
       "result": "读取 1 个匹配岗位，发现 0 个详情候选",
       "matched": 1,
@@ -668,6 +745,20 @@
       "outcome": "unparsed"
     },
     {
+      "name": "https://jinliqiuzhi.com/jobs/571233.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/767252.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
       "name": "https://jinliqiuzhi.com/jobs/577579.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -680,20 +771,6 @@
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
-    },
-    {
-      "name": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
-      "candidates": 0,
-      "outcome": "matched"
-    },
-    {
-      "name": "https://jinliqiuzhi.com/jobs/767252.html",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
-      "candidates": 0,
-      "outcome": "matched"
     },
     {
       "name": "https://jinliqiuzhi.com/jobs/843315.html",
@@ -813,11 +890,50 @@
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/836028.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/866286.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/866276.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/826008.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/643312.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "详情上限",
+      "result": "本轮仅处理前 60 个候选，其余未核实"
     }
   ],
-  "last_attempt": "2026-12-16 21:53:59",
-  "last_success": "2026-12-16 21:53:59",
-  "new_count": 3,
-  "run_message": "本轮解析 7 条匹配记录（含重复）；新增 1 条；7 个页面解析出岗位。",
-  "deployment": "Cloud 2.2 · 复核原有入口，新增 3 条相关方向记录，小米深圳验证岗已下线。"
+  "last_attempt": "2026-12-16 22:31:46",
+  "last_success": "2026-12-16 22:31:46",
+  "new_count": 0,
+  "run_message": "本轮解析 13 条匹配记录（含重复）；新增 0 条；13 个页面解析出岗位。",
+  "deployment": "2026-12-16 22:31:46 北京时间 · Cloud 2.2 功能更新。 本次新增 0 条。"
 }
