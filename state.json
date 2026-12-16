@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "company": "量旋科技",
+      "title": "超导数字电路实习生",
+      "location": "深圳",
+      "published": "2026-11-12",
+      "deadline": "",
+      "url": "https://jinliqiuzhi.com/jobs/1139141.html",
+      "source": "公开网页 · jinliqiuzhi.com",
+      "official": "",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "结构化岗位数据；实际招聘名额需确认",
+      "date_note": "第三方标注日期，官网日期未核实",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
       "company": "小米集团",
       "title": "SoC芯片验证实习生-2027届",
       "location": "深圳",
@@ -51,7 +67,7 @@
     },
     {
       "company": "山东产研微电子",
-      "title": "数字芯片设计工程师（实习）",
+      "title": "数字芯片设计工程师",
       "location": "深圳",
       "published": "",
       "date_note": "仅有刷新日期 2026-01-08",
@@ -61,7 +77,7 @@
       "official": "",
       "category": "核心设计",
       "status": "待核实",
-      "note": "RTL及SoC集成；150–200元/天；页面截止日期不等于仍有名额",
+      "note": "平台公开详情，实际名额待确认",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16"
     },
@@ -240,17 +256,157 @@
       "outcome": "unparsed"
     },
     {
-      "name": "锦鲤求职 · 深圳芯片实习",
-      "result": "读取 0 个匹配岗位，发现 2 个详情候选",
+      "name": "联发科",
+      "result": "无法读取：HTTP Error 307: Temporary Redirect",
       "matched": 0,
-      "candidates": 2,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "芯原股份",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "国芯微",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "华创微",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "帝奥微",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "兆芯",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "奕斯伟",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "纽创信安",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "Apple",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "Arm",
+      "result": "读取 0 个匹配岗位，发现 3 个详情候选",
+      "matched": 0,
+      "candidates": 3,
+      "outcome": "candidates"
+    },
+    {
+      "name": "新思科技",
+      "result": "读取 0 个匹配岗位，发现 9 个详情候选",
+      "matched": 0,
+      "candidates": 9,
+      "outcome": "candidates"
+    },
+    {
+      "name": "AMD",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "瑞萨电子",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "高通",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "BOSS直聘",
+      "result": "无法读取：来源跳转，停止读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "猎聘",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "猎聘 · SoC前端工程师",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "实习僧",
+      "result": "读取 0 个匹配岗位，发现 1 个详情候选",
+      "matched": 0,
+      "candidates": 1,
+      "outcome": "candidates"
+    },
+    {
+      "name": "实习僧 · RTL设计",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "牛客",
+      "result": "无法读取：需要登录或验证，停止读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "锦鲤求职 · 深圳芯片实习",
+      "result": "读取 0 个匹配岗位，发现 3 个详情候选",
+      "matched": 0,
+      "candidates": 3,
       "outcome": "candidates"
     },
     {
       "name": "锦鲤求职 · 深圳数字前端",
-      "result": "读取 0 个匹配岗位，发现 27 个详情候选",
+      "result": "读取 0 个匹配岗位，发现 30 个详情候选",
       "matched": 0,
-      "candidates": 27,
+      "candidates": 30,
       "outcome": "candidates"
     },
     {
@@ -279,6 +435,104 @@
       "outcome": "unparsed"
     },
     {
+      "name": "https://careers.arm.com/job/sophia-antipolis/cpu-devops-intern-for-verification/33099/102172017328",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.arm.com/job/lund/gpu-compiler-intern/33099/102539121920",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.arm.com/job/san-diego/principal-soc-performance-architect-next-generation-server-platforms/33099/96232032112",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/wuhan/ddr-lpddr-ip-design-staff-engineer/44408/100326868032",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/shanghai/mipi-ip-application-engineer/44408/103805646320",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/wuhan/lpddr-phy-ip-verification-engineer/44408/103777668608",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/wuhan/lpddr-phy-ip-verification-engineer/44408/103805646224",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/wuhan/memphy-ip-design-senior-manager/44408/103805646160",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/wuhan/ddr-lpddr-ip-design-sr-staff-engineer/44408/103805646144",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/wuhan/ddr-lpddr-ip-design-sr-staff-engineer/44408/103805646128",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/wuhan/lpddr-phy-ip-verification-engineer/44408/103805646112",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/wuhan/lpddr-phy-ip-verification-engineer/44408/103777668640",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://www.shixiseng.com/intern/inn_7cvgcct0pn3e",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/1139141.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
       "name": "https://jinliqiuzhi.com/jobs/911591.html",
       "result": "读取 1 个匹配岗位，发现 0 个详情候选",
       "matched": 1,
@@ -294,6 +548,13 @@
     },
     {
       "name": "https://jinliqiuzhi.com/jobs/1064537.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/1065047.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
@@ -342,6 +603,13 @@
       "outcome": "unparsed"
     },
     {
+      "name": "https://jinliqiuzhi.com/jobs/1063471.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
       "name": "https://jinliqiuzhi.com/jobs/571209.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -363,6 +631,20 @@
       "outcome": "unparsed"
     },
     {
+      "name": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/767252.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
       "name": "https://jinliqiuzhi.com/jobs/843315.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -378,6 +660,13 @@
     },
     {
       "name": "https://jinliqiuzhi.com/jobs/592908.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/1171556.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
@@ -468,27 +757,6 @@
       "outcome": "unparsed"
     },
     {
-      "name": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
-      "candidates": 0,
-      "outcome": "matched"
-    },
-    {
-      "name": "https://jinliqiuzhi.com/jobs/767252.html",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
-      "candidates": 0,
-      "outcome": "matched"
-    },
-    {
-      "name": "https://www.shixiseng.com/intern/inn_7cvgcct0pn3e",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
       "name": "https://jinliqiuzhi.com/jobs/850235.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -496,8 +764,9 @@
       "outcome": "unparsed"
     }
   ],
-  "last_attempt": "2026-12-16 18:16:20",
-  "last_success": "2026-12-16 18:16:20",
-  "new_count": 0,
-  "run_message": "本轮解析 5 条匹配记录（含重复）；新增 0 条；5 个页面解析出岗位。"
+  "last_attempt": "2026-12-16 21:53:59",
+  "last_success": "2026-12-16 21:53:59",
+  "new_count": 1,
+  "run_message": "本轮解析 7 条匹配记录（含重复）；新增 1 条；7 个页面解析出岗位。",
+  "deployment": "2026-12-16 21:53:59 北京时间 · Cloud 2.1 功能更新。 本次新增 1 条。"
 }
