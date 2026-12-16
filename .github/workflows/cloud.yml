@@ -43,7 +43,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add state.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Update public job history'
+            git commit -m "$(python -c 'import json; print(json.load(open("state.json"))["deployment"])')"
             git push origin HEAD:main
           fi
       - uses: actions/upload-pages-artifact@v4

@@ -12,7 +12,7 @@
     "深圳 芯片设计 实习 site:jobs.bytedance.com",
     "深圳 芯片设计 实习 site:career.huawei.com",
     "深圳 数字芯片 实习 site:zhiye.com",
-    "深圳 芯片 RTL 实习 site:mokahr.com",
+    "深圳 数字IC设计 实习生 site:liepin.com",
     "深圳 SoC ASIC 实习 site:jobs.feishu.cn"
   ],
   "sources": [
@@ -88,7 +88,7 @@
     },
     {
       "name": "国民技术",
-      "url": "https://nsingtech.jobs.feishu.cn/campus",
+      "url": "https://nsingtech.jobs.feishu.cn/campus/position/list",
       "kind": "官网"
     },
     {
@@ -117,6 +117,100 @@
       "kind": "官网"
     },
     {
+      "name": "联发科",
+      "url": "https://careers.mediatek.com/en/jobs?query=Shenzhen",
+      "kind": "官网"
+    },
+    {
+      "name": "芯原股份",
+      "url": "https://www.verisilicon.com/recruit/RecruitCampus.html",
+      "kind": "官网"
+    },
+    {
+      "name": "国芯微",
+      "url": "https://nationalchip.zhiye.com/campus/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "华创微",
+      "url": "https://hcmicro.zhiye.com/campus/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "帝奥微",
+      "url": "https://dioo.zhiye.com/campus/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "兆芯",
+      "url": "https://zhaoxin.zhiye.com/campus/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "奕斯伟",
+      "url": "https://eswin.zhiye.com/campusXpfa",
+      "kind": "官网"
+    },
+    {
+      "name": "纽创信安",
+      "url": "https://osr-tech.jobs.feishu.cn/255687/position/list",
+      "kind": "官网"
+    },
+    {
+      "name": "Apple",
+      "url": "https://jobs.apple.com/en-us/search?location=shenzhen-SHZ&team=internships-STDNT-INTRN",
+      "kind": "官网"
+    },
+    {
+      "name": "Arm",
+      "url": "https://careers.arm.com/business/custom_fields.experiencelevel/intern/33099/5",
+      "kind": "官网"
+    },
+    {
+      "name": "新思科技",
+      "url": "https://careers.synopsys.com/location/china-jobs/44408/1814991/2",
+      "kind": "官网"
+    },
+    {
+      "name": "AMD",
+      "url": "https://careers.amd.com/students/",
+      "kind": "官网"
+    },
+    {
+      "name": "瑞萨电子",
+      "url": "https://careers.smartrecruiters.com/RenesasElectronics",
+      "kind": "官网"
+    },
+    {
+      "name": "高通",
+      "url": "https://careers.qualcomm.com/careers?query=Intern&location=Shenzhen",
+      "kind": "官网"
+    },
+    {
+      "name": "BOSS直聘",
+      "url": "https://www.zhipin.com/web/geek/jobs?city=101280600&query=%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+      "kind": "平台",
+      "search": "https://www.zhipin.com/web/geek/jobs?city=101280600&query="
+    },
+    {
+      "name": "猎聘",
+      "url": "https://www.liepin.com/zhaopin/?dq=050090&key=%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+      "kind": "平台",
+      "search": "https://www.liepin.com/zhaopin/?dq=050090&key="
+    },
+    {
+      "name": "实习僧",
+      "url": "https://www.shixiseng.com/interns?city=%E6%B7%B1%E5%9C%B3&keyword=%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+      "kind": "平台",
+      "search": "https://www.shixiseng.com/interns?city=%E6%B7%B1%E5%9C%B3&keyword="
+    },
+    {
+      "name": "牛客",
+      "url": "https://www.nowcoder.com/jobs/intern?query=%E6%B7%B1%E5%9C%B3%20%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+      "kind": "平台",
+      "search": "https://www.nowcoder.com/jobs/intern?query="
+    },
+    {
       "name": "锦鲤求职 · 深圳芯片实习",
       "url": "https://jinliqiuzhi.com/jobs/shenzhen/shixi/bandaoti-xinpian/",
       "kind": "平台"
@@ -131,5 +225,51 @@
       "url": "https://gdc.stu.edu.cn/Job/27115",
       "kind": "平台"
     }
-  ]
+  ],
+  "keywords": [
+    "数字IC设计工程师",
+    "数字设计工程师",
+    "数字电路设计工程师",
+    "数字集成电路设计工程师",
+    "数字芯片设计工程师",
+    "数字逻辑设计工程师",
+    "数字前端设计工程师",
+    "数字芯片前端设计工程师",
+    "数字前端开发工程师",
+    "数字IC前端工程师",
+    "芯片设计工程师",
+    "芯片开发工程师",
+    "处理器设计工程师",
+    "SoC设计工程师",
+    "SoC数字设计工程师",
+    "SoC系统设计工程师",
+    "SoC前端工程师",
+    "SoC芯片设计工程师",
+    "ASIC设计工程师",
+    "DDR数字设计工程师",
+    "DDR设计工程师",
+    "GPUIP设计工程师",
+    "IP设计工程师",
+    "ISP逻辑设计工程师",
+    "CIM数字设计工程师",
+    "逻辑设计与验证工程师",
+    "数字IC验证工程师",
+    "芯片DFT设计工程师",
+    "数字验证工程师",
+    "FPGA工程师",
+    "数字前中端设计工程师",
+    "SoC数字实现工程师",
+    "数字电路验证工程师",
+    "逻辑验证工程师",
+    "AI视觉芯片",
+    "MCU数字前端",
+    "RTL设计",
+    "CPU设计",
+    "NPU设计",
+    "SoC Design Engineer"
+  ],
+  "release": {
+    "version": "Cloud 2.1",
+    "summary": "收起来源目录并移除看板采集统计。增加 14 个企业官网及 BOSS 直聘、猎聘、实习僧、牛客公开搜索。新增 40 个岗位关键词，按职位地点核对深圳实习。"
+  }
 }
