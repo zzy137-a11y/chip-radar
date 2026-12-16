@@ -1,4 +1,4 @@
-# 芯职雷达 Cloud 3.0 · 深圳与上海数字 IC 实习
+# 芯职雷达 Cloud 3.1 · 深圳与上海数字 IC 实习
 
 项目在原仓库 [zzy137-a11y/chip-radar](https://github.com/zzy137-a11y/chip-radar) 持续开发。查看 [Actions](https://github.com/zzy137-a11y/chip-radar/actions) 的 deploy 结果确认发布状态。初始 4 条记录仅用于历史跟踪。页面可读取、出现投递按钮或截止日未到，都不能确认当地仍有名额。
 
@@ -71,3 +71,12 @@ Windows 运行 ./install-boss.ps1 安装或更新。依赖 Git、Python 3.10+ �
 BOSS 的带参数搜索仅供手动使用。本机检查无参数职位页发现的候选和已知无参数详情，也可在该目录 links.txt 每行提供一个可公开的完整详情网址。默认检查上限 10 条，不保证命中两个城市。只有审核过白名单字段的公司、职位、工作城市、日期、状态及无参数链接会写入公开仓库 boss.json。不会同步个人资料、聊天内容、登录配置、带参数网址或浏览器数据。同步使用本机 Git Credential Manager，仅快进推送。失败则保留 pending.json 下次重试。独立配置仍可能触发 IP 验证。
 
 Workday 入口检查各企业公开站点地图，列表可能只覆盖部分岗位。已找到的职位使用官网 JobPosting 的 datePosted 字段，未知日期不做推算。
+
+
+## Edge 助手 1.0
+
+[安装与使用](edge-helper/使用说明.txt) · [下载 ZIP](https://zzy137-a11y.github.io/chip-radar/chip-radar-edge.zip)
+
+仅用户点击后注入当前支持的职位页。独立的本机岗位库不连接云端或开机任务。BOSS 为首要适配目标，其余三站试验支持。真实页面结构、登录和访问规则会影响效果。
+
+在 Windows 上安装 Playwright 和 Edge 后运行 `python test_edge_helper.py --edge`。测试使用一次性浏览器配置和拦截的离线样例，仅临时测试副本添加四站权限来代替工具栏点击。发布版不含长期网站权限。

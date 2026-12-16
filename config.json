@@ -317,8 +317,8 @@
     "SoC Design Engineer"
   ],
   "release": {
-    "version": "Cloud 3.0",
-    "summary": "增加深圳与上海 Base 地点筛选，精简四项筛选，补充芯片企业官网职位和 Windows 本地 BOSS 采集入口。"
+    "version": "Cloud 3.1",
+    "summary": "新增 Edge 辅助收录扩展。手动预览、核对后保存深圳与上海的芯片实习，个人岗位库支持去重、按地点筛选和 CSV 导出。记录仅在本机保存。"
   },
   "details": [
     {

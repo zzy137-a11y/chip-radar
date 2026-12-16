@@ -2,6 +2,7 @@
 import argparse, json, shutil, os
 from pathlib import Path
 import tracker
+from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parent
 
@@ -12,6 +13,11 @@ def build():
     site.mkdir(exist_ok=True)
     shutil.copyfile(ROOT/'dashboard.html', site/'index.html')
     (site/'.nojekyll').touch()
+    helper = ROOT / 'edge-helper'
+    if helper.is_dir():
+        with ZipFile(site/'chip-radar-edge.zip','w',ZIP_DEFLATED) as package:
+            for name in ('manifest.json','index.html','library.html','style.css','app.js','parser.js','icon.png','使用说明.txt'):
+                package.write(helper/name, 'edge-helper/'+name)
     (site/'jobs.json').write_text(json.dumps({'jobs': state['jobs'], 'last_attempt': state.get('last_attempt'), 'last_success': state.get('last_success')}, ensure_ascii=False, indent=2), encoding='utf-8')
     print('Built website:', len(state['jobs']), 'records')
 

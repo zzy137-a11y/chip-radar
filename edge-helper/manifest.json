@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "芯职雷达助手",
+  "version": "1.0.0",
+  "description": "手动预览并保存深圳、上海芯片实习岗位。数据仅存本机。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "芯职雷达 · 收录当前页"
+  },
+  "options_page": "library.html"
+}
