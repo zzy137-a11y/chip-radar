@@ -1,3 +1,11 @@
+## Cloud 4.0 · Edge 助手 1.1.0
+
+新增 11 个官网入口，另查寒武纪及中兴实习项目、北森实习专栏与字节跳动关键词页。Moka 识别标签、学历和城市并尝试最多三次公开翻页。新增字节跳动 3 条、英伟达 2 条上海相关实习记录，均待核实。新增渠道尚未取得可确认的深圳增量。
+
+助手提取页面可见学历和日薪。在 BOSS 预览保存后，到本站点扩展的“合并到当前看板”。岗位在页面内存中按详情链接去重，刷新恢复云端视图。未改变既有 Windows 任务。
+
+参考 [career-agent](https://github.com/mengxi111/career-agent) 企业配置、[Hiring-Radar](https://github.com/simonlin1212/Hiring-Radar) 分站适配思路与 [BossMark](https://github.com/RunMintOn/BossMark) 本地管理思路，自行实现。
+
 ## Cloud 3.1.2 · Edge 助手 1.0.2
 
 扩展支持 BOSS 首页精选职位和最新职位卡片，提示缺少实习标识的数量，无链接卡片可补填详情网址。

@@ -131,6 +131,11 @@ def nodes(obj):
         for v in obj.get('@graph',[]): yield from nodes(v)
 
 def category(title, body):
+    if re.search('SoC能效优化.*(?:手机助手|移动OS)',title,re.I): return ''
+    if re.search('物理实现|ESL建模',title) and '芯片' in title: return '相关方向'
+    if re.search('技术文档|项目支持|招聘运营|法务|数字化应用',title): return ''
+    if re.search('Power Analysis and Optimization Intern|Silicon Co-design Intern|系统验证实习生|IC开发工程师',title,re.I):
+        return '相关方向' if re.search(r'ASIC|RTL|Verilog|GPU/SOC|数字电路|芯片设计',body,re.I) else ''
     if re.search(r'(?<![a-z])IP(?![a-z])',title,re.I) and not re.search(r'芯片|IP设计|RTL|ASIC|SoC|硬件|digital|hardware|silicon|verilog',title+' '+body,re.I): return ''
     if re.search(r'design verification|digital implementation|formal verification',title,re.I) and not OTHER.search(title):
         return '相关方向' if re.search('RTL|ASIC|SoC|Verilog|digital design|EDA',body,re.I) else ''
@@ -271,7 +276,7 @@ def identity(x):
 
 def merge(old,new):
     for x in new:
-        idx=next((i for i,y in enumerate(old) if (clean_url(y['url'])==clean_url(x['url']) and (not x['source'].startswith('官网') or x['official'] or x['title']==y['title'])) or (x['official'] and x['official'] in (y.get('official'),y['url'])) or (x['company']!='未标明公司' and identity(x)==identity(y) and cities(x) & cities(y) and not (x.get('official') and y.get('official') and x['official']!=y['official']))),None)
+        idx=next((i for i,y in enumerate(old) if (clean_url(y['url'])==clean_url(x['url']) and (not x['source'].startswith('官网') or x['official'] or (x['title']==y['title'] and cities(x) & cities(y)))) or (x['official'] and x['official'] in (y.get('official'),y['url'])) or (x['company']!='未标明公司' and identity(x)==identity(y) and cities(x) & cities(y) and not (x.get('official') and y.get('official') and x['official']!=y['official']))),None)
         if idx is None: old.append(x); continue
         y=old[idx]; z={**y,**{k:v for k,v in x.items() if v}}
         z['first_seen']=y['first_seen']; z['last_seen']=max(y['last_seen'],x['last_seen'])
@@ -312,9 +317,9 @@ def collect(url,source,follow):
         output=[]
         for title,city,pub in rows:
             obj=job(source.removeprefix('官网 · '),title,city,pub,'',url,source,
-                    url if detail else '',status='已结束' if detail and CLOSED.search(text[:300]) else '待核实')
+                    url if detail else '',body=text.split('相关推荐')[0] if detail else '',status='已结束' if detail and CLOSED.search(text[:300]) else '待核实')
             if obj: output.append(obj)
-        return output,[clean_url(u) for u in employers.anchors(url,cards,category)] if follow else []
+        return output,list(dict.fromkeys(clean_url(u) for u in employers.anchors(url,cards,category) if clean_url(u))) if follow else []
     if host==platforms.BOSS and (follow or not platforms.boss_detail(url)):
         raise ValueError('BOSS 参数搜索仅供手动访问，后台限无参数职位入口及详情')
     if follow and host in platforms.PATHS:
@@ -398,6 +403,8 @@ def update():
             continue
         for url,label in platforms.queries(s,cfg.get('keywords',[]),now().date().toordinal()):
             scan(url,('官网 · ' if s['kind']=='官网' else '')+s['name'],label,True)
+    for name,url in cfg.get('intern_lists',[]):
+        scan(url,'官网 · '+name,name+' · 实习专栏',True)
     queue=list(dict.fromkeys(queue))
     # Keep already discovered Shenzhen internships ahead of mixed campus listings.
     queue.sort(key=lambda u: (not source_for(u,cfg).startswith('官网'), 'jinliqiuzhi.com' in u))

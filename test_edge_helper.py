@@ -30,6 +30,7 @@ def integration():
         config=path/'manifest.json'
         manifest=json.loads(config.read_text('utf8'))
         manifest['host_permissions']=['https://www.'+h+'.com/*' for h in ('zhipin','liepin','nowcoder','shixiseng')]
+        manifest['host_permissions'].append('https://zzy137-a11y.github.io/*')
         config.write_text(json.dumps(manifest),'utf8')
         eid=''.join(chr(97+int(x,16)) for x in hashlib.sha256(str(path).encode('utf-16-le')).hexdigest()[:32])
         base='chrome-extension://'+eid+'/'
@@ -41,7 +42,7 @@ def integration():
             errors=[]
             popup.on('pageerror',lambda e:errors.append(str(e)))
             popup.goto(base+'index.html')
-            assert popup.evaluate('chrome.runtime.getManifest().version')=='1.0.2'
+            assert popup.evaluate('chrome.runtime.getManifest().version')=='1.1.0'
             page=ctx.new_page()
             sample=''
             page.route('**/*',lambda r:r.fulfill(content_type='text/html; charset=utf-8',body=sample))
@@ -75,6 +76,7 @@ def integration():
                 assert row.locator('input[type=text]').nth(1).input_value()=='深圳市元芯动力科技'
                 assert row.locator('select').input_value()=='深圳'
                 assert '3个月' in row.inner_text()
+                assert '200-400元/天' in row.inner_text() and '本科' in row.inner_text()
                 assert '缺少实习标识 1 条' in popup.inner_text('#msg')
             popup.evaluate("""document.querySelector('#all').click(); document.querySelector('#save').click()""")
             expect(popup.locator('#msg')).to_contain_text('请填写对应岗位')
@@ -120,6 +122,19 @@ def integration():
             for url in ['nowcoder.com/jobs/detail/456','liepin.com/job/123.shtml','shixiseng.com/intern/inn_test']:
                 preview(url,'<h1>SoC实习生</h1><div class="job-area">上海</div><div class="company-name">乙公司</div>')
                 assert popup.locator('article').count()==1
+            import tracker
+            template=(ROOT.parent/'template.html').read_text('utf8')
+            sample=template.replace('__PAYLOAD__',json.dumps({'state':{'jobs':[]},'sources':[]}))
+            page.goto('https://zzy137-a11y.github.io/chip-radar/')
+            page.bring_to_front()
+            for _ in range(2):
+                popup.evaluate('mergeBoard()')
+                expect(page.locator('#rows .title')).to_have_count(2)
+            page.evaluate("document.querySelector('#city').value='上海';draw()")
+            expect(page.locator('#rows .title')).to_have_count(1)
+            assert '个人收录' in page.inner_text('#rows')
+            page.reload()
+            expect(page.locator('#rows .title')).to_have_count(0)
             lib=ctx.new_page()
             lib.set_default_timeout(4500)
             lib.goto(base+'library.html')

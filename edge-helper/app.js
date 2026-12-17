@@ -152,7 +152,37 @@ function download(){
   setTimeout(()=>URL.revokeObjectURL(a.href),10000);
 }
 
+const dashboard='https://zzy137-a11y.github.io/chip-radar/';
+function onDashboard(url){
+  return url && url.split(/[?#]/)[0]===dashboard;
+}
+async function mergeBoard(){
+  const [tab]=await chrome.tabs.query({active:true,currentWindow:true});
+  if(!onDashboard(tab.url)) return message('请在芯职雷达网站打开助手。');
+  const rows=(await read()).map(({company,title,city,source,category,published,first,last,url,duration})=>
+    ({company,title,city,source,category,published,first,last,url,duration}));
+  const [{result}]=await chrome.scripting.executeScript({
+    target:{tabId:tab.id},args:[dashboard,rows],func:(base,data)=>{
+      if(location.origin+location.pathname!==base)return;
+      const target=document.getElementById('localBoard');
+      if(!target)return;
+      target.dataset.rows=JSON.stringify(data);
+      target.dispatchEvent(new Event('chip-radar-preview'));
+      delete target.dataset.rows;
+      return target.textContent;
+    }
+  });
+  message(result||'请刷新芯职雷达网站后重试。');
+}
 if($('scan')){
+  $('merge').onclick=()=>mergeBoard().catch(()=>message('请重新打开扩展后重试。'));
+  chrome.tabs.query({active:true,currentWindow:true}).then(([tab])=>{
+    if(onDashboard(tab?.url)){
+      $('bridge').hidden=false;
+      $('scan').hidden=true;
+      $('help').hidden=true;
+    }
+  });
   $('scan').onclick=scan;
   $('open').onclick=()=>chrome.runtime.openOptionsPage();
   $('save').onclick=()=>save().catch(()=>message('本机写入失败，请检查存储空间。'));

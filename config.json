@@ -272,6 +272,61 @@
       "name": "Marvell",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
       "kind": "官网"
+    },
+    {
+      "name": "中科寒武纪",
+      "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "壁仞科技",
+      "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "思特威",
+      "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "中兴通讯",
+      "url": "https://app.mokahr.com/campus-recruitment/zte/46903#/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "行芯科技",
+      "url": "https://app.mokahr.com/campus-recruitment/phlexing/100123#/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "珠海全志科技",
+      "url": "https://campus.allwinnertech.com/campus-recruitment/allwinnertech/146026#/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "恒玄科技",
+      "url": "https://bestechnic.zhiye.com/intern/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "佰维存储",
+      "url": "https://biwin1.zhiye.com/intern/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "得一微电子",
+      "url": "https://yeestor.zhiye.com/intern/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "江波龙",
+      "url": "https://longsys.zhiye.com/intern/jobs",
+      "kind": "官网"
+    },
+    {
+      "name": "杰华特微电子",
+      "url": "https://joulwatt.zhiye.com/intern/jobs",
+      "kind": "官网"
     }
   ],
   "keywords": [
@@ -317,8 +372,8 @@
     "SoC Design Engineer"
   ],
   "release": {
-    "version": "Cloud 3.1.2",
-    "summary": "扩展支持 BOSS 首页精选职位和最新职位卡片，提示缺少实习标识的数量，无链接卡片可补填详情网址。"
+    "version": "Cloud 4.0",
+    "summary": "新增 11 个官网入口与 5 条深沪相关官网实习记录，助手支持将个人岗位合并到当前看板。"
   },
   "details": [
     {
@@ -356,7 +411,49 @@
     {
       "company": "英伟达",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-TOP-Floorplan-Intern--2027_JR2027469"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/power-analysis-and-optimization-intern---2027_jr2025535"
     }
   ],
-  "public_postings": []
+  "public_postings": [],
+  "intern_lists": [
+    [
+      "中科寒武纪",
+      "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs?project=100008669"
+    ],
+    [
+      "中科寒武纪",
+      "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs?project=100104477"
+    ],
+    [
+      "中兴通讯",
+      "https://app.mokahr.com/campus-recruitment/zte/46903#/jobs?project=100076448"
+    ],
+    [
+      "清微智能",
+      "https://tsingmicro.zhiye.com/intern/jobs"
+    ],
+    [
+      "联发科技",
+      "https://mediatek.zhiye.com/intern/jobs"
+    ],
+    [
+      "字节跳动",
+      "https://jobs.bytedance.com/campus/position?keywords=RTL"
+    ],
+    [
+      "字节跳动",
+      "https://jobs.bytedance.com/campus/position?keywords=SoC"
+    ],
+    [
+      "字节跳动",
+      "https://jobs.bytedance.com/campus/position?keywords=ASIC"
+    ]
+  ]
 }

@@ -84,7 +84,7 @@ function scanPage() {
   const cards = single ? [null] : [...document.links].filter(a =>
     visible(a) && a.origin===location.origin && detail.test(a.pathname));
   const candidates=cards.map(link=>({link}));
-  if (grid) {
+  if (grid || (source==='BOSS直聘' && !single && !cards.length)) {
     // Some home cards open through a click handler and expose no detail URL.
     // Preview those separately. Never invent a URL or link them to the home page.
     const roots=new Set();
@@ -109,11 +109,11 @@ function scanPage() {
     if (root.innerText.length > 2000 && !single) continue;
     count++;
     const heading = source==='BOSS直聘' && single && document.title.match(/「(\S+)\s+(.+?)招聘」[-_](.+?)招聘-BOSS直聘/);
-    const gridTitle=grid && [...root.querySelectorAll('.job-name,.job-title,.job-title-text,.job-info .name,.job-card-header .name,h3')].find(visible);
+    const gridTitle=(grid || unlinked) && [...root.querySelectorAll('.job-name,.job-title,.job-title-text,.job-info .name,.job-card-header .name,h3')].find(visible);
     const label=gridTitle?.innerText?.trim().split('\n')[0] || link?.innerText.trim().split('\n')[0] || '';
     const full=gridTitle?.title || link?.title || '';
-    const gridName=grid && label && full.startsWith(label.replace(/(?:…|\.{3})$/,'')) ? full : '';
-    const title = gridName || (grid && label) || first(root,'.job-name,.job-title,.intern-name,.job-title-text,h1') ||
+    const gridName=(grid || unlinked) && label && full.startsWith(label.replace(/(?:…|\.{3})$/,'')) ? full : '';
+    const title = gridName || ((grid || unlinked) && label) || first(root,'.job-name,.job-title,.intern-name,.job-title-text,h1') ||
       heading?.[2] || link?.innerText.trim().split('\n')[0] || '';
     if (!single && !/实习|intern|天\s*[/／]\s*周/i.test(title+' '+root.innerText)) { noIntern++; continue; }
     const boss = !single && source==='BOSS直聘' ? bossFields(root) : null;
@@ -129,8 +129,10 @@ function scanPage() {
     if (place && !city && /杭州|北京|广州|南京|成都|苏州|武汉|西安|合肥|长沙|厦门/.test(place)) continue;
     if (!single && (!intern || !title)) { if(!intern) noIntern++; continue; }
     const closed = /已结束|已下线|已关闭|已下架|停止招聘/.test(text);
+    const degree=text.match(/学历不限|本科及以上|硕士及以上|博士|硕士|本科|大专/)?.[0] || '';
+    const salary=text.match(/\d{2,4}(?:\s*[-~至]\s*\d{2,4})?\s*元\s*[/／]\s*天/)?.[0] || '';
     items.set(url || 'preview-'+count,{url,source,title,company,city,intern,closed,
-      duration:[days?.[0],months?.[0]].filter(Boolean).join(' · '),
+      duration:[days?.[0],months?.[0],degree,salary].filter(Boolean).join(' · '),
       published:date ? [date[1],date[2].padStart(2,'0'),date[3].padStart(2,'0')].join('-') : ''});
   }
   return {count,noIntern,items:[...items.values()],single};
@@ -138,8 +140,8 @@ function scanPage() {
 
 function classify(title) {
   if (/销售|模拟电路|射频|品牌|知识产权|网安|安全运营|运维|软件|算法工程师|编译器|固件|驱动|UI设计|机械|专利|software|marketing|firmware/i.test(title)) return '';
-  if (!/数字\s*(?:IC|设计|芯片|逻辑|电路|前端|验证|实现|集成电路)|芯片.{0,6}(?:设计|验证|前端|开发|DFT)|IC设计|处理器设计|逻辑设计|微架构|AI芯片|GPUIP|IP设计|IP验证|全定制存算|(?<![a-z])(?:RTL|SoC|ASIC|FPGA|CPU|GPU|NPU|RISC-V|DDR|digital design|digital IC|design verification)(?![a-z])/i.test(title)) return '';
-  return /验证|后端|中端|DFT|FPGA|综合|verification|physical design|数字实现/i.test(title)?'相关方向':'核心设计';
+  if (!/数字\s*(?:IC|设计|芯片|逻辑|电路|前端|验证|实现|集成电路)|芯片.{0,6}(?:设计|验证|前端|开发|DFT)|IC设计|处理器设计|逻辑设计|微架构|AI芯片|GPUIP|IP设计|IP验证|全定制存算|芯片架构|集成电路设计|逻辑验证|处理器微架构|数字逻辑|芯片开发|(?<![a-z])(?:RTL|SoC|ASIC|FPGA|CPU|GPU|NPU|RISC-V|DDR|digital design|digital IC|design verification)(?![a-z])/i.test(title)) return '';
+  return /验证|后端|中端|物理实现|ESL建模|DFT|FPGA|综合|verification|physical design|数字实现/i.test(title)?'相关方向':'核心设计';
 }
 
 function safeDate(value) {

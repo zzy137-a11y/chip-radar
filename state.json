@@ -116,6 +116,22 @@
       "platform_url": "https://jinliqiuzhi.com/jobs/571233.html"
     },
     {
+      "company": "英伟达",
+      "title": "Power Analysis and Optimization Intern - 2027",
+      "location": "China, Shanghai",
+      "published": "2026-09-15",
+      "deadline": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/power-analysis-and-optimization-intern---2027_jr2025535",
+      "source": "官网 · 英伟达",
+      "official": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/power-analysis-and-optimization-intern---2027_jr2025535",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
       "company": "字节跳动",
       "title": "IP设计实习生（AI芯片） - 芯片研发",
       "location": "北京、上海、深圳",
@@ -131,6 +147,22 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
       "platform_url": "https://jinliqiuzhi.com/jobs/564087.html"
+    },
+    {
+      "company": "英伟达",
+      "title": "Silicon Co-design Intern - 2027",
+      "location": "China, Shanghai",
+      "published": "2026-09-12",
+      "deadline": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1",
+      "source": "官网 · 英伟达",
+      "official": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     },
     {
       "company": "英伟达",
@@ -274,6 +306,54 @@
       "note": "",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "字节跳动",
+      "title": "【实习】AI芯片的架构/物理实现和系统设计（AI芯片）-芯片研发",
+      "location": "上海",
+      "published": "",
+      "deadline": "",
+      "url": "https://jobs.bytedance.com/campus/position/7628834529873381637/detail",
+      "source": "官网 · 字节跳动",
+      "official": "https://jobs.bytedance.com/campus/position/7628834529873381637/detail",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "官网职位 A188206A，当地名额待核实",
+      "date_note": "未公开发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "字节跳动",
+      "title": "ESL建模（AI芯片）实习生 - 芯片研发",
+      "location": "北京、上海",
+      "published": "",
+      "deadline": "",
+      "url": "https://jobs.bytedance.com/campus/position/7684190028444338437/detail",
+      "source": "官网 · 字节跳动",
+      "official": "https://jobs.bytedance.com/campus/position/7684190028444338437/detail",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "官网职位 A217191A，当地名额待核实",
+      "date_note": "未公开发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "字节跳动",
+      "title": "芯片架构实习生（存算与AI） - 芯片研发",
+      "location": "北京、上海、杭州",
+      "published": "",
+      "deadline": "",
+      "url": "https://jobs.bytedance.com/campus/position/7702383984022079749/detail",
+      "source": "官网 · 字节跳动",
+      "official": "https://jobs.bytedance.com/campus/position/7702383984022079749/detail",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "官网职位 A241461A，当地名额待核实",
+      "date_note": "未公开发布日期",
+      "first_seen": "2026-12-17",
       "last_seen": "2026-12-17"
     }
   ],
@@ -1062,11 +1142,123 @@
     {
       "name": "详情上限",
       "result": "本轮仅处理前 60 个候选，其余未核实"
+    },
+    {
+      "name": "中科寒武纪 · 职位列表",
+      "result": "上线抽查，页面含 32 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "壁仞科技 · 职位列表",
+      "result": "上线抽查，页面含 30 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "思特威 · 职位列表",
+      "result": "上线抽查，页面含 30 个职位链接或实习记录，1 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 1,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "中兴通讯 · 职位列表",
+      "result": "上线抽查，页面含 36 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "行芯科技 · 职位列表",
+      "result": "上线抽查，页面含 4 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "珠海全志科技 · 实习专栏",
+      "result": "上线抽查，页面含 0 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "恒玄科技 · 实习专栏",
+      "result": "上线抽查，页面含 3 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "佰维存储 · 实习专栏",
+      "result": "上线抽查，页面含 0 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "得一微电子 · 实习专栏",
+      "result": "上线抽查，页面含 0 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "江波龙 · 实习专栏",
+      "result": "上线抽查，页面含 9 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "杰华特微电子 · 实习专栏",
+      "result": "上线抽查，页面含 1 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "中科寒武纪 · 实习专栏",
+      "result": "上线抽查，页面含 13 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "中科寒武纪 · 实习专栏",
+      "result": "上线抽查，页面含 12 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "中兴通讯 · 实习专栏",
+      "result": "上线抽查，页面含 32 个职位链接或实习记录，2 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 2,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "清微智能 · 实习专栏",
+      "result": "上线抽查，页面含 2 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "联发科技 · 实习专栏",
+      "result": "上线抽查，页面含 0 个职位链接或实习记录，0 个待核详情，未确认新增深沪匹配",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
     }
   ],
   "last_attempt": "2026-12-17 12:38:25",
   "last_success": "2026-12-17 12:38:25",
-  "new_count": 0,
-  "run_message": "本轮解析 12 条匹配记录（含重复）；新增 0 条；12 个页面解析出岗位。",
+  "new_count": 5,
+  "run_message": "本次人工补查官网，名额待核实。",
   "deployment": "2026-12-17 12:38:25 北京时间 · 例行采集，复查已有记录和新增线索。 本次新增 0 条。"
 }
