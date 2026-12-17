@@ -33,22 +33,111 @@ function check(parent,text,selected){
   l.prepend(el);
   return el;
 }
+function showDetails(card,j){
+  const tags=techTags(j);
+  const strip=node(card,'div','','skills');
+  for(const tag of tags)node(strip,'span',tag);
+  if(!j.duties&&!j.requirements)return;
+  const details=node(card,'details');
+  node(details,'summary','岗位职责与要求');
+  for(const [title,body] of [['岗位职责',j.duties],['任职要求',j.requirements]]){
+    if(body){
+      node(details,'strong',title);
+      node(details,'p',body,'description');
+    }
+  }
+}
+
+// Follow only the tab the user chose. Never navigate, click, or auto-save.
+let watcher=null, signature='', pending='', generation=0;
+function stopFollow(){
+  generation++;
+  clearInterval(watcher);
+  watcher=null;
+  if($('follow')) $('follow').checked=false;
+}
+async function followTab(){
+  stopFollow();
+  const run=generation;
+  const [chosen]=await chrome.tabs.query({active:true,currentWindow:true});
+  if(run!==generation)return;
+  if(!chosen?.url?.startsWith('https://www.zhipin.com/')){
+    message('请先在 BOSS 职位页点击工具栏的助手图标授权。');return;
+  }
+  if(run!==generation)return;
+  $('actions').hidden=true;
+  $('rows').replaceChildren();
+  message('正在等待当前职位内容稳定…');
+  $('follow').checked=true;
+  signature='';pending='';
+  let busy=false;
+  watcher=setInterval(async()=>{
+    if(busy || document.hidden || run!==generation)return;
+    busy=true;
+    try{
+      const [tab]=await chrome.tabs.query({active:true,currentWindow:true});
+      if(run!==generation)return;
+      if(tab?.id!==chosen.id || !tab.url?.startsWith('https://www.zhipin.com/')){
+        stopFollow();message('已切换标签页，跟随已停止。');return;
+      }
+      const [{result}]=await chrome.scripting.executeScript({target:{tabId:chosen.id},func:scanPage});
+      if(run!==generation)return;
+      if(!result || result.error){stopFollow();$('rows').replaceChildren();$('actions').hidden=true;message(result?.error||'页面不可用。');return}
+      const next=JSON.stringify(result);
+      if(next===signature){pending='';return}
+      if(next!==pending){
+        pending=next;
+        $('actions').hidden=true;
+        $('rows').replaceChildren();
+        message('职位已切换，正在核对卡片和详情…');signature='';return;
+      }
+      signature=next;
+      await scan(result,run);
+    }catch{
+      if(run===generation){stopFollow();message('跟随已停止，请在职位页重新打开助手。')}
+    }finally{busy=false}
+  },1200);
+}
+
+function setupPanel(){
+  const panel=location.search==='?panel';
+  document.body.classList.toggle('panel',panel);
+  $('panel').hidden=panel || !chrome.sidePanel?.open;
+  $('watch').hidden=!panel;
+  chrome.windows.getCurrent().then(win=>{
+    $('panel').onclick=()=>chrome.sidePanel.open({windowId:win.id})
+      .then(()=>window.close()).catch(()=>message('无法打开侧边栏，请使用当前弹窗预览。'));
+  });
+  $('follow').onchange=()=>{$('follow').checked?followTab():stopFollow()};
+  const pause=()=>{
+    if(watcher){stopFollow();message('已暂停跟随，保留当前编辑。保存后可重新勾选。')}
+  };
+  $('rows').addEventListener('input',pause);
+  $('rows').addEventListener('focusin',ev=>{if(ev.target.matches('input[type=text],select'))pause()});
+  $('all').addEventListener('change',pause);
+  $('save').addEventListener('click',stopFollow);
+  window.addEventListener('pagehide',stopFollow);
+}
+
 const entries=[];
-async function scan(){
+async function scan(result=null,run=generation){
   $('scan').disabled=true;
   $('rows').replaceChildren();
   entries.length=0;
   $('actions').hidden=true;
   message('正在检查当前职位页…');
   try{
+    if(!result){
     const [tab]=await chrome.tabs.query({active:true,currentWindow:true});
     if (!/^https:\/\/www\.(zhipin|liepin|nowcoder|shixiseng)\.com\//.test(tab?.url||'')){
       message('请在支持的招聘网站打开职位页，再点击扩展。');
       return;
     }
-    const [{result}]=await chrome.scripting.executeScript({target:{tabId:tab.id},func:scanPage});
+    [{result}]=await chrome.scripting.executeScript({target:{tabId:tab.id},func:scanPage});
+    }
     if(result.error){message(result.error);return}
     const saved=await store.get(null);
+    if(run!==generation)return;
     let existing=0;
     for (const j of result.items){
       j.published=safeDate(j.published);
@@ -61,7 +150,8 @@ async function scan(){
       }
       const card=node($('rows'),'article');
       const bar=node(card,'div','','bar');
-      const pick=check(bar,old?'已收录 · 选中可更新':j.source,!!j.url && !old && !!j.city && !!j.company && j.intern);
+      if(j.detail){card.classList.add('matched');node(card,'strong','已匹配当前详情','label')}
+      const pick=check(bar,old?'已收录 · 选中可更新':j.source,!!j.url && !old && !!j.city && !!j.company && j.intern && (!watcher || !!j.detail));
       if(j.url) link(bar,j,'查看原页 ↗');
       else node(bar,'span','原卡片未提供详情链接','meta');
       const title=edit(card,'职位',j.title);
@@ -74,11 +164,12 @@ async function scan(){
       if(manual) manual.placeholder='https://www.zhipin.com/job_detail/…';
       const confirm=j.intern?null:check(card,'已核实为实习岗位',false);
       node(card,'div',[classify(j.title)||'请核对方向',j.duration,j.published||'未公开发布日期','待核实'].filter(Boolean).join(' · '),'meta');
+      showDetails(card,j);
       entries.push({j,pick,title,company,city,confirm,manual});
     }
     $('actions').hidden=!entries.length;
     $('all').checked=entries.length>0 && entries.every(e=>e.pick.checked);
-    message('检查 '+result.count+' 条，缺少实习标识 '+result.noIntern+' 条，候选 '+entries.length+' 条，已收录 '+existing+' 条。'+
+    message((result.warning?result.warning+'\n':'')+'检查 '+result.count+' 条，缺少实习标识 '+result.noIntern+' 条，候选 '+entries.length+' 条，已收录 '+existing+' 条。'+
       (entries.length?'请核对信息后保存。':'请打开单个职位详情再试。已结束或不匹配的岗位不会保存。'));
   }catch{ message('未能读取页面。请刷新职位页，再打开扩展。') }
   finally{$('scan').disabled=false}
@@ -109,6 +200,7 @@ async function save(){
     const old=saved[key(j)];
     changes[key(j)]={url:j.url,source:j.source,title:name,company:org,city:city.value,category,
       status:'待核实',published:j.published||old?.published||'',duration:j.duration||old?.duration||'',
+      duties:j.detail?j.duties:old?.duties||'',requirements:j.detail?j.requirements:old?.requirements||'',
       first:old?.first||today,last:today};
   }
   await store.set(changes);
@@ -122,7 +214,7 @@ let shown=[];
 async function draw(){
   const q=$('q').value.trim().toLowerCase();
   shown=(await read()).filter(j=>j.city.includes($('city').value) &&
-    [j.company,j.title,j.source,j.category].join(' ').toLowerCase().includes(q))
+    [j.company,j.title,j.source,j.category,j.duties,j.requirements,...techTags(j)].join(' ').toLowerCase().includes(q))
     .sort((a,b)=>b.published.localeCompare(a.published)||b.first.localeCompare(a.first));
   $('rows').replaceChildren();
   message(shown.length?'当前显示 '+shown.length+' 条':'未找到记录。请在招聘页点击扩展，预览并保存岗位。');
@@ -132,6 +224,7 @@ async function draw(){
     link(card,j,j.title+' ↗');
     node(card,'div',j.company+' · '+j.city);
     node(card,'div',[j.source,j.category,j.duration,j.status].filter(Boolean).join(' · '),'meta');
+    showDetails(card,j);
     const bar=node(card,'div','','bar');
     node(bar,'span',(j.published?'发布 '+j.published:'发布日期未知')+' · 收录 '+j.first,'meta');
     node(bar,'button','移除','remove').onclick=async()=>{
@@ -141,8 +234,8 @@ async function draw(){
 }
 
 function download(){
-  const cols=['title','company','city','source','category','published','duration','status','first','last','url'];
-  const rows=[['岗位','公司','地点','平台','方向','发布日期','实习要求','状态','首次收录','最近收录','链接'],...shown.map(j=>cols.map(k=>j[k]))];
+  const cols=['title','company','city','source','category','published','duration','status','first','last','url','duties','requirements','tags'];
+  const rows=[['岗位','公司','地点','平台','方向','发布日期','实习要求','状态','首次收录','最近收录','链接','岗位职责','任职要求','技术标签'],...shown.map(j=>cols.map(k=>k==='tags'?techTags(j).join(' / '):j[k]||''))];
   const cell=v=>'"'+(/^\s*[=+\-@]/.test(v)?"'":'')+v.replaceAll('"','""')+'"';
   const blob=new Blob(['\ufeff',rows.map(r=>r.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});
   const a=document.createElement('a');
@@ -183,7 +276,8 @@ if($('scan')){
       $('help').hidden=true;
     }
   });
-  $('scan').onclick=scan;
+  setupPanel();
+  $('scan').onclick=()=>{stopFollow();scan()};
   $('open').onclick=()=>chrome.runtime.openOptionsPage();
   $('save').onclick=()=>save().catch(()=>message('本机写入失败，请检查存储空间。'));
   $('all').onchange=()=>entries.forEach(e=>e.pick.checked=$('all').checked);

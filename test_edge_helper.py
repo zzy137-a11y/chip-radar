@@ -13,7 +13,7 @@ ROOT = Path(__file__).parent / 'edge-helper'
 class ManifestTests(unittest.TestCase):
     def test_permissions(self):
         manifest=json.loads((ROOT/'manifest.json').read_text('utf8'))
-        self.assertEqual(set(manifest['permissions']), {'activeTab','scripting','storage'})
+        self.assertEqual(set(manifest['permissions']), {'activeTab','scripting','storage','sidePanel'})
         for field in ['host_permissions','content_scripts','background']:
             self.assertNotIn(field,manifest)
         for page in (manifest['action']['default_popup'],manifest['options_page']):
@@ -42,7 +42,7 @@ def integration():
             errors=[]
             popup.on('pageerror',lambda e:errors.append(str(e)))
             popup.goto(base+'index.html')
-            assert popup.evaluate('chrome.runtime.getManifest().version')=='1.1.0'
+            assert popup.evaluate('chrome.runtime.getManifest().version')=='2.0.0'
             page=ctx.new_page()
             sample=''
             page.route('**/*',lambda r:r.fulfill(content_type='text/html; charset=utf-8',body=sample))
@@ -59,6 +59,62 @@ def integration():
                 return f"""<li><a class="job-name" href="/job_detail/{code}.html?securityId=secret">{title}</a>
                     <span class="company-name">{company}</span><span class="job-area">{city}</span>
                     <p>5天/周 6个月</p><p>2026-12-01 刷新</p></li>"""
+            split="""<ul>
+              <li class="active"><a class="job-name" href="/job_detail/test1.html">RTL设计实习生</a>
+                <span class="company-name">甲芯片</span><span class="job-area">深圳</span>4-6K</li>
+              <li><a class="job-name" href="/job_detail/test2.html">数字验证实习生</a>
+                <span class="company-name">乙芯片</span><span class="job-area">上海</span></li></ul>
+              <div class="job-detail-box"><h1>RTL设计实习生</h1><div class="company-name">甲芯片</div>
+              <div class="job-sec-text">岗位职责：负责 RTL 设计与 AXI 接口开发<br>任职要求：熟悉 SystemVerilog 和 UVM<br>联系邮箱 hr@example.com</div></div>"""
+            preview('zhipin.com/web/geek/jobs',split)
+            expect(popup.locator('.matched')).to_have_count(1)
+            assert '4-6K' in popup.inner_text('.matched')
+            assert 'AXI' in popup.inner_text('.matched .skills')
+            assert 'hr@example' not in popup.locator('.matched').text_content()
+            popup.evaluate("document.querySelector('#save').click()")
+            expect(popup.locator('#msg')).to_contain_text('新增 2')
+            stored=popup.evaluate("chrome.storage.local.get(null)")
+            record=stored['job:https://www.zhipin.com/job_detail/test1.html']
+            assert 'AXI' in record['duties'] and 'UVM' in record['requirements']
+            assert not stored['job:https://www.zhipin.com/job_detail/test2.html']['duties']
+            popup.evaluate('chrome.storage.local.clear()')
+            changed=split.replace('class="active"','').replace('<li>','<li class="active">')
+            preview('zhipin.com/web/geek/jobs',changed)
+            assert not popup.locator('.matched').count()
+            assert '未附加' in popup.inner_text('#msg')
+            preview('zhipin.com/web/geek/jobs',split.replace('甲芯片</div>','丙芯片</div>'))
+            assert not popup.locator('.matched').count()
+            preview('zhipin.com/job_detail/test3.html','<div class="job-banner"><h1>CPU设计实习生</h1></div><div class="job-sec-text">要求掌握 RISC-V 与 RTL 设计</div>')
+            assert 'RISC-V' in popup.inner_text('.matched .skills')
+            print('PASS matching, stale selection, conflicting company, tags and local JD')
+            # Load the actual panel document. In a headless test it lives in a
+            # background tab, so emulate a visible side panel for its timer.
+            panel=ctx.new_page()
+            panel.set_default_timeout(8000)
+            panel.on('pageerror',lambda e:errors.append(str(e)))
+            panel.goto(base+'index.html?panel')
+            assert panel.is_visible('#follow')
+            panel.evaluate("Object.defineProperty(document,'hidden',{get:()=>false})")
+            sample=split
+            page.goto('https://www.zhipin.com/web/geek/jobs')
+            page.bring_to_front()
+            panel.evaluate("document.querySelector('#follow').click()")
+            expect(panel.locator('.matched')).to_have_count(1,timeout=9000)
+            expect(panel.locator('article input:checked')).to_have_count(1)
+            page.evaluate("""()=>{
+              const cards=document.querySelectorAll('li');
+              cards[0].className='';cards[1].className='active';
+              document.querySelector('h1').innerText='数字验证实习生';
+              document.querySelector('.job-detail-box .company-name').innerText='乙芯片';
+              document.querySelector('.job-sec-text').innerText='职责：负责数字验证开发，使用 VCS';
+            }""")
+            expect(panel.locator('.matched .skills')).to_contain_text('VCS',timeout=9000)
+            assert 'AXI' not in panel.inner_text('.matched .skills')
+            panel.evaluate("document.querySelector('.matched input[type=text]').dispatchEvent(new Event('input',{bubbles:true}))")
+            assert not panel.is_checked('#follow')
+            assert not errors,errors
+            panel.close()
+            print('PASS live selection changes and pause on edit')
             home="""<h2>精选职位</h2><h2>最新职位</h2><ul>
               <li><a href="/job_detail/home1.html?ka=private">
                <div class="job-name" title="AI FPGA开发实习生">AI FPGA开发实习生…</div>

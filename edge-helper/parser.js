@@ -84,7 +84,7 @@ function scanPage() {
   const cards = single ? [null] : [...document.links].filter(a =>
     visible(a) && a.origin===location.origin && detail.test(a.pathname));
   const candidates=cards.map(link=>({link}));
-  if (grid || (source==='BOSS直聘' && !single && !cards.length)) {
+  if (source==='BOSS直聘' && !single) {
     // Some home cards open through a click handler and expose no detail URL.
     // Preview those separately. Never invent a URL or link them to the home page.
     const roots=new Set();
@@ -130,12 +130,64 @@ function scanPage() {
     if (!single && (!intern || !title)) { if(!intern) noIntern++; continue; }
     const closed = /已结束|已下线|已关闭|已下架|停止招聘/.test(text);
     const degree=text.match(/学历不限|本科及以上|硕士及以上|博士|硕士|本科|大专/)?.[0] || '';
-    const salary=text.match(/\d{2,4}(?:\s*[-~至]\s*\d{2,4})?\s*元\s*[/／]\s*天/)?.[0] || '';
+    const salary=text.match(/\d{2,4}(?:\s*[-~至]\s*\d{2,4})?\s*元\s*[/／]\s*天/)?.[0] || text.match(/\d{1,2}(?:\.\d+)?\s*[-–~]\s*\d{1,2}(?:\.\d+)?\s*K(?:·\d+薪)?|\d{4,5}(?:-\d{4,5})?元[/／]月/i)?.[0] || '';
     items.set(url || 'preview-'+count,{url,source,title,company,city,intern,closed,
       duration:[days?.[0],months?.[0],degree,salary].filter(Boolean).join(' · '),
       published:date ? [date[1],date[2].padStart(2,'0'),date[3].padStart(2,'0')].join('-') : ''});
   }
-  return {count,noIntern,items:[...items.values()],single};
+  // Bind the visible description to one posting only. A stale selection is
+  // safer to leave unmatched than to attach to a newly selected company.
+  let warning='';
+  if(source==='BOSS直聘'){
+    const desc=[...document.querySelectorAll('.job-sec-text,.job-detail-section .text,.job-description,.job-desc,.job-detail-content .text,.job-detail-body .text,.job-sec .text,[class*="job-description"]')]
+      .filter(el=>visible(el) && !el.closest('.recommend-list,.job-recommend,.similar-jobs') && el.innerText.trim().length>=8);
+    const box=desc.find(el=>!desc.some(other=>other!==el && el.contains(other)));
+    if(box){
+      const pane=box.parentElement.closest('.job-detail-container,.job-detail-box,.job-detail-wrap,.job-detail-panel,.job-detail,.job-detail-content,.job-detail-right,.job-detail-card,[class*="job-detail-container"]');
+      const norm=s=>(s||'').normalize('NFKC').replace(/\s+/g,'').toLowerCase();
+      const active=[...document.querySelectorAll('li.active,li.selected,.job-card-wrapper.active,.job-card-box.active,.job-card.active,[aria-selected=true]')]
+        .filter(visible).map(el=>el.querySelector('a[href*="/job_detail/"]')).filter(Boolean);
+      const selected=new Set(active.map(a=>a.origin+a.pathname));
+      let target=single?items.get(location.origin+location.pathname):null;
+      if(!single && pane){
+        const title=first(pane,'.job-title .job-name,.job-name,.job-title,h1,.job-detail-header .name');
+        const company=first(pane,'.company-name,.company-info .name,.company-info h3,.company-title,.company-name-text');
+        const direct=[...pane.querySelectorAll('a[href*="/job_detail/"]')].filter(a=>
+          visible(a)&&a.origin===location.origin&&detail.test(a.pathname)&&!a.closest('.recommend-list,.similar-jobs'));
+        const urls=new Set(direct.map(a=>a.origin+a.pathname));
+        const matches=[...items.values()].filter(j=>j.url && norm(title)===norm(j.title)
+          && (!company || !j.company || norm(company)===norm(j.company))
+          && (!selected.size || selected.has(j.url)) && (!urls.size || urls.has(j.url)));
+        if(matches.length===1 && selected.size<=1 && urls.size<=1 &&
+           (selected.size || urls.size || (company && matches[0].company))) {
+          target=matches[0];
+          if(!target.company)target.company=company;
+        }
+      }
+      if(!target) warning='详情与卡片尚未匹配，未附加正文。等页面加载完成或打开独立详情页再试。';
+      else {
+        const text=box.innerText.split(/相似职位|猜你喜欢|工作地址|公司介绍|感兴趣的职位|工商信息|其他职位|看过该职位/)[0]
+          .split('\n').map(line=>line.trim()).filter(l=>l && !/微信|电话|邮箱|联系方式|简历投递|联系我|QQ[:：]|@|https?:|1[3-9]\d{9}/i.test(l))
+          .join('\n').slice(0,5000);
+        const split=text.search(/任职(?:要求|资格|条件)|岗位要求|职位要求|任职标准|招聘要求|Qualifications|Requirements/i);
+        target.duties=(split<0?text:text.slice(0,split)).replace(/^(?:职位描述|工作职责|岗位职责|岗位描述)[：:\s]*/,'').trim();
+        target.requirements=split<0?'':text.slice(split).replace(/^[^：:\n]{1,18}[：:\n]\s*/,'').trim();
+        target.detail=true;
+        if(pane && !single && !target.city){
+          const loc=first(pane,'.job-location,.job-area,.job-address,.job-position,.job-limit span:first-child');
+          target.city=[...new Set(loc.match(/深圳|上海/g)||[])].join(' / ');
+        }
+      }
+    }
+  }
+  return {count,noIntern,items:[...items.values()].sort((a,b)=>Number(!!b.detail)-Number(!!a.detail)),single,warning};
+}
+
+function techTags(j){
+  const text=[j.title,j.duties,j.requirements].join(' ');
+  return ['SystemVerilog','Verilog','VHDL','UVM','RTL','AXI','AHB','APB','AMBA','RISC-V','SoC','FPGA',
+    'ASIC','CPU','GPU','NPU','DDR','PCIe','STA','CDC','DFT','Lint','VCS','Verdi','Chisel','Tcl','Python','微架构','综合','时序分析','低功耗']
+    .filter(tag=>new RegExp('(?<![a-z])'+tag.replace('SystemVerilog','System\\s*Verilog').replace('RISC-V','RISC[- ]?V')+'(?![a-z])','i').test(text));
 }
 
 function classify(title) {

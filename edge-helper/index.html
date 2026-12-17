@@ -1,7 +1,9 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>芯职雷达 · 个人岗位库</title><link rel="stylesheet" href="style.css">
-<body><header><img src="icon.png" alt="" width="36"><div><small>CHIP RADAR　/　个人版 1.1.0</small><h1>芯职雷达助手</h1></div></header><main>
+<body><header><img src="icon.png" alt="" width="36"><div><small>CHIP RADAR　/　个人版 2.0.0</small><h1>芯职雷达助手</h1></div></header><main>
 <div class="bar"><button id="scan">预览当前页</button><button class="light" id="open">个人岗位库</button></div>
-<div id="bridge" hidden><p>仅将个人岗位显示在当前芯职雷达标签页。刷新即移除，不上传。</p><button id="merge">合并到当前看板</button></div><p id="help">打开 BOSS 直聘首页精选职位、最新职位、搜索列表或详情，再点击预览。仅收录深圳、上海芯片实习。猎聘、牛客、实习僧为试验支持。</p>
+<button id="panel" class="light" hidden>打开侧边栏 ↗</button>
+<div id="watch" hidden><label><input type="checkbox" id="follow"> 跟随当前 BOSS 标签页</label><div class="meta">切换岗位后自动更新预览。编辑时暂停，保存需手动确认。</div></div>
+<div id="bridge" hidden><p>仅将个人岗位显示在当前芯职雷达标签页。刷新即移除，不上传。</p><button id="merge">合并到当前看板</button></div><p id="help">打开 BOSS 直聘首页精选职位、最新职位、搜索列表或详情，再点击预览。选中左侧岗位，等右侧描述加载后预览。仅收录深圳、上海芯片实习。猎聘、牛客、实习僧为试验支持。</p>
 <div class="bar" id="actions" hidden><label><input id="all" type="checkbox" checked> 全选</label><button id="save">保存所选</button></div><p role="status" id="msg"></p><section id="rows"></section>
 <footer>仅保存在此浏览器 · 不上传 GitHub · 不自动投递</footer></main><script src="parser.js"></script><script src="app.js"></script></body></html>
