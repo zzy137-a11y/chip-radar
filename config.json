@@ -1024,7 +1024,7 @@
     },
     {
       "name": "德赛西威",
-      "url": "https://yesv-desaysv.jobs.feishu.cn/campus",
+      "url": "https://yesv-desaysv.jobs.feishu.cn/campus/position/list",
       "kind": "官网",
       "level": 2,
       "evidence": "可读取职位列表",
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "影石",
-      "url": "https://arashivision.jobs.feishu.cn/campus",
+      "url": "https://arashivision.jobs.feishu.cn/campus/position/list",
       "kind": "官网",
       "level": 2,
       "evidence": "可读取职位列表",
@@ -1632,8 +1632,8 @@
     "Low Power Design"
   ],
   "release": {
-    "version": "Cloud 5.1",
-    "summary": "企业目录扩展至 183 家，按实测标注采集等级，补充实习专栏与每日异常检查。整合 92 个检索词与 8 组技术方向，支持搜索职位职责中的技术词。补录昆仑芯及深圳国微电子实习，名额待核实。"
+    "version": "Cloud 6.0",
+    "summary": "新增独立应届校招看板，沿用深圳、上海及芯片方向筛选。保持 183 家企业，补充校招专栏，独立抽查职位详情和地点，区分单页读齐、跨页读取与数量缺口。"
   },
   "details": [
     {
@@ -1822,6 +1822,56 @@
     [
       "鼎阳科技",
       "https://siglent.zhiye.com/intern/jobs"
+    ]
+  ],
+  "campus_lists": [
+    [
+      "芯海科技",
+      "https://chipsea.zhiye.com/campus/jobs"
+    ],
+    [
+      "量旋科技",
+      "https://spinq.zhiye.com/campus/jobs"
+    ],
+    [
+      "恒玄科技",
+      "https://bestechnic.zhiye.com/campus/jobs"
+    ],
+    [
+      "佰维存储",
+      "https://biwin1.zhiye.com/campus/jobs"
+    ],
+    [
+      "得一微电子",
+      "https://yeestor.zhiye.com/campus/jobs"
+    ],
+    [
+      "江波龙",
+      "https://longsys.zhiye.com/campus/jobs"
+    ],
+    [
+      "杰华特微电子",
+      "https://joulwatt.zhiye.com/campus/jobs"
+    ],
+    [
+      "长江存储",
+      "https://ymtc-campus.zhiye.com/campus/jobs"
+    ],
+    [
+      "深圳国微电子",
+      "https://szssmec1.zhiye.com/campus/jobs"
+    ],
+    [
+      "昆仑芯",
+      "https://kunlunxin1.zhiye.com/custom/xiaoyuan?hideAll=true"
+    ],
+    [
+      "经纬恒润",
+      "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/jobs"
+    ],
+    [
+      "小米集团",
+      "https://xiaomi.jobs.f.mioffice.cn/campus/position?keywords=%E8%8A%AF%E7%89%87"
     ]
   ]
 }

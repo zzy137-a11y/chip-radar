@@ -19,7 +19,7 @@ def build():
         with ZipFile(site/'chip-radar-edge.zip','w',ZIP_DEFLATED) as package:
             for name in ('manifest.json','index.html','library.html','style.css','app.js','parser.js','icon.png','使用说明.txt'):
                 package.write(helper/name, 'edge-helper/'+name)
-    (site/'jobs.json').write_text(json.dumps({'jobs': state['jobs'], 'last_attempt': state.get('last_attempt'), 'last_success': state.get('last_success')}, ensure_ascii=False, indent=2), encoding='utf-8')
+    (site/'jobs.json').write_text(json.dumps({'jobs': state['jobs'], 'graduates': state.get('graduates',[]), 'last_attempt': state.get('last_attempt'), 'last_success': state.get('last_success')}, ensure_ascii=False, indent=2), encoding='utf-8')
     print('Built website:', len(state['jobs']), 'records')
 
 def publish_snapshot():
@@ -53,5 +53,8 @@ if __name__ == '__main__':
         if os.getenv('GITHUB_EVENT_NAME')=='push':
             publish_snapshot()
         else:
+            if os.getenv('RADAR_BROWSER'):
+                import depth
+                depth.refresh()
             tracker.update()
     build()

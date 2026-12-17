@@ -147,6 +147,7 @@ def category(title, body):
         return '相关方向' if re.search('RTL|ASIC|SoC|Verilog|digital design|EDA',body,re.I) else ''
     if OTHER.search(title): return ''
     if '芯片硬件研发' in title and re.search('RTL设计|Verilog',body,re.I): return '核心设计'
+    if not ROLE.search(title) and re.search('芯片验证|IC验证|处理器核验证',title,re.I): return '相关方向'
     if not ROLE.search(title):
         expanded=directions.expanded(title,body)
         if expanded: return expanded
@@ -316,6 +317,8 @@ class OfficialClosure(Exception):
     pass
 
 
+DEPTH_CACHE={}
+
 def collect(url,source,follow):
     host=parse.urlsplit(url).hostname or ''
     dynamic=os.environ.get('RADAR_BROWSER')
@@ -324,7 +327,12 @@ def collect(url,source,follow):
             text,cards=Page(fetch(url)).text,[]
         else:
             if not allowed(url): raise ValueError('robots 未允许或无法读取')
-            text,cards=employers.render(url)
+            cached=DEPTH_CACHE.get(url) if follow else None
+            if cached and cached.get('text') and not cached.get('error') and cached.get('pages') and (cached.get('cards') or '分享列表全部' in cached['text']):
+                text,cards=cached['text'],cached['cards']
+                boards.observation.update(quality.measure(url,text,cards+cached.get('project_links',[]),boards.total(text),cached['pages']>1))
+            else:
+                text,cards=employers.render(url)
         if not follow and re.search(r'(?m)^(?:该|当前)?职位已(?:下线|关闭)$',text[:120]):
             raise OfficialClosure(url)
         rows=list(employers.listings(url,text,cards))
@@ -360,6 +368,10 @@ def collect(url,source,follow):
             item=job(source.removeprefix('官网 · '),title,loc,'','',link,source,link,body=body)
             if item: rows.append(item)
         return rows,[]
+    if follow and bytedance.supports(url) and DEPTH_CACHE.get(url,{}).get('cards'):
+        return [],[clean_url(link) for link,label in DEPTH_CACHE[url]['cards']
+                   if bytedance.supports(link) and '实习' in ''.join(label.splitlines()[:2])
+                   and (category(label.splitlines()[0],'') or directions.candidate(label.splitlines()[0]))]
     if bytedance.supports(url) and os.environ.get('RADAR_BROWSER'):
         if not allowed(url): raise ValueError('robots 未允许或无法读取')
         text=bytedance.render(url)
@@ -467,11 +479,12 @@ def update():
         if j.get('official') and j['source'].startswith('官网') and j.get('location'):
             h=health.setdefault(j['company'],{})
             h['level']=max(4,h.get('level',0))
-    state={'health':health,'history':history,'jobs':jobs,'report':report,'last_attempt':now().strftime('%Y-%m-%d %H:%M:%S'),'last_success':now().strftime('%Y-%m-%d %H:%M:%S') if ok else state.get('last_success',''),'new_count':len(jobs)-old_count,'run_message':f'本轮解析 {len(new)} 条匹配记录（含重复）；新增 {len(jobs)-old_count} 条；{ok} 个页面解析出岗位。' if ok else '本轮未取得可识别结果；保留历史记录，不能视为没有岗位。'}
-    preview='例行采集，复查已有记录和新增线索。'
+    retained={k:state[k] for k in ('graduates','graduate_new','depth') if k in state}
+    state={**retained,'health':health,'history':history,'jobs':jobs,'report':report,'last_attempt':now().strftime('%Y-%m-%d %H:%M:%S'),'last_success':now().strftime('%Y-%m-%d %H:%M:%S') if ok else state.get('last_success',''),'new_count':len(jobs)-old_count,'run_message':f'本轮解析 {len(new)} 条匹配记录（含重复）；新增 {len(jobs)-old_count} 条；{ok} 个页面解析出岗位。' if ok else '本轮未取得可识别结果；保留历史记录，不能视为没有岗位。'}
+    preview='每日实习与校招复查，新增校招 '+str(state.get('graduate_new',0))+' 条，复核分页与详情。'
     if os.getenv('GITHUB_EVENT_NAME')=='push':
         preview=cfg.get('release',{}).get('version','')+' · '+cfg.get('release',{}).get('summary','')
-    state['deployment']=state['last_attempt']+' 北京时间 · '+preview+' 本次新增 '+str(state['new_count'])+' 条。'
+    state['deployment']=state['last_attempt']+' 北京时间 · '+preview+' 实习新增 '+str(state['new_count'])+' 条。'
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as summary:
             print('## 芯职雷达更新说明',state['deployment'],sep='\n\n',file=summary)
