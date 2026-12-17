@@ -23,6 +23,9 @@ def card(u,label):
     lines=[x.strip() for x in label.splitlines() if x.strip() not in ('','急','热','置顶','热招','急招')]
     if len(lines)<2:return
     title=lines[0]
+    if '#/jobs/' in u and urlsplit(u).hostname=='recruit.inovance.com':
+        m=re.search(r'工作地点\n([^\n]+)\n学历要求\n[^\n]+\n发布时间\n('+DATE+')',label)
+        if m:return title,m[1],m[2],''
     if '/position/' in u:
         m=re.match(r'(.{1,80}?)(校招正式|正式|校招实习|日常实习|实习)',lines[1])
         if m:return title,m[1],'',lines[1]
@@ -36,6 +39,17 @@ def card(u,label):
         return title,lines[1].split('|')[-1],pub[1] if pub else '',lines[1]
 
 def detail(u,text):
+    host=urlsplit(u).hostname
+    if host=='careers.arm.com' and 'The Role' in text:
+        m=re.search(r'(?m)^([^\n]+)\nJob ID\s+\S+\s+Date posted\s+[^\n]+\s+Location\s+([^\n]+)\s+Category\s+([^\n]+)',text)
+        if m:return m[1],m[2],'',m[3]
+    if host=='careers.synopsys.com' and 'Job Description' in text:
+        m=re.search(r'Search Jobs\n+([^\n]+)\n *([^\n]+, China)\n',text)
+        if m:return m[1],m[2],'',''
+    if host=='recruit.inovance.com' and DUTY.search(text):
+        m=re.search(r'返回职位列表\n([^\n]+)\n业务板块\n[^\n]+\n工作地点\n([^\n]+)\n学历要求\n[^\n]+\n发布时间\n('+DATE+')',text)
+        if m:return m[1],m[2],m[3],''
+
     if not DUTY.search(text) or t.CLOSED.search(text[:220]): return
     head=DUTY.split(text,1)[0]
     if '/custom/xiangqing' in u:
@@ -84,6 +98,31 @@ def role(name,url,fields,body='',direct=True):
             j['category']='相关方向'
     return j
 
+# These sites publish full descriptions inline. Limit location evidence to a
+# single role's block, excluding the office addresses in the footer.
+INLINE={
+ '爱协生':r'^([^\n]{2,55}) (?:若干|\d+[人名]) (\S+) ('+DATE+r')$',
+ '昂瑞微':r'^[一二三四五六七八九十]+、([^\n]+)\s+工作地点：([^\n]+)',
+ '中科蓝讯':r'^[ \u00a0]*([^\n]{2,35}工程师(?:（[^\n]+）)?)[ \u00a0]*$',
+ '芯翼信息':r'^([^\n]+)\s+([^\n]+)\s+(?:专科|本科|硕士研究生)\s+(?=岗位职责)',
+ '乐鑫科技':r'^([^\n]+实习生[^\n]*)\n日常实习\n[^\n]+\n([^\n]+)\n\d{4} 年',
+ '一生一芯':r'^\d{2} ([^\n]+)\s+招聘人数',
+ '中新赛克':r'^([^\n]{2,24}工程师[^\n]{0,12})\n[^\n]{1,12}?(南京|深圳|上海)(?:本科|硕士|博士)',
+ '上海贝岭':r'^([^\n]+)\s+\d+\s+工作年限\s+([^\n]+)\s+工作地点',
+}
+
+def inline(name,text):
+    matches=list(re.finditer(INLINE[name],text,re.M))
+    for i,m in enumerate(matches):
+        block=text[m.end():matches[i+1].start() if i+1<len(matches) else None]
+        if m.lastindex==1:
+            place=re.search(r'工作地点[:：\s]+([^\n]+)',block)
+            city=place[1] if place else ''
+        else:city=m[2].strip()
+        if not re.search(r'珠海|南京|北京|上海|深圳|成都|苏州|杭州|西安|合肥|武汉|广州',city):continue
+        kind='校招' if name in ('爱协生','昂瑞微','中科蓝讯') and '校园招聘' in text else ''
+        yield (m[1].strip(),city,m[3] if name=='爱协生' else '',kind),bool(len(block.strip())>55 and re.search(r'岗位职责|工作职责|任职要求|岗位要求|职位描述|任职资格|1、',block))
+
 def analyze(d):
     url=d['url'];name=d['name'];text=d.get('text','')
     cards=dict(d.get('cards',[]))
@@ -101,7 +140,8 @@ def analyze(d):
         count=len(rows) or None
     elif name=='汇川技术':
         rows=[(title,city,date,'校招') for title,city,date in re.findall(r'(?m)^(【[^\n]*校招[^\n]+)\n[\s\S]{0,110}?工作地点\n([^\n]+)\n学历要求\n[^\n]+\n发布时间\n('+DATE+')',text)]
-        count=text.count('发布时间\n') or None
+        count=len(cards) or text.count('发布时间\n') or None
+        if cards:rows=[]
     elif name=='赛昉科技':
         count=text.count('\n工作地点\n') or None
     elif name=='乐鑫科技':
@@ -110,11 +150,15 @@ def analyze(d):
         count=len(set(re.findall(r'(?m)^([^\n]+实习生[^\n]*)\n日常实习\n',text))) or None
     elif name in ('Arm','新思科技'):
         # Keep out the unrelated recommendations appended below the result list.
-        count=text.count('Job ID:') if name=='新思科技' else len(re.findall('(?im)^.*\\bIntern\\b.*$',text.split('Related Jobs')[0]))
+        count=len(cards) or None
         if name=='Arm':
-            count=len([lab for lab in cards.values() if re.search(r'\bIntern\b',lab,re.I)])
             m=re.search(r'(\d+) results found',text)
             total=int(m[1]) if m else None
+    embedded=list(inline(name,text)) if name in INLINE else []
+    embedded=list(dict.fromkeys(embedded))
+    if embedded:
+        rows=[fields for fields,ok in embedded]
+        count=len(rows)
     items={}
     def add(link,fields,body='',direct=True):
         j=role(name,link,fields,body,direct)
@@ -127,13 +171,22 @@ def analyze(d):
     for u,l in cards.items():
         fields=card(u,l)
         if fields:add(u,fields)
-    verified=0
+    verified=sum(ok for fields,ok in embedded)
+    if not cards and not rows and not d['details'] and ('/detail' in url or '#/job/' in url):
+        fields=detail(url,text)
+        if fields and LOC.search(fields[1]):
+            verified=1
+            count=1
+            add(url,fields,text)
     for u,body in d['details']:
         fields=detail(u,body)
         if u in cards and t.CLOSED.search(body[:220]):
             items={k:j for k,j in items.items() if j['url']!=u}
             continue
-        if not fields or not LOC.search(fields[1]):
+        if fields and not fields[1] and u in cards:
+            brief=card(u,cards[u])
+            if brief and brief[0]==fields[0]:fields=(fields[0],brief[1],fields[2],fields[3])
+        if not fields or not (LOC.search(fields[1]) or (name=="Arm" and ", " in fields[1])):
             if '工作地点：' in body and '职位方向：' in body and len(body)>350:verified+=1
             continue
         verified+=1

@@ -6,12 +6,23 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit, urljoin
 import boards
+import quality
 import tracker as t
 
 async def read(page):
     text=await page.locator('body').inner_text(timeout=4500)
     if re.search('安全验证|访问过于频繁|Security Verification|登录后查看|当前网页已关停',text[:500]):
         raise ValueError('访问受限')
+    if urlsplit(page.url).hostname in ('careers.arm.com','careers.synopsys.com') and await page.locator('#search-results-list,#search-results-jobs').count():
+        links=await page.locator('#search-results-list a[href*="/job/"],#search-results-jobs a[href*="/job/"]').evaluate_all("els=>els.map(a=>[a.href,a.innerText])")
+        return text,links
+    if urlsplit(page.url).hostname=='recruit.inovance.com':
+        links=await page.locator('a[href*="#/jobs/"]:visible').evaluate_all('''els=>els.map(a=>{
+            let box=a;
+            while(box.parentElement && !box.innerText.includes('发布时间'))box=box.parentElement;
+            return [a.href,box.querySelectorAll('a[href*="#/jobs/"]').length===1?box.innerText:a.innerText];
+        })''')
+        return text,links
     links=await page.locator('a[href]:visible').evaluate_all("""els=>els.filter(a=>!a.href.includes("#/job/") || !a.parentNode.className.startsWith("job-")).slice(0,700).map(a=>[a.href,a.innerText.slice(0,800)])""")
     return text,links
 
@@ -20,6 +31,8 @@ def candidates(url,links):
     for u,l in links:
         q=urlsplit(u)
         if not l.strip() or q.netloc!=p.netloc or q.scheme!='https': continue
+        if p.hostname=='recruit.inovance.com' and re.fullmatch('/jobs/[a-f0-9-]{36}',q.fragment):
+            yield u,l
         if q.fragment.startswith('/job/') and q.path==p.path or re.search(r'/position/[^/]+/detail|/custom/xiangqing|/job/[^/]+/|/jobs/MSZ|/jobs/detail/',q.path):
             yield u,l
 
@@ -46,9 +59,14 @@ async def probe(b,s):
                 raise ValueError('项目范围发生跳转')
         if not text.strip():raise ValueError('未读取到正文')
         if '系统正在维护' in text:raise ValueError('官网维护中')
+        arm=s['name']=='Arm'
+        if arm:
+            await p.wait_for_timeout(1600)
+            text,links=await read(p)
         start=boards.scope(p.url)
         seen=dict(candidates(u,links))
         beisen='分享列表全部' in text
+        d['cards']=list(seen.items())
         if start[1]=='jobs.bytedance.com':
             later=p.get_by_text('稍后再说',exact=True).first
             if await later.is_visible():await later.click(timeout=2500)
@@ -56,8 +74,19 @@ async def probe(b,s):
             if boards.total(text)==0:break
             if beisen:
                 await p.evaluate('window.scrollTo(0,document.documentElement.scrollHeight)')
+            elif arm and seen:
+                if len(seen)>=int(await p.locator('#search-results-jobs').get_attribute('data-results-count') or 1000):break
+                nxt=p.locator('#pagination-bottom a.next:not(.disabled)').first
+                if not await nxt.count():break
+                await nxt.evaluate('e=>e.click()')
+                await p.wait_for_timeout(2400)
+            elif s['name']=='新思科技':
+                nxt=p.locator('#pagination-bottom a.next:not(.disabled)').first
+                if not await nxt.count():break
+                await nxt.evaluate('e=>e.click()')
+                await p.wait_for_timeout(1800)
             elif seen:
-                more=p.locator('[title="下一页"]:visible,[aria-label="下一页"]:visible,button[class*="sd-Pagination-forward"]:visible,.ant-pagination-next:visible').first
+                more=p.locator('#pagination-bottom a.next:not(.disabled):visible,[title="下一页"]:visible,[aria-label="下一页"]:visible,button[class*="sd-Pagination-forward"]:visible,.ant-pagination-next:visible').first
                 if not await more.count() or await more.get_attribute('aria-disabled')=='true' or not await more.is_enabled():break
                 try:
                     await more.evaluate('e=>e.scrollIntoView({block:"center"})')
@@ -72,6 +101,8 @@ async def probe(b,s):
             else:break
             await p.wait_for_timeout(2400)
             dest=boards.scope(p.url)
+            if arm and dest[:2]==start[:2] and dest[2].rstrip('/')==urlsplit(u).path.rstrip('/')+'/5' and start[3:]==dest[3:]:
+                start=dest
             if dest!=start:
                 if not (dest[1].endswith('.jobs.feishu.cn') and start[:2]==dest[:2] and dest[2] in (start[2].rstrip('/')+'/position',start[2].rstrip('/')+'/position/list') and start[3:]==dest[3:]):break
                 start=dest
@@ -90,11 +121,32 @@ async def probe(b,s):
                     if not fresh.keys()-seen.keys():break
                 seen.update(fresh)
             d['pages']+=1
+            d['cards']=list(seen.items())
+            if not beisen and len(seen)==boards.total(text):break
+        if start[1]=='jobs.bytedance.com' and len(seen)<(boards.total(text) or 0):
+            # Live ordering can move a position across the boundary between requests.
+            steps=min(20,d['pages']-1)
+            for i in range(2*steps):
+                selector='[title="上一页"]:visible,[aria-label="上一页"]:visible,.ant-pagination-prev:visible' if i<steps else '[title="下一页"]:visible,[aria-label="下一页"]:visible,.ant-pagination-next:visible'
+                prev=p.locator(selector).first
+                if not await prev.count() or not await prev.is_enabled():break
+                try:
+                    await prev.click(timeout=2500)
+                    await p.wait_for_timeout(2300)
+                    if boards.scope(p.url)!=start:break
+                    back,links=await read(p)
+                    if boards.total(back)!=boards.total(text):break
+                    seen.update(candidates(u,links))
+                    d['rechecked']=d.get('rechecked',0)+1
+                    if len(seen)>=boards.total(text):break
+                except Exception:break
         d['cards']=list(seen.items())
         def priority(title):
             return 0 if t.category(title,'') else 1 if re.search('芯片|硬件研发|验证实习',title) else 2
         if beisen:
             nodes=p.locator('[class*="STJobTitle-"]:visible')
+            if not await nodes.count():
+                nodes=p.locator('[role="gridcell"] :is(div,span):visible').filter(has_text=re.compile(r'^[^\n]{2,75}\(J[0-9]+\)$'))
             titles=await nodes.all_inner_texts()
             def rank(i):
                 block=text.partition(titles[i]+'\n')[2][:70].splitlines()
@@ -111,7 +163,7 @@ async def probe(b,s):
                             d['details'].append([u,body[:9500]])
                         continue
                     sub=opened.pop()
-                    await sub.wait_for_timeout(3200)
+                    await sub.wait_for_timeout(5500)
                     if urlsplit(sub.url).hostname==start[1] and '/detail' in sub.url and await asyncio.to_thread(t.allowed,sub.url):
                         d['details'].append([sub.url,(await read(sub))[0][:9500]])
                     await sub.close()
@@ -119,7 +171,8 @@ async def probe(b,s):
         else:
             def rank_card(pair):
                 title=re.sub(r'^(急|热)\n','',pair[1]).split('\n')[0]
-                return priority(title),not t.CITY.search(pair[1][:120])
+                local=bool(t.CITY.search(pair[1][:120]+' '+pair[0].split('?')[0]))
+                return (not local,priority(title)) if arm else (priority(title),not local)
             ranked=sorted(seen.items(),key=rank_card)
             samples=ranked[:5]
             # Some campus boards only show location on the detail page.
@@ -134,6 +187,23 @@ async def probe(b,s):
                 except ValueError as ex:
                     if str(ex) in ('HTTP 403','HTTP 429','访问受限'):break
                 except Exception:pass
+                finally:await sub.close()
+        # Rotate old detail URLs independently of list presence. A missing URL,
+        # HTTP error, redirect, or access restriction never implies a closure.
+        prior=[v for v in s.get('tracked',[]) if urlsplit(v).hostname==start[1]
+               and v!=u and v not in dict(d['details']) and v.startswith('https://')]
+        if prior:
+            offset=(t.now().date().toordinal()*2)%len(prior)
+            for v in (prior[offset:]+prior[:offset])[:2]:
+                if not await asyncio.to_thread(t.allowed,v):continue
+                sub=await ctx.new_page()
+                try:
+                    await open_page(sub,v)
+                    if boards.scope(v)==boards.scope(sub.url):
+                        body=(await read(sub))[0]
+                        # Keep this evidence separate from list coverage and L4 sampling.
+                        if t.CLOSED.search(body[:220]):d.setdefault('closures',[]).append(v)
+                except Exception:continue
                 finally:await sub.close()
     except Exception as ex:d['error']=str(ex)[:70] if isinstance(ex,ValueError) else type(ex).__name__
     finally:await ctx.close()
@@ -157,9 +227,14 @@ async def sweep(root):
                 file.write_text(json.dumps(d,ensure_ascii=False),encoding='utf8')
         sources=cfg['sources']+[dict(name=n,url=u,kind='官网') for n,u in cfg.get('campus_lists',[])]
         # Queue each origin separately so one slow board cannot starve its next tenant.
+        tracked={}
+        for j in t.read('state.json',{}).get('graduates',[]):
+            if j.get('official') and j.get('status')!='已结束':
+                tracked.setdefault(j['company'],[]).append(j['official'])
         groups={}
         for i,s in enumerate(sources):
             if s['kind']=='官网':
+                s=dict(s,tracked=tracked.get(s['name'],[]))
                 groups.setdefault(urlsplit(s['url']).hostname,[]).append((i,s))
         async def group(entries):
             for i,s in entries:
@@ -170,6 +245,8 @@ async def sweep(root):
 def integrate(state,documents):
     import campus
     report={}
+    observed=[]
+    closures=set()
     previous={j['id']:j for j in state.get('graduates',[])}
     jobs=dict(previous)
     stats={}
@@ -186,6 +263,9 @@ def integrate(state,documents):
             old=jobs.get(key)
             if old:
                 j['first_seen']=old['first_seen']
+                short=re.fullmatch(r'(.+)等\s*(\d+)\s*个城市',j['location'])
+                if short and old['location'].startswith(short[1]+'、') and len(old['location'].split('、'))==int(short[2]):
+                    j['location']=old['location']
                 if not j['published'] and old.get('published'):
                     j.update(published=old['published'],date_note=old['date_note'])
                 if not j['official'] and old.get('official'):
@@ -193,20 +273,27 @@ def integrate(state,documents):
                 if not j.get('tags'):j['tags']=old.get('tags',[])
                 if old['status']=='已结束':j['status']='已结束'
             jobs[key]=j
+            observed.append(j)
         # An absent role is not proof of closure. Only accept explicit detail evidence.
         closed={url for url,body in d['details'] if url!=d['url'] and t.CLOSED.search(body[:220])}
+        closed.update(d.get('closures',[]))
+        closures.update(closed)
         for j in jobs.values():
             if j.get('official') in closed:j['status']='已结束'
         h.update(url=d['url'],matched=len(rows))
+        if d.get('rechecked'):h['rechecked']=d['rechecked']
         stats.setdefault(name,[]).append(h)
     for name,observations in stats.items():
         best=max(observations,key=lambda h:(h['level'],h['read'] or 0,h['details']))
         report[name]=dict(best,channels=observations) if len(observations)>1 else best
+    if documents:
+        quality.monitor(state,'graduates',observed,closures,max(d['at'][:10] for d in documents))
     state['graduates']=sorted(jobs.values(),key=lambda j:j.get('published',''),reverse=True)
     state['graduate_new']=len(jobs)-len(previous)
     prior=state.get('depth',{})
     for name,record in report.items():
         record['peak']=max(prior.get(name,{}).get('peak',0),record['level'])
+    quality.audit_channels(report,prior)
     state['depth']=report
     return state
 

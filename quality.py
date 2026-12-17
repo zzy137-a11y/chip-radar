@@ -64,3 +64,71 @@ def history(old,jobs,closed,day):
         event='复查' if ended and prev.get('ended') else '下架' if ended else '新增' if not prev else '变更' if sig!=prev['sig'] or prev['ended'] else '复查'
         result[key]=dict(day=day,sig=sig,ended=ended,event=event,company=j['company'])
     return result
+
+
+def audit_channels(current,previous):
+    """Compare like-for-like board scopes, retaining last successful count."""
+    for name,row in current.items():
+        old=previous.get(name,{})
+        by_url={v.get('url'):v for v in old.get('channels',[old])}
+        for channel in row.get('channels',[row]):
+            prev=by_url.get(channel['url'],{})
+            count=channel['read']
+            total=channel['total']
+            failed=bool(channel['error']) or (count is None and (prev.get('read') is not None or prev.get('audit',{}).get('failures')))
+            info=dict(level=channel['level'],count=count,total=total)
+            base=prev.get('audit',dict(count=prev.get('read') or 0))
+            audit=check(base,channel['checked'],info,failed)
+            if count is not None and total is not None and count>total:
+                audit['alerts'].append('读取数超过标注总数，需复查重复或范围变化')
+            if prev.get('details') and not channel['details'] and count:
+                audit['alerts'].append('本次未能验证详情地点')
+            channel['audit']=audit
+
+def monitor(state,track,observed,closed,day):
+    """Use stable official URLs. Initial imports are baselines, never openings."""
+    watch=state.setdefault('watch',{})
+    old=watch.setdefault(track,{})
+    events=watch.setdefault('events',[])
+    evidence=watch.setdefault('evidence',{})
+    for j in state.get(track,[]):
+        if j.get('official') and j.get('source','').startswith('官网'):
+            old.setdefault(sha256(j['official'].encode()).hexdigest()[:20],snapshot(j))
+    seen={}
+    for j in observed:
+        if j.get('official') and j.get('location') and j.get('source','').startswith('官网'):
+            seen[sha256(j['official'].encode()).hexdigest()[:20]]=snapshot(j)
+    ended={sha256(u.encode()).hexdigest()[:20] for u in closed}
+    for key in ended & old.keys():
+        seen[key]=old[key]
+    for key,item in seen.items():
+        prev=old.get(key)
+        name=item['company']
+        log=evidence.setdefault(name,dict(days=[],events=[]))
+        log['days']=sorted(set(log['days']+[day]))[-30:]
+        change=''
+        if key in ended:
+            if prev and not prev.get('ended'):change='下架'
+            item=dict(item,ended=True)
+        elif prev and prev.get('ended'):
+            continue
+        elif not prev:
+            change='新增'
+        else:
+            for field in ('published','deadline'):
+                if not item[field]:item[field]=prev[field]
+            if item!=prev:change='变更'
+        old[key]=item
+        if change:
+            log['events']=sorted(set(log['events']+[change]))
+            fields={'title':'职位','location':'地点','published':'发布日期','deadline':'截止日期'}
+            diff='，'.join(label+' '+(prev[k] or '未公开')+' → '+item[k] for k,label in fields.items() if prev[k]!=item[k]) if change=='变更' else ''
+            events.append(dict(day=day,track=track,event=change,company=name,title=item['title'],diff=diff,url=item['url']))
+    watch['events']=events[-200:]
+
+def snapshot(j):
+    return dict({k:j.get(k,'') for k in ('company','title','location','published','deadline')},
+                url=j['official'],ended=j.get('status')=='已结束')
+
+def proven(log):
+    return len(log.get('days',[]))>=3 and {'新增','变更','下架'}<=set(log.get('events',[]))

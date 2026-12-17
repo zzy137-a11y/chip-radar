@@ -3021,6 +3021,44 @@
       "id": "fb5d6161d5b1d09350f9"
     },
     {
+      "company": "爱协生",
+      "title": "数字IC设计工程师",
+      "location": "深圳",
+      "published": "2026-04-20",
+      "deadline": "",
+      "url": "https://www.aixiesheng.com/sss",
+      "source": "官网 · 爱协生",
+      "official": "",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "官网校招列表，按职位名查找",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [],
+      "track": "graduate",
+      "id": "2dda284a2ec08f3707a0"
+    },
+    {
+      "company": "爱协生",
+      "title": "FPGA工程师",
+      "location": "深圳",
+      "published": "2026-04-20",
+      "deadline": "",
+      "url": "https://www.aixiesheng.com/sss",
+      "source": "官网 · 爱协生",
+      "official": "",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "官网校招列表，按职位名查找",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [],
+      "track": "graduate",
+      "id": "43c8505f1e16b0ac1224"
+    },
+    {
       "company": "豪威集团",
       "title": "SH006-数字验证工程师(J11508)",
       "location": "上海市",
@@ -3446,7 +3484,12 @@
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "tags": [],
+      "tags": [
+        "Verilog",
+        "SystemVerilog",
+        "微架构",
+        "NPU"
+      ],
       "track": "graduate",
       "id": "77f358b3fc6fce737bb2"
     },
@@ -4344,9 +4387,28 @@
       ],
       "track": "graduate",
       "id": "fcd4c9cabac3c870ffce"
+    },
+    {
+      "company": "字节跳动",
+      "title": "IP设计工程师（AI芯片） - 芯片研发",
+      "location": "北京、上海、深圳",
+      "published": "",
+      "deadline": "",
+      "url": "https://jobs.bytedance.com/campus/position/7668223467760699653/detail",
+      "source": "官网 · 字节跳动",
+      "official": "https://jobs.bytedance.com/campus/position/7668223467760699653/detail",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "官网校招详情",
+      "date_note": "未公开发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [],
+      "track": "graduate",
+      "id": "2c39c996253de0aa3496"
     }
   ],
-  "graduate_new": 137,
+  "graduate_new": 3,
   "depth": {
     "华为海思": {
       "level": 0,
@@ -4362,15 +4424,23 @@
     },
     "字节跳动": {
       "level": 4,
-      "read": 187,
+      "read": 188,
       "total": 188,
       "pages": 19,
       "details": 5,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://jobs.bytedance.com/campus/position?keywords=%E8%8A%AF%E7%89%87",
-      "matched": 17,
-      "peak": 4
+      "matched": 18,
+      "rechecked": 18,
+      "peak": 4,
+      "audit": {
+        "count": 188,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "睿思芯科": {
       "level": 0,
@@ -4394,7 +4464,14 @@
       "error": "",
       "url": "https://tsingmicro.zhiye.com/campus/jobs",
       "matched": 2,
-      "peak": 4
+      "peak": 4,
+      "audit": {
+        "count": 49,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "云豹智能": {
       "level": 1,
@@ -4565,16 +4642,23 @@
       "peak": 4
     },
     "爱协生": {
-      "level": 1,
-      "read": null,
+      "level": 4,
+      "read": 10,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://www.aixiesheng.com/sss",
-      "matched": 0,
-      "peak": 1
+      "matched": 2,
+      "peak": 4,
+      "audit": {
+        "count": 10,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "敦泰科技": {
       "level": 1,
@@ -4601,16 +4685,23 @@
       "peak": 1
     },
     "一生一芯": {
-      "level": 1,
-      "read": null,
+      "level": 4,
+      "read": 9,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 9,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://ysyx.oscc.cc/job/team.html",
       "matched": 0,
-      "peak": 1
+      "peak": 4,
+      "audit": {
+        "count": 9,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "联发科": {
       "level": 1,
@@ -4721,28 +4812,42 @@
       "peak": 0
     },
     "Arm": {
-      "level": 2,
-      "read": 15,
+      "level": 4,
+      "read": 27,
       "total": 27,
-      "pages": 1,
-      "details": 0,
+      "pages": 2,
+      "details": 2,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://careers.arm.com/business/custom_fields.experiencelevel/intern/33099/5",
       "matched": 0,
-      "peak": 2
+      "peak": 4,
+      "audit": {
+        "count": 27,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "新思科技": {
-      "level": 2,
-      "read": 15,
+      "level": 4,
+      "read": 36,
       "total": null,
-      "pages": 1,
-      "details": 0,
+      "pages": 3,
+      "details": 3,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://careers.synopsys.com/location/china-jobs/44408/1814991/2",
       "matched": 0,
-      "peak": 2
+      "peak": 4,
+      "audit": {
+        "count": 36,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "AMD": {
       "level": 0,
@@ -4792,15 +4897,22 @@
       "matched": 1,
       "channels": [
         {
-          "level": 1,
-          "read": null,
+          "level": 4,
+          "read": 1,
           "total": null,
           "pages": 1,
-          "details": 0,
+          "details": 1,
           "checked": "2026-12-17",
           "error": "",
           "url": "https://spinq.zhiye.com/intern/detail?jobAdId=159668fc-835b-44bd-b35a-63432942264e",
-          "matched": 0
+          "matched": 0,
+          "audit": {
+            "count": 1,
+            "day": "2026-12-17",
+            "alerts": [],
+            "failures": 0,
+            "level": 4
+          }
         },
         {
           "level": 4,
@@ -4811,22 +4923,36 @@
           "checked": "2026-12-17",
           "error": "",
           "url": "https://spinq.zhiye.com/campus/jobs",
-          "matched": 1
+          "matched": 1,
+          "audit": {
+            "count": 15,
+            "day": "2026-12-17",
+            "alerts": [],
+            "failures": 0,
+            "level": 4
+          }
         }
       ],
       "peak": 4
     },
     "安克创新": {
       "level": 4,
-      "read": 21,
+      "read": 22,
       "total": 22,
       "pages": 3,
-      "details": 3,
+      "details": 5,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://anker-in.jobs.feishu.cn/campushirecn/position?keywords=%E8%8A%AF%E7%89%87",
       "matched": 2,
-      "peak": 4
+      "peak": 4,
+      "audit": {
+        "count": 22,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "小米集团": {
       "level": 4,
@@ -4876,15 +5002,22 @@
       "matched": 1,
       "channels": [
         {
-          "level": 1,
-          "read": null,
+          "level": 4,
+          "read": 1,
           "total": null,
           "pages": 1,
-          "details": 0,
+          "details": 1,
           "checked": "2026-12-17",
           "error": "",
           "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/job/f336a4d6-36cc-4176-9710-4ec19bb3a44c",
-          "matched": 0
+          "matched": 0,
+          "audit": {
+            "count": 1,
+            "day": "2026-12-17",
+            "alerts": [],
+            "failures": 0,
+            "level": 4
+          }
         },
         {
           "level": 4,
@@ -4895,7 +5028,14 @@
           "checked": "2026-12-17",
           "error": "",
           "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/jobs",
-          "matched": 1
+          "matched": 1,
+          "audit": {
+            "count": 456,
+            "day": "2026-12-17",
+            "alerts": [],
+            "failures": 0,
+            "level": 4
+          }
         }
       ],
       "peak": 4
@@ -5477,16 +5617,23 @@
       "peak": 4
     },
     "昂瑞微": {
-      "level": 1,
-      "read": null,
+      "level": 4,
+      "read": 7,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 7,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://www.onmicro.com.cn/xyzp/230.html",
       "matched": 0,
-      "peak": 1
+      "peak": 4,
+      "audit": {
+        "count": 7,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "泰凌微电子": {
       "level": 0,
@@ -5582,7 +5729,14 @@
       "error": "",
       "url": "https://intellif.zhiye.com/campus/jobs",
       "matched": 1,
-      "peak": 2
+      "peak": 2,
+      "audit": {
+        "count": 14,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 2
+      }
     },
     "重庆芯联微电子": {
       "level": 4,
@@ -5597,16 +5751,23 @@
       "peak": 4
     },
     "中科蓝讯": {
-      "level": 1,
-      "read": null,
+      "level": 4,
+      "read": 13,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 13,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://www.bluetrum.com/joinus/show.php?id=70",
       "matched": 0,
-      "peak": 1
+      "peak": 4,
+      "audit": {
+        "count": 13,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "深圳国微电子": {
       "level": 4,
@@ -6014,7 +6175,14 @@
       "error": "",
       "url": "https://sugon.zhiye.com/campus/jobs",
       "matched": 0,
-      "peak": 3
+      "peak": 3,
+      "audit": {
+        "count": 85,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 3
+      }
     },
     "广和通": {
       "level": 4,
@@ -6089,16 +6257,23 @@
       "peak": 1
     },
     "vivo": {
-      "level": 3,
+      "level": 4,
       "read": 26,
       "total": 26,
       "pages": 2,
-      "details": 0,
+      "details": 5,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://hr-campus.vivo.com/campus/jobs",
       "matched": 0,
-      "peak": 3
+      "peak": 4,
+      "audit": {
+        "count": 26,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "新华三": {
       "level": 4,
@@ -6485,16 +6660,23 @@
       "peak": 0
     },
     "芯翼信息": {
-      "level": 1,
-      "read": null,
+      "level": 4,
+      "read": 1,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://www.xinyisemi.com/cn/about-us/recruitment-position",
       "matched": 0,
-      "peak": 1
+      "peak": 4,
+      "audit": {
+        "count": 1,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "芯驰科技": {
       "level": 2,
@@ -6593,28 +6775,42 @@
       "peak": 4
     },
     "汇川技术": {
-      "level": 2,
-      "read": 20,
+      "level": 4,
+      "read": 296,
       "total": 296,
-      "pages": 1,
-      "details": 0,
+      "pages": 15,
+      "details": 3,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://recruit.inovance.com/#/campus/jobs",
       "matched": 0,
-      "peak": 2
+      "peak": 4,
+      "audit": {
+        "count": 296,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "亿联网络": {
-      "level": 3,
+      "level": 4,
       "read": 60,
       "total": 60,
       "pages": 3,
-      "details": 0,
+      "details": 4,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://yealink.zhiye.com/campus/jobs",
       "matched": 0,
-      "peak": 3
+      "peak": 4,
+      "audit": {
+        "count": 60,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "联影": {
       "level": 4,
@@ -6713,16 +6909,23 @@
       "peak": 4
     },
     "中新赛克": {
-      "level": 1,
-      "read": null,
+      "level": 4,
+      "read": 6,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 5,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://recruit.sinovatio.com/positions",
       "matched": 0,
-      "peak": 1
+      "peak": 4,
+      "audit": {
+        "count": 6,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "华曦达": {
       "level": 4,
@@ -6749,16 +6952,23 @@
       "peak": 4
     },
     "元戎启行": {
-      "level": 2,
+      "level": 4,
       "read": 5,
       "total": 5,
       "pages": 1,
-      "details": 0,
+      "details": 5,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://app.mokahr.com/campus-recruitment/deeproute/145894#/jobs",
       "matched": 0,
-      "peak": 2
+      "peak": 4,
+      "audit": {
+        "count": 5,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "安路科技": {
       "level": 3,
@@ -6773,16 +6983,23 @@
       "peak": 3
     },
     "乐鑫科技": {
-      "level": 2,
+      "level": 4,
       "read": 8,
       "total": 8,
       "pages": 1,
-      "details": 0,
+      "details": 8,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://www.espressif.com/zh-hans/join-us/job-search?field_job_classification_tid%5B0%5D=2575",
       "matched": 0,
-      "peak": 2
+      "peak": 4,
+      "audit": {
+        "count": 8,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "中芯国际": {
       "level": 1,
@@ -6797,16 +7014,23 @@
       "peak": 1
     },
     "上海贝岭": {
-      "level": 1,
-      "read": null,
+      "level": 4,
+      "read": 1,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-17",
       "error": "",
       "url": "https://www.belling.com.cn/recruitment.html",
       "matched": 0,
-      "peak": 1
+      "peak": 4,
+      "audit": {
+        "count": 1,
+        "day": "2026-12-17",
+        "alerts": [],
+        "failures": 0,
+        "level": 4
+      }
     },
     "士兰微": {
       "level": 1,
@@ -6831,6 +7055,1062 @@
       "url": "https://www.microchip.com/en-us/about/careers/intern-and-graduate-programs",
       "matched": 0,
       "peak": 0
+    }
+  },
+  "watch": {
+    "graduates": {
+      "6729197bcc9d7bd8aa9b": {
+        "company": "天数智芯",
+        "title": "数字IC验证工程师（2027届）",
+        "location": "上海市",
+        "published": "2026-09-23",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/iluvatar/44785#/job/54990c7e-5e1c-4ef0-aba7-8465c1aaf40b",
+        "ended": false
+      },
+      "fb2c2deeddf6b0f4b3c0": {
+        "company": "天数智芯",
+        "title": "数字IC设计工程师（2027届）",
+        "location": "上海市",
+        "published": "2026-09-23",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/iluvatar/44785#/job/5b86fb6d-2030-4b99-82ab-4fd623a4f835",
+        "ended": false
+      },
+      "9015ad4f86717c2e7aaf": {
+        "company": "经纬恒润",
+        "title": "FPGA类-campus-2027(博士招聘）",
+        "location": "四川·成都市 上海市 江西·南昌市等12个地点",
+        "published": "2026-09-21",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/job/792c75b0-77e6-44fb-97d3-84e82ac60027",
+        "ended": false
+      },
+      "fdebd0ae977d8d7ff0d9": {
+        "company": "晶晨半导体",
+        "title": "数字设计工程师-上海-2027(J11697)",
+        "location": "上海市",
+        "published": "2026-09-08",
+        "deadline": "",
+        "url": "https://amlogicsh.zhiye.com/campus/detail?jobAdId=ecf1f318-288b-404b-a74c-0a9fc87c6f24",
+        "ended": false
+      },
+      "7ac4d757510726d2ed12": {
+        "company": "晶晨半导体",
+        "title": "数字设计工程师-上海-2027(J11701)",
+        "location": "上海市",
+        "published": "2026-09-08",
+        "deadline": "",
+        "url": "https://amlogicsh.zhiye.com/campus/detail?jobAdId=fb3ac49d-c6a8-4cda-ae3f-f35c746d8639",
+        "ended": false
+      },
+      "c9c56a2a79cabcf572fe": {
+        "company": "中兴微电子",
+        "title": "JW27034-IC验证工程师",
+        "location": "四川·成都市 北京市 广东·深圳市等7个地点",
+        "published": "2026-09-01",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/job/06dbe69d-b1ea-4f3f-88d7-4d416964475b",
+        "ended": false
+      },
+      "3aadfde4a9ac0c22670a": {
+        "company": "中兴微电子",
+        "title": "JW27021-IC后端设计工程师",
+        "location": "四川·成都市 北京市 上海市等7个地点",
+        "published": "2026-09-01",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/job/d7ddcd80-b010-4670-a45e-897c9ad1d57c",
+        "ended": false
+      },
+      "4712b65ee8b7acf6649d": {
+        "company": "中兴微电子",
+        "title": "JW27004-IC验证工程师（高速SerDes方向）",
+        "location": "广东·深圳市",
+        "published": "2026-09-01",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/job/8d73618f-d8ed-470f-9190-d969badea548",
+        "ended": false
+      },
+      "f22461c209e64e20c9a6": {
+        "company": "中兴微电子",
+        "title": "JS27032-IC验证工程师（AI处理器）",
+        "location": "江苏·南京市 广东·深圳市 陕西·西安市",
+        "published": "2026-09-01",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/job/7cc0b353-a2ad-4b5d-bb8d-28a0289dc9b6",
+        "ended": false
+      },
+      "46d57ea9cd78b6e24259": {
+        "company": "中兴微电子",
+        "title": "JS27010-数字IC开发工程师（PCIE）",
+        "location": "四川·成都市 陕西·西安市 广东·深圳市",
+        "published": "2026-09-01",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/job/10f6116d-cb11-44db-84f3-0c26ce3a6bd9",
+        "ended": false
+      },
+      "376495dcc924cf554915": {
+        "company": "中兴微电子",
+        "title": "JS27015-IC验证开发工程师(处理器核)",
+        "location": "北京市 广东·深圳市 湖南·长沙市等4个地点",
+        "published": "2026-09-01",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/job/40fd36e3-6b8d-4137-b941-3b600a257e8f",
+        "ended": false
+      },
+      "cf954883172f91dcada9": {
+        "company": "中兴微电子",
+        "title": "JS27031-IC验证工程师（基带）",
+        "location": "陕西·西安市 江苏·南京市 广东·深圳市",
+        "published": "2026-09-01",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/job/128dca59-e6c5-457a-8853-8bfd11d6a2f1",
+        "ended": false
+      },
+      "09d338f54c20c31ba435": {
+        "company": "中兴微电子",
+        "title": "JS27012-IC验证工程师（AI处理器）",
+        "location": "四川·成都市 广东·深圳市 陕西·西安市等4个地点",
+        "published": "2026-09-01",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/job/502527ae-c50e-444d-aae3-a7edbe81269e",
+        "ended": false
+      },
+      "d1aa372e2aa0b3464242": {
+        "company": "大普微",
+        "title": "逻辑验证工程师-深圳",
+        "location": "深圳",
+        "published": "2026-08-18",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/dapustor/54046#/job/c60124c1-ca0d-458a-9442-a0129e919b91",
+        "ended": false
+      },
+      "469233f6767598e0d132": {
+        "company": "壁仞科技",
+        "title": "2027校招-SOC芯片设计工程师",
+        "location": "上海市 北京市",
+        "published": "2026-08-17",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/job/19008925-e752-4f00-9d38-b9775a066f34",
+        "ended": false
+      },
+      "6d0ea9f23d4c80d9175c": {
+        "company": "壁仞科技",
+        "title": "2027校招-SOC芯片DFT工程师",
+        "location": "上海市 北京市",
+        "published": "2026-08-17",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/job/3cec6978-7cd3-467c-8a87-a2575b4cea2f",
+        "ended": false
+      },
+      "1d55b2bebf5a399d8ec8": {
+        "company": "壁仞科技",
+        "title": "2027校招-SOC芯片中端工程师",
+        "location": "上海市 北京市",
+        "published": "2026-08-17",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/job/bf0e0480-e986-4aab-bfb5-4f7dbc69d633",
+        "ended": false
+      },
+      "822d534ca5a3c7e9ce9a": {
+        "company": "壁仞科技",
+        "title": "2027校招-IP&SOC验证工程师",
+        "location": "上海市 北京市",
+        "published": "2026-08-14",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/job/5af38e75-9374-43cc-b5bf-f69137c44d03",
+        "ended": false
+      },
+      "b36d308051d28d9aefcd": {
+        "company": "壁仞科技",
+        "title": "2027校招-GPGPU芯片设计工程师",
+        "location": "上海市 北京市",
+        "published": "2026-08-14",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/job/f5105663-23df-4900-99d0-cbfcb8e43783",
+        "ended": false
+      },
+      "18efc8aa8de2c4bdac75": {
+        "company": "壁仞科技",
+        "title": "2027校招-数字电路设计工程师",
+        "location": "上海市",
+        "published": "2026-08-14",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/job/6c684288-b19c-4c67-ad63-1f04ca7d3982",
+        "ended": false
+      },
+      "0036638b048c3efe9c6d": {
+        "company": "壁仞科技",
+        "title": "2027校招-AI芯片架构建模工程师",
+        "location": "上海市",
+        "published": "2026-08-14",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/job/86d0a68d-47b4-4472-9309-900a7e653c1e",
+        "ended": false
+      },
+      "18a23cf64bbb45da7f62": {
+        "company": "海光信息",
+        "title": "2027校招-IC设计工程师",
+        "location": "上海市 四川·成都市 天津市等5个地点",
+        "published": "2026-08-12",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/hygon/169939#/job/9e069317-dcdc-4a94-a90c-6ed4326649fd",
+        "ended": false
+      },
+      "ec7a52bcdf6b68a7d003": {
+        "company": "海光信息",
+        "title": "2027校招-IC验证工程师",
+        "location": "上海市 四川·成都市 天津市等5个地点",
+        "published": "2026-08-12",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/hygon/169939#/job/a95ce4c4-e55f-494f-b02e-b5f52ff11375",
+        "ended": false
+      },
+      "c7fd36f2157c892af643": {
+        "company": "思特威",
+        "title": "FPGA开发工程师 【27届校招】",
+        "location": "上海市",
+        "published": "2026-08-10",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/job/21c48543-b39d-45de-b3e7-5bb1cc89c47f",
+        "ended": false
+      },
+      "1b95b9cc9c6ed5441767": {
+        "company": "得一微电子",
+        "title": "数字芯片验证工程师（校招补录）(J10197)",
+        "location": "广东省·深圳市,安徽省·合肥市,湖南省·长沙市",
+        "published": "2026-08-08",
+        "deadline": "",
+        "url": "https://yeestor.zhiye.com/campus/detail?jobAdId=81180355-d8f2-44ee-90bf-3c395087893a",
+        "ended": false
+      },
+      "fbcc0125f82dcc9dfd3d": {
+        "company": "得一微电子",
+        "title": "数字芯片前端设计工程师（校招补录）(J10196)",
+        "location": "广东省·深圳市,安徽省·合肥市,湖南省·长沙市",
+        "published": "2026-08-08",
+        "deadline": "",
+        "url": "https://yeestor.zhiye.com/campus/detail?jobAdId=b89a2927-0783-403d-b7cb-f553e864c1ed",
+        "ended": false
+      },
+      "30db5354eda53c6b9d13": {
+        "company": "思特威",
+        "title": "FPGA工程师【27届校招】",
+        "location": "上海市",
+        "published": "2026-08-07",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/job/a5661d67-a9c4-439a-8c5f-e647ef3db5a0",
+        "ended": false
+      },
+      "9be3dc9ee706f2282591": {
+        "company": "思特威",
+        "title": "数字验证工程师 - SOC【27届校招】",
+        "location": "上海市",
+        "published": "2026-08-07",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/job/fba69f64-dd12-4fe6-b7a2-aed36de7084a",
+        "ended": false
+      },
+      "bf61e3c153866d2cd8fa": {
+        "company": "帝奥微",
+        "title": "数字IC设计工程师（超高速方向）",
+        "location": "广东省·深圳市",
+        "published": "2026-08-06",
+        "deadline": "",
+        "url": "https://dioo.zhiye.com/campus/detail?jobAdId=b931dca6-484e-42bc-87ad-c886feef34b1",
+        "ended": false
+      },
+      "bc8ba980ee7fbdb88838": {
+        "company": "帝奥微",
+        "title": "数字IC验证工程师（ASIC/MCU）",
+        "location": "上海市",
+        "published": "2026-08-06",
+        "deadline": "",
+        "url": "https://dioo.zhiye.com/campus/detail?jobAdId=c6003331-5304-4703-845e-1eb7a354e562",
+        "ended": false
+      },
+      "82f58b681e844ff72be1": {
+        "company": "帝奥微",
+        "title": "数字IC验证工程师（超高速方向）",
+        "location": "广东省·深圳市",
+        "published": "2026-08-06",
+        "deadline": "",
+        "url": "https://dioo.zhiye.com/campus/detail?jobAdId=074125e4-73e4-4510-9f70-fba6fe9dfd1d",
+        "ended": false
+      },
+      "6b45c38514daef375855": {
+        "company": "星宸科技",
+        "title": "【2027校招】数字IC设计工程师-上海(J10575)",
+        "location": "上海市",
+        "published": "2026-07-30",
+        "deadline": "",
+        "url": "https://sigmastar.zhiye.com/campus/detail?jobAdId=3d692561-dc03-494e-9276-67bdeef47f24",
+        "ended": false
+      },
+      "e1e97aaa57a41704d0ba": {
+        "company": "星宸科技",
+        "title": "【2027校招】数字IC验证工程师-上海(J10576)",
+        "location": "上海市",
+        "published": "2026-07-30",
+        "deadline": "",
+        "url": "https://sigmastar.zhiye.com/campus/detail?jobAdId=34653fcb-8b7a-4fe4-b48b-4a3042eb5cb7",
+        "ended": false
+      },
+      "259ef35e10f95de9986a": {
+        "company": "星宸科技",
+        "title": "【2027校招】数字IC设计/验证工程师-深圳(J10579)",
+        "location": "广东省·深圳市",
+        "published": "2026-07-30",
+        "deadline": "",
+        "url": "https://sigmastar.zhiye.com/campus/detail?jobAdId=f186af78-3a2e-426f-b077-fd0f51ed9fa2",
+        "ended": false
+      },
+      "8046d798c1d6622406dd": {
+        "company": "思特威",
+        "title": "数字设计工程师-SOC 【27届校招】",
+        "location": "上海市",
+        "published": "2026-07-15",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/job/e608698f-962c-415b-8ec0-e1232957b9ce",
+        "ended": false
+      },
+      "00a1e611494b19f9e238": {
+        "company": "思特威",
+        "title": "数字验证工程师【27届校招】",
+        "location": "上海市",
+        "published": "2026-07-15",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/job/42b063c2-e940-4743-88a5-f34ef3757d30",
+        "ended": false
+      },
+      "240587fd263a6e2dd025": {
+        "company": "思特威",
+        "title": "数字电路设计工程师 【27届校招】",
+        "location": "上海市",
+        "published": "2026-07-15",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/job/dda15344-90f3-4d6d-a2f6-d1151b62cdb8",
+        "ended": false
+      },
+      "7323e9699ece344cd292": {
+        "company": "芯动科技",
+        "title": "数字IC设计工程师（base苏州/上海-27届校招）(J12711)",
+        "location": "上海市,江苏省·苏州市",
+        "published": "2026-07-06",
+        "deadline": "",
+        "url": "https://innosilicon.zhiye.com/campus/detail?jobAdId=534e98b4-a26b-4f5a-8ead-fdbc19bb7409",
+        "ended": false
+      },
+      "b397e369191d688e017d": {
+        "company": "芯动科技",
+        "title": "数字IC验证工程师（base武汉/上海/苏州/成都/西安/珠海/大连-27届校招）(J12713)",
+        "location": "湖北省·武汉市,上海市,江苏省·苏州市,辽宁省·大连市,四川省·成都市,陕西省·西安市,广东省·珠海市",
+        "published": "2026-07-06",
+        "deadline": "",
+        "url": "https://innosilicon.zhiye.com/campus/detail?jobAdId=2d5e8a09-6735-493b-b08a-c930f507c2a1",
+        "ended": false
+      },
+      "fab178f0d68c812066d4": {
+        "company": "字节跳动",
+        "title": "AI芯片的架构/物理实现和系统设计（AI芯片） - 芯片研发",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7628836655525595445/detail",
+        "ended": false
+      },
+      "2779e7f80bc1d5705dfd": {
+        "company": "字节跳动",
+        "title": "AI芯片的架构/物理实现和系统设计（AI芯片） - 芯片研发",
+        "location": "北京、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7628836902196889909/detail",
+        "ended": false
+      },
+      "58ff46b6df2668cb1b7c": {
+        "company": "字节跳动",
+        "title": "芯片验证工程师（AI芯片） - 芯片研发",
+        "location": "北京、上海、深圳等 5 个城市",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7668219371897047301/detail",
+        "ended": false
+      },
+      "3458c39a497da8e72a8f": {
+        "company": "字节跳动",
+        "title": "AI芯片的架构/物理实现和系统设计（芯片物理）-芯片研发（上海）",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7628565963559389445/detail",
+        "ended": false
+      },
+      "f702bed66eb1bc835f16": {
+        "company": "字节跳动",
+        "title": "混合信号/高速接口ASIC设计工程师（芯片平台） - 芯片研发",
+        "location": "北京、上海、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7676033399521839413/detail",
+        "ended": false
+      },
+      "824a981a5becf9931a7d": {
+        "company": "字节跳动",
+        "title": "芯片架构工程师（AI芯片） - 芯片研发",
+        "location": "北京、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7668214789936580917/detail",
+        "ended": false
+      },
+      "b75cc453256fddc2a2b6": {
+        "company": "字节跳动",
+        "title": "SoC设计工程师（AI芯片） - 芯片研发",
+        "location": "北京、上海、深圳等 4 个城市",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7668221712363653381/detail",
+        "ended": false
+      },
+      "e81e034f51cb93665531": {
+        "company": "字节跳动",
+        "title": "芯片物理实现与系统集成工程师（芯片平台） - 芯片研发",
+        "location": "上海、北京、深圳等 4 个城市",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7669793479326189877/detail",
+        "ended": false
+      },
+      "bc7c19bfe7442506ec03": {
+        "company": "字节跳动",
+        "title": "芯片定制IP设计工程师（芯片平台） - 芯片研发",
+        "location": "北京、深圳、上海等 4 个城市",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7669793859006351621/detail",
+        "ended": false
+      },
+      "6c08fb0c08f1f4c9a65b": {
+        "company": "字节跳动",
+        "title": "ESL建模工程师（AI芯片） - 芯片研发",
+        "location": "北京、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7668217388273879349/detail",
+        "ended": false
+      },
+      "e6bfbc34370720a15b1a": {
+        "company": "字节跳动",
+        "title": "AI芯片的架构/物理实现和系统设计（3DIC-存算与AI） - 芯片研发",
+        "location": "北京、上海、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7694510696737966389/detail",
+        "ended": false
+      },
+      "d32c049619e287c27be5": {
+        "company": "字节跳动",
+        "title": "芯片架构工程师（存算与AI） - 芯片研发",
+        "location": "北京、上海、杭州等 4 个城市",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7694627292257110325/detail",
+        "ended": false
+      },
+      "62816d89e634d25dbc7f": {
+        "company": "字节跳动",
+        "title": "AI芯片的架构/物理实现和系统设计（存算设计-存算与AI） - 芯片研发",
+        "location": "北京、上海、杭州",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7695757953560168757/detail",
+        "ended": false
+      },
+      "31310edc6d4503a001e7": {
+        "company": "字节跳动",
+        "title": "AI芯片的架构/物理实现和系统设计（新型架构-存算与AI） - 芯片研发",
+        "location": "北京、上海、杭州等 4 个城市",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7694568317693397253/detail",
+        "ended": false
+      },
+      "a34485f71d73ba308b0d": {
+        "company": "字节跳动",
+        "title": "芯片工程师（CPU芯片） - 芯片研发",
+        "location": "北京、上海、杭州、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7669686403949562165/detail",
+        "ended": false
+      },
+      "21b15775aaa83be9ea6e": {
+        "company": "字节跳动",
+        "title": "AI芯片的架构/物理实现和系统设计（芯片物理）-芯片研发（深圳）",
+        "location": "深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7628566016050202933/detail",
+        "ended": false
+      },
+      "4ad10de30f6c2ae4b1f7": {
+        "company": "字节跳动",
+        "title": "互联设计工程师（AI芯片） - 芯片研发",
+        "location": "北京、上海、深圳、杭州",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7668583364416768261/detail",
+        "ended": false
+      },
+      "7e6bdfcccd58eb63ecc2": {
+        "company": "国民技术",
+        "title": "芯片验证工程师",
+        "location": "深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://nsingtech.jobs.feishu.cn/campus/position/7682764670692755758/detail",
+        "ended": false
+      },
+      "62d50b6230b744996bc5": {
+        "company": "纽创信安",
+        "title": "数字IC工程师-校招",
+        "location": "深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://osr-tech.jobs.feishu.cn/255687/position/7291930540466145572/detail",
+        "ended": false
+      },
+      "e5716736dfac342d2eb5": {
+        "company": "安克创新",
+        "title": "CIM 数字设计工程师-深圳/上海",
+        "location": "深圳、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://anker-in.jobs.feishu.cn/campushirecn/position/7678663975487424804/detail",
+        "ended": false
+      },
+      "bc12e80499504304f668": {
+        "company": "安克创新",
+        "title": "CIM 数字验证工程师-深圳/上海",
+        "location": "深圳、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://anker-in.jobs.feishu.cn/campushirecn/position/7678665868699650314/detail",
+        "ended": false
+      },
+      "2fc1c317e6fc98343170": {
+        "company": "中科寒武纪",
+        "title": "数字芯片设计工程师-27届",
+        "location": "陕西·西安市 上海市",
+        "published": "",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/455f5e89-5cdf-43cd-adb8-7fda0b94a98b",
+        "ended": false
+      },
+      "b72bbc5344c4ba7efa41": {
+        "company": "中科寒武纪",
+        "title": "逻辑验证工程师-27届",
+        "location": "陕西·西安市 上海市",
+        "published": "",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/job/122f217a-42a2-4659-890e-b83b5baf0d78",
+        "ended": false
+      },
+      "8c990b546b503bea6741": {
+        "company": "曦望Sunrise",
+        "title": "27届秋招-数字芯片设计工程师",
+        "location": "北京、上海、杭州",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.sunrise-ai.com/campus/position/7674623568772270399/detail",
+        "ended": false
+      },
+      "bfd9fb084e54d1c2b696": {
+        "company": "曦望Sunrise",
+        "title": "27届秋招-AI芯片中端/后端/DFT工程师",
+        "location": "上海、杭州",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.sunrise-ai.com/campus/position/7674622673209772326/detail",
+        "ended": false
+      },
+      "1246650277d85ba79938": {
+        "company": "曦望Sunrise",
+        "title": "27届秋招-GPU建模工程师",
+        "location": "北京、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.sunrise-ai.com/campus/position/7674619464089192723/detail",
+        "ended": false
+      },
+      "67e59af438a1f7a542d6": {
+        "company": "曦望Sunrise",
+        "title": "27届秋招-FPGA原型验证工程师",
+        "location": "北京、上海、杭州",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.sunrise-ai.com/campus/position/7674627621971642651/detail",
+        "ended": false
+      },
+      "8462e23ca7036e1e2ed0": {
+        "company": "曦望Sunrise",
+        "title": "27届秋招-GPU硅前验证工程师",
+        "location": "北京、上海、杭州",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.sunrise-ai.com/campus/position/7674625164470569279/detail",
+        "ended": false
+      },
+      "afa6a8b1859f5a57057b": {
+        "company": "曦望Sunrise",
+        "title": "27届秋招-数字验证工程师",
+        "location": "北京、上海、杭州",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.sunrise-ai.com/campus/position/7674623661764888895/detail",
+        "ended": false
+      },
+      "bd8a528e39c4a5d72c6e": {
+        "company": "小鹏汽车",
+        "title": "【27届校招】IP设计工程师",
+        "location": "上海、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaopeng.jobs.feishu.cn/398875/position/7658239840600820014/detail",
+        "ended": false
+      },
+      "0916490f678dac2a9a68": {
+        "company": "小鹏汽车",
+        "title": "【27届校招】SOC验证工程师",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaopeng.jobs.feishu.cn/398875/position/7658239835602159882/detail",
+        "ended": false
+      },
+      "792588ddf7f699e8ccfc": {
+        "company": "小鹏汽车",
+        "title": "【27届校招】微架构培训生",
+        "location": "上海、武汉",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaopeng.jobs.feishu.cn/398875/position/7658239826630117678/detail",
+        "ended": false
+      },
+      "1ccf1e069d2ce9321618": {
+        "company": "小鹏汽车",
+        "title": "【27届校招】芯片架构培训生",
+        "location": "武汉、上海、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaopeng.jobs.feishu.cn/398875/position/7658239820918425883/detail",
+        "ended": false
+      },
+      "6636a783b97fea6da092": {
+        "company": "后摩智能",
+        "title": "芯片验证工程师（校招）",
+        "location": "上海、北京",
+        "published": "",
+        "deadline": "",
+        "url": "https://houmo.jobs.feishu.cn/campus/position/7700814598417533227/detail",
+        "ended": false
+      },
+      "cb5a5e126ee679228b5e": {
+        "company": "后摩智能",
+        "title": "SOC芯片设计工程师（校招岗位）",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://houmo.jobs.feishu.cn/campus/position/7699039631098906907/detail",
+        "ended": false
+      },
+      "14ced431aacc4aa2504a": {
+        "company": "恒玄科技",
+        "title": "2027-数字IC设计工程师（中端/DFT）-上海(J10303)",
+        "location": "上海市",
+        "published": "",
+        "deadline": "",
+        "url": "https://bestechnic.zhiye.com/campus/detail?jobAdId=8f64fc29-adb7-4f29-8d2a-a3ab1946892f",
+        "ended": false
+      },
+      "718aa09e8cc01556316f": {
+        "company": "小米集团",
+        "title": "数字芯片验证工程师",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7697241412202432822/detail",
+        "ended": false
+      },
+      "cf30ca2098a4d2259993": {
+        "company": "小米集团",
+        "title": "数字芯片设计工程师",
+        "location": "北京、西安、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670905317728012570/detail",
+        "ended": false
+      },
+      "d492a3dd32c592aeaadc": {
+        "company": "小米集团",
+        "title": "芯片DFT设计工程师",
+        "location": "西安、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129305015159086/detail",
+        "ended": false
+      },
+      "4d15e5af6b56faee276c": {
+        "company": "小米集团",
+        "title": "芯片设计实现工程师",
+        "location": "西安、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129007186315547/detail",
+        "ended": false
+      },
+      "ebb8c36009066fb6843f": {
+        "company": "小米集团",
+        "title": "芯片设计工程师-总线方向",
+        "location": "西安、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670909880098916635/detail",
+        "ended": false
+      },
+      "b0387d4cd7cf78a2a1fd": {
+        "company": "小米集团",
+        "title": "芯片物理设计工程师",
+        "location": "西安、上海、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129267564677430/detail",
+        "ended": false
+      },
+      "a025cb341cb6b8b3c825": {
+        "company": "小米集团",
+        "title": "芯片设计工程师-DDR方向",
+        "location": "西安、上海、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670910721584466226/detail",
+        "ended": false
+      },
+      "2a2512f338f0bf2edfeb": {
+        "company": "小米集团",
+        "title": "芯片设计工程师-SOC方向",
+        "location": "西安、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670910149318904091/detail",
+        "ended": false
+      },
+      "2a66f60d05299c77205a": {
+        "company": "小米集团",
+        "title": "芯片架构师（ESL方向）",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129483986045247/detail",
+        "ended": false
+      },
+      "aae60b045d671c436a9f": {
+        "company": "小米集团",
+        "title": "芯片设计工程师-处理器集成方向",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670910502419613962/detail",
+        "ended": false
+      },
+      "fd71136085367323220a": {
+        "company": "小米集团",
+        "title": "SOC验证工程师",
+        "location": "西安、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670910542986496294/detail",
+        "ended": false
+      },
+      "65d3cb50c3fc22608143": {
+        "company": "小米集团",
+        "title": "SOC设计工程师",
+        "location": "西安、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670910435231303987/detail",
+        "ended": false
+      },
+      "92b65303fd6c9e019954": {
+        "company": "小米集团",
+        "title": "芯片验证工程师",
+        "location": "西安、上海、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670910018153515310/detail",
+        "ended": false
+      },
+      "190c0f60a91af21e9807": {
+        "company": "小米集团",
+        "title": "芯片设计工程师",
+        "location": "深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129001520384319/detail",
+        "ended": false
+      },
+      "fdcca06955afb5b6c2fe": {
+        "company": "小米集团",
+        "title": "芯片物理设计工程师（AI方向）",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129267694897427/detail",
+        "ended": false
+      },
+      "e756db7aa92f7d4a2bc1": {
+        "company": "小米集团",
+        "title": "数模芯片验证工程师",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129303665821979/detail",
+        "ended": false
+      },
+      "6b330a58b33209f765ba": {
+        "company": "字节跳动",
+        "title": "IP设计工程师（AI芯片） - 芯片研发",
+        "location": "北京、上海、深圳",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7668223467760699653/detail",
+        "ended": false
+      }
+    },
+    "events": [
+      {
+        "day": "2026-12-17",
+        "track": "graduates",
+        "event": "新增",
+        "company": "字节跳动",
+        "title": "IP设计工程师（AI芯片） - 芯片研发",
+        "diff": "",
+        "url": "https://jobs.bytedance.com/campus/position/7668223467760699653/detail"
+      }
+    ],
+    "evidence": {
+      "字节跳动": {
+        "days": [
+          "2026-12-17"
+        ],
+        "events": [
+          "新增"
+        ]
+      },
+      "安克创新": {
+        "days": [
+          "2026-12-17"
+        ],
+        "events": []
+      },
+      "经纬恒润": {
+        "days": [
+          "2026-12-17"
+        ],
+        "events": []
+      }
+    },
+    "jobs": {
+      "065b5317a5dadbd53a91": {
+        "company": "英伟达",
+        "title": "Design Verification Intern - 2027",
+        "location": "China, Shanghai",
+        "published": "2026-12-09",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Design-Verification-Intern---2027_JR2031097",
+        "ended": false
+      },
+      "2b5461c51f72c642aeb6": {
+        "company": "英伟达",
+        "title": "ASIC Intern - AI Design Agents, 2027",
+        "location": "China, Shanghai",
+        "published": "2026-12-09",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026",
+        "ended": false
+      },
+      "dcfcc7967f77cc3519c5": {
+        "company": "量旋科技",
+        "title": "超导数字电路实习生",
+        "location": "广东省·深圳市",
+        "published": "2026-11-12",
+        "deadline": "",
+        "url": "https://spinq.zhiye.com/intern/detail?jobAdId=159668fc-835b-44bd-b35a-63432942264e",
+        "ended": false
+      },
+      "908de75f2ad7b09d7154": {
+        "company": "安克创新",
+        "title": "全定制存算电路实习生",
+        "location": "深圳、上海",
+        "published": "2026-10-23",
+        "deadline": "",
+        "url": "https://anker-in.jobs.feishu.cn/campushirecn/position/7699688019418253595/detail",
+        "ended": false
+      },
+      "28ff317176969fb9b782": {
+        "company": "英伟达",
+        "title": "ASIC TOP Floorplan Intern, 2027",
+        "location": "China, Shanghai",
+        "published": "2026-10-19",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-TOP-Floorplan-Intern--2027_JR2027469",
+        "ended": false
+      },
+      "511af64f785fc596c998": {
+        "company": "经纬恒润",
+        "title": "FPGA实习生-博士专项",
+        "location": "四川·成都市 上海市 吉林·长春市 江西·南昌市 广东·深圳市 重庆市 北京市 江苏·南通市 湖北·武汉市 陕西·西安市 天津市 江苏·南京市",
+        "published": "2026-09-21",
+        "deadline": "",
+        "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/job/f336a4d6-36cc-4176-9710-4ec19bb3a44c",
+        "ended": false
+      },
+      "d6456a176d6e215e40e0": {
+        "company": "英伟达",
+        "title": "Power Analysis and Optimization Intern - 2027",
+        "location": "China, Shanghai",
+        "published": "2026-09-15",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/power-analysis-and-optimization-intern---2027_jr2025535",
+        "ended": false
+      },
+      "d3c0ad6151e9936a889c": {
+        "company": "字节跳动",
+        "title": "IP设计实习生（AI芯片） - 芯片研发",
+        "location": "北京、上海、深圳",
+        "published": "2026-09-14",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
+        "ended": false
+      },
+      "c88151a02545c83bc81f": {
+        "company": "英伟达",
+        "title": "Silicon Co-design Intern - 2027",
+        "location": "China, Shanghai",
+        "published": "2026-09-12",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1",
+        "ended": false
+      },
+      "0446632e7823ada5e2f9": {
+        "company": "英伟达",
+        "title": "SOC Design Team Methodology Intern - 2027",
+        "location": "China, Shanghai",
+        "published": "2026-09-05",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/SOC-Design-Team-Methodology-Intern---2027_JR2024861",
+        "ended": false
+      },
+      "edc99a02576017792600": {
+        "company": "英伟达",
+        "title": "ASIC Design and Verification Intern, SOC - 2027",
+        "location": "China, Shanghai",
+        "published": "2026-09-04",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Design-and-Verification-Intern--SOC---2027_JR2024860",
+        "ended": false
+      },
+      "33d3205d2017a0fa76c2": {
+        "company": "英伟达",
+        "title": "ASIC Physical Design Intern - 2027",
+        "location": "China, Shanghai",
+        "published": "2026-08-26",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Physical-Design-Intern---2027_JR2023914",
+        "ended": false
+      },
+      "3c7d10d935cae37d8ef5": {
+        "company": "英伟达",
+        "title": "ASIC Engineering Intern, Networking Chip Design - 2027",
+        "location": "China, Shanghai",
+        "published": "2026-08-25",
+        "deadline": "",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Engineering-Intern--Networking-Chip-Design---2027_JR2023920-1",
+        "ended": false
+      },
+      "48cfbecd3c03b7e740fb": {
+        "company": "昆仑芯",
+        "title": "芯片硬件研发实习生",
+        "location": "北京市,上海市,深圳市",
+        "published": "2026-05-25",
+        "deadline": "",
+        "url": "https://kunlunxin1.zhiye.com/custom/xiangqing?jc=3&jobAdId=596f6c0a-a666-4464-ae1b-8f42d07a02e8",
+        "ended": false
+      },
+      "22034035cb671396b085": {
+        "company": "昆仑芯",
+        "title": "验证实习生",
+        "location": "北京市,上海市",
+        "published": "2026-05-22",
+        "deadline": "",
+        "url": "https://kunlunxin1.zhiye.com/custom/xiangqing?jc=3&jobAdId=fbed933f-e658-418c-9164-21acb1e414be",
+        "ended": false
+      },
+      "17bfa3678c09c734f290": {
+        "company": "字节跳动",
+        "title": "SoC设计实习生（AI芯片） - 芯片研发",
+        "location": "北京、上海、深圳、西安",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7597296621126273333/detail",
+        "ended": false
+      },
+      "f619b0a0c63fef9ac8b5": {
+        "company": "字节跳动",
+        "title": "【实习】AI芯片的架构/物理实现和系统设计（AI芯片）-芯片研发",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7628834529873381637/detail",
+        "ended": false
+      },
+      "9e9f5a0b16c474541964": {
+        "company": "字节跳动",
+        "title": "ESL建模（AI芯片）实习生 - 芯片研发",
+        "location": "北京、上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7684190028444338437/detail",
+        "ended": false
+      },
+      "1f16be58adb1327ce631": {
+        "company": "字节跳动",
+        "title": "芯片架构实习生（存算与AI） - 芯片研发",
+        "location": "北京、上海、杭州",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7702383984022079749/detail",
+        "ended": false
+      },
+      "a02b1ef410588b2850f4": {
+        "company": "字节跳动",
+        "title": "【实习】AI芯片的架构/物理实现和系统设计（芯片物理）-芯片研发（北京/上海/深圳）",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://jobs.bytedance.com/campus/position/7628566314354051381/detail",
+        "ended": false
+      },
+      "bfe7fe2b2813f8f33a36": {
+        "company": "小米集团",
+        "title": "自研CPU Agentic AI实习岗",
+        "location": "上海",
+        "published": "",
+        "deadline": "",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7695965003716004132/detail",
+        "ended": false
+      }
     }
   }
 }

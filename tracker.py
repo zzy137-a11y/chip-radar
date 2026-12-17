@@ -40,6 +40,7 @@ def clean_url(u):
     if p.scheme not in ('http','https') or not p.hostname or p.username: return ''
     q = [(k,v) for k,v in parse.parse_qsl(p.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k not in ('urlSource','pcm','from','source')]
     fragment=p.fragment if p.hostname in employers.MOKA and re.fullmatch('/job/[a-zA-Z0-9-]+',p.fragment) else ''
+    if p.hostname=='recruit.inovance.com' and re.fullmatch('/jobs/[a-f0-9-]{36}',p.fragment):fragment=p.fragment
     return parse.urlunsplit((p.scheme,p.netloc,p.path or '/',parse.urlencode(q),fragment))
 
 def public_url(url):
@@ -170,7 +171,7 @@ def job(company,title,loc,pub,deadline,url,source,official='',note='',status='�
     title,loc,company=map(norm,(title,loc,company)); cat=category(title,body)
     if not clean_url(url) or not cat or not CITY.search(loc) or not title: return None
     pub=date(pub); deadline=date(deadline)
-    if official and parse.urlsplit(official).path in ('','/'): official=''
+    if official and parse.urlsplit(official).path in ('','/') and not parse.urlsplit(clean_url(official)).fragment: official=''
     if pub and not date_note:
         date_note='官网标注发布日期' if source.startswith('官网') else origin_name(url)+'标注日期'
     if pub and pub>now().date().isoformat(): pub=''; date_note='来源日期异常，待核实'
@@ -456,6 +457,7 @@ def update():
     candidates=list(dict.fromkeys(queue[:30]+official[:10]+known[:10]+api[:10]+queue[30:]+official[10:]+known[10:]+api[10:]))
     for u in candidates[:int(cfg.get('max_detail_pages_per_run',40))]: scan(u,source_for(u,cfg),u,False)
     if len(candidates)>int(cfg.get('max_detail_pages_per_run',40)): report.append({'name':'详情上限','result':f'本轮仅处理前 {cfg["max_detail_pages_per_run"]} 个候选，其余未核实'})
+    quality.monitor(state,'jobs',new,closed,day)
     old_count=len(state['jobs']); jobs=merge(state['jobs'],new)
     for x in jobs:
         if '结构化岗位数据' in x.get('note',''): x['note']=''
@@ -467,19 +469,15 @@ def update():
     jobs.sort(key=lambda j:j.get('published',''),reverse=True)
     previous=state.get('history',{})
     history=quality.history(previous,new,closed,day)
-    for k,item in history.items():
-        if item['day']!=day: continue
-        h=health.setdefault(item['company'],{})
-        events=h.setdefault('events',{})
-        events.setdefault(item['event'],day)
-        if (h.get('level',0)>=4 and {'新增','变更','下架'}<=events.keys()
-                and len(set(events.values()))>=3):
+    for name,log in state['watch']['evidence'].items():
+        h=health.setdefault(name,{})
+        if quality.proven(log) and max(h.get('level',0),state.get('depth',{}).get(name,{}).get('peak',0))>=4:
             h['level']=5
     for j in new:
         if j.get('official') and j['source'].startswith('官网') and j.get('location'):
             h=health.setdefault(j['company'],{})
             h['level']=max(4,h.get('level',0))
-    retained={k:state[k] for k in ('graduates','graduate_new','depth') if k in state}
+    retained={k:state[k] for k in ('graduates','graduate_new','depth','watch') if k in state}
     state={**retained,'health':health,'history':history,'jobs':jobs,'report':report,'last_attempt':now().strftime('%Y-%m-%d %H:%M:%S'),'last_success':now().strftime('%Y-%m-%d %H:%M:%S') if ok else state.get('last_success',''),'new_count':len(jobs)-old_count,'run_message':f'本轮解析 {len(new)} 条匹配记录（含重复）；新增 {len(jobs)-old_count} 条；{ok} 个页面解析出岗位。' if ok else '本轮未取得可识别结果；保留历史记录，不能视为没有岗位。'}
     preview='每日实习与校招复查，新增校招 '+str(state.get('graduate_new',0))+' 条，复核分页与详情。'
     if os.getenv('GITHUB_EVENT_NAME')=='push':
