@@ -63,7 +63,7 @@
       "note": "",
       "date_note": "锦鲤求职标注日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "platform_url": "https://jinliqiuzhi.com/jobs/926575.html"
     },
     {
@@ -96,7 +96,7 @@
       "note": "官网明确显示该职位已下线或关闭",
       "date_note": "锦鲤求职标注日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "company": "经纬恒润",
@@ -112,7 +112,7 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "platform_url": "https://jinliqiuzhi.com/jobs/571233.html"
     },
     {
@@ -127,9 +127,9 @@
       "official": "https://jobs.bytedance.com/campus/position/7685217066895247621/detail",
       "category": "核心设计",
       "status": "待核实",
-      "note": "官网职位 A168168，深圳名额待核实",
+      "note": "官网职位 A168168，当地名额待核实",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "platform_url": "https://jinliqiuzhi.com/jobs/564087.html"
     },
     {
@@ -210,7 +210,7 @@
       "status": "待核实",
       "note": "平台记录，原始公告和当前HC需确认",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "company": "山东产研微电子",
@@ -226,7 +226,7 @@
       "status": "待核实",
       "note": "平台公开详情，实际名额待确认",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "company": "恒一纪元科技",
@@ -255,10 +255,10 @@
       "official": "https://jobs.bytedance.com/campus/position/7597296621126273333/detail",
       "category": "核心设计",
       "status": "待核实",
-      "note": "官网职位 A134911，深圳名额待核实",
+      "note": "官网职位 A134911，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "company": "一生一芯",
@@ -274,30 +274,16 @@
       "note": "",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     }
   ],
   "report": [
     {
-      "name": "英伟达 · 上海",
-      "result": "已核实 7 条官网详情与发布日期，招聘名额待确认",
-      "matched": 7,
-      "candidates": 0,
-      "outcome": "matched"
-    },
-    {
-      "name": "Cadence、Marvell",
-      "result": "已读取站点地图，本轮未核实到符合要求的实习详情",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
       "name": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7687577932026186011/detail",
-      "result": "官网明确显示该职位已下线或关闭",
+      "result": "无法读取：TimeoutError",
       "matched": 0,
       "candidates": 0,
-      "outcome": "closed"
+      "outcome": "error"
     },
     {
       "name": "https://anker-in.jobs.feishu.cn/campushirecn/position/7699688019418253595/detail",
@@ -305,6 +291,55 @@
       "matched": 1,
       "candidates": 0,
       "outcome": "matched"
+    },
+    {
+      "name": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Design-Verification-Intern---2027_JR2031097",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Design-and-Verification-Intern--SOC---2027_JR2024860",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Physical-Design-Intern---2027_JR2023914",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Engineering-Intern--Networking-Chip-Design---2027_JR2023920-1",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/SOC-Design-Team-Methodology-Intern---2027_JR2024861",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-TOP-Floorplan-Intern--2027_JR2027469",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
     },
     {
       "name": "华为海思",
@@ -315,9 +350,9 @@
     },
     {
       "name": "字节跳动",
-      "result": "读取 0 个匹配岗位，发现 3 个详情候选",
+      "result": "读取 0 个匹配岗位，发现 2 个详情候选",
       "matched": 0,
-      "candidates": 3,
+      "candidates": 2,
       "outcome": "candidates"
     },
     {
@@ -511,9 +546,9 @@
     },
     {
       "name": "Arm",
-      "result": "读取 0 个匹配岗位，发现 3 个详情候选",
+      "result": "读取 0 个匹配岗位，发现 2 个详情候选",
       "matched": 0,
-      "candidates": 3,
+      "candidates": 2,
       "outcome": "candidates"
     },
     {
@@ -546,10 +581,10 @@
     },
     {
       "name": "量旋科技",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
       "candidates": 0,
-      "outcome": "matched"
+      "outcome": "unparsed"
     },
     {
       "name": "安克创新",
@@ -573,6 +608,13 @@
       "outcome": "matched"
     },
     {
+      "name": "BOSS直聘",
+      "result": "参数搜索限手动访问，详情由本机任务补充",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "manual"
+    },
+    {
       "name": "猎聘",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -580,11 +622,11 @@
       "outcome": "unparsed"
     },
     {
-      "name": "猎聘 · SoC前端工程师",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "name": "猎聘 · SoC芯片设计工程师",
+      "result": "无法读取：来源拒绝访问或跳转，停止读取",
       "matched": 0,
       "candidates": 0,
-      "outcome": "unparsed"
+      "outcome": "error"
     },
     {
       "name": "实习僧",
@@ -594,7 +636,7 @@
       "outcome": "candidates"
     },
     {
-      "name": "实习僧 · RTL设计",
+      "name": "实习僧 · CPU设计",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
@@ -637,10 +679,31 @@
     },
     {
       "name": "锦鲤求职 · 深圳数字前端第 2 页",
-      "result": "读取 0 个匹配岗位，发现 10 个详情候选",
+      "result": "读取 0 个匹配岗位，发现 9 个详情候选",
       "matched": 0,
-      "candidates": 10,
+      "candidates": 9,
       "outcome": "candidates"
+    },
+    {
+      "name": "英伟达",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "Cadence",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
+      "name": "Marvell",
+      "result": "无法读取：robots 未允许或无法读取",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
     },
     {
       "name": "全网搜索 API",
@@ -661,13 +724,6 @@
       "outcome": "matched"
     },
     {
-      "name": "https://jobs.bytedance.com/campus/position/7628834529873381637/detail",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
       "name": "https://careers.arm.com/job/sophia-antipolis/cpu-devops-intern-for-verification/33099/102172017328",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -676,13 +732,6 @@
     },
     {
       "name": "https://careers.arm.com/job/lund/gpu-compiler-intern/33099/102539121920",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
-      "name": "https://careers.arm.com/job/san-diego/principal-soc-performance-architect-next-generation-server-platforms/33099/96232032112",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
@@ -857,20 +906,6 @@
       "outcome": "unparsed"
     },
     {
-      "name": "https://jinliqiuzhi.com/jobs/571233.html",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
-      "candidates": 0,
-      "outcome": "matched"
-    },
-    {
-      "name": "https://jinliqiuzhi.com/jobs/767252.html",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
-      "candidates": 0,
-      "outcome": "matched"
-    },
-    {
       "name": "https://jinliqiuzhi.com/jobs/577579.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -883,6 +918,20 @@
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/571233.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/767252.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
     },
     {
       "name": "https://jinliqiuzhi.com/jobs/843315.html",
@@ -1011,48 +1060,13 @@
       "outcome": "unparsed"
     },
     {
-      "name": "https://jinliqiuzhi.com/jobs/866286.html",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
-      "name": "https://jinliqiuzhi.com/jobs/866276.html",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
-      "name": "https://jinliqiuzhi.com/jobs/826008.html",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
-      "name": "https://jinliqiuzhi.com/jobs/643312.html",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
       "name": "详情上限",
       "result": "本轮仅处理前 60 个候选，其余未核实"
-    },
-    {
-      "name": "BOSS直聘",
-      "result": "本机独立 Edge 遇 IP 安全验证，未录入",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "manual"
     }
   ],
-  "last_attempt": "2026-12-16 22:31:46",
-  "last_success": "2026-12-16 22:31:46",
-  "new_count": 7,
-  "run_message": "官网补充核对 7 条上海职位，历史报告保留。",
-  "deployment": "2026-12-17 02:16:18 北京时间 · Cloud 3.1.2 · 扩展支持 BOSS 首页精选职位和最新职位卡片，提示缺少实习标识的数量，无链接卡片可补填详情网址。"
+  "last_attempt": "2026-12-17 12:38:25",
+  "last_success": "2026-12-17 12:38:25",
+  "new_count": 0,
+  "run_message": "本轮解析 12 条匹配记录（含重复）；新增 0 条；12 个页面解析出岗位。",
+  "deployment": "2026-12-17 12:38:25 北京时间 · 例行采集，复查已有记录和新增线索。 本次新增 0 条。"
 }
