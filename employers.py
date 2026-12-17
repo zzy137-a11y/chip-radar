@@ -1,5 +1,6 @@
 """Extract role-specific fields from public employer pages."""
 import boards
+import directions
 import os
 import re
 from urllib.parse import urlsplit
@@ -12,6 +13,12 @@ BEISEN = {'bestechnic.zhiye.com','yeestor.zhiye.com','biwin1.zhiye.com','longsys
 MOKA = {'campus.allwinnertech.com','app.mokahr.com','apply.careers.dji.com'}
 LISTS = BEISEN | MOKA | {XIAOMI,ANKER,'www.rwkvos.com','careers.mediatek.com'}
 
+
+def is_beisen(host):
+    return host in BEISEN or (host or '').endswith('.zhiye.com') or host in {'career.pxwsemi.com','career.h3c.com','we.zyt.com','hr-campus.vivo.com','campus.boe.com','jobs.hisense.com','job.sdmctech.com'}
+
+def is_feishu(host):
+    return host in {XIAOMI,'jobs.sunrise-ai.com','talent.aactechnologies.com'} or (host or '').endswith('.jobs.feishu.cn')
 
 def render(url):
     from playwright.sync_api import sync_playwright, TimeoutError
@@ -26,7 +33,9 @@ def render(url):
                 page.wait_for_function("""() => /工作职责|职位描述|全部职位|个职位|职位已下线|开启新的工作|招聘类型|工作地点|Security Verification|安全验证|MSZ20/.test(document.body.innerText)""",timeout=10000)
             except TimeoutError:
                 pass
-            if a_list := (urlsplit(url).fragment.startswith('/jobs') or '/position' in urlsplit(url).path and not urlsplit(url).path.endswith('/detail')):
+            a_list=(urlsplit(url).fragment.startswith('/jobs') or
+                    is_feishu(urlsplit(url).hostname) and not urlsplit(url).path.endswith('/detail'))
+            if a_list:
                 try:
                     page.locator('a[href*="#/job/"],a[href*="/detail"]').first.wait_for(timeout=8000)
                 except TimeoutError:
@@ -40,7 +49,7 @@ def render(url):
                 raise ValueError('需要登录或安全验证')
             if '当前网页已关停' in text[:80]:
                 raise ValueError('招聘入口已关停')
-            if (a.hostname in BEISEN and a.path.endswith('/jobs')) or a_list:
+            if (is_beisen(a.hostname) and a.path.endswith('/jobs')) or a_list:
                 return boards.pages(page)
             return boards.snapshot(page)
         finally:
@@ -49,7 +58,7 @@ def render(url):
 
 def listings(url,text,cards):
     host=urlsplit(url).hostname
-    if host in BEISEN:
+    if is_beisen(host):
         text=text.split('\n热招职位\n')[0]
         for m in re.finditer(r'(?m)^([^\n]+)\n[^\n]*招聘\n实习\n([^\n]+)(?:\n[^\n]*类)?(?:\n(\d{4}-\d+-\d+) 发布)?',text):
             yield m[1],m[2],m[3] or ''
@@ -60,6 +69,9 @@ def listings(url,text,cards):
 
 def detail(url,text):
     host=urlsplit(url).hostname
+    if host=='kunlunxin1.zhiye.com' and urlsplit(url).path=='/custom/xiangqing':
+        m=re.search(r'(?m)^([^\n]+)\n硬件研发类 *\| *实习生招聘 *\| *([^\n]+)\n发布时间：(\d{4}-\d+-\d+)\n工作职责',text)
+        if m: return m.groups()
     if host in MOKA and '/job/' in url:
         title=re.search(r'(?m)^([^\n]+)\n分享\n(?:内推分享\n)?实习\s*\|',text)
         loc=re.search(r'(?:工作地点\n)+([^\n]+)',text)
@@ -73,11 +85,11 @@ def detail(url,text):
             city=alt[2].rsplit('|',1)[1].strip()
             if '全职' not in alt[2]:
                 return alt[1],city,date[1] if date else ''
-    if host in (ANKER,XIAOMI) or host.endswith('.jobs.feishu.cn'):
+    if is_feishu(host):
         m=re.search(r'(?m)^([^\n]+)\n(?:热招\n)?([^\n]{1,65}?)(?:校招)?实习[^\n]*\n(?:职位描述|岗位职责)',text)
         if m:
             return m[1],m[2],''
-    if host in BEISEN and '/detail' in urlsplit(url).path:
+    if is_beisen(host) and '/detail' in urlsplit(url).path:
         return next(listings(url,text,[]),None)
 
 
@@ -87,17 +99,20 @@ def anchors(url,cards,category):
         if not label or urlsplit(link).hostname!=host:
             continue
         lines=label.splitlines()
+        if host=='kunlunxin1.zhiye.com' and urlsplit(link).path=='/custom/xiangqing':
+            if '实习' in lines[0] and '硬件研发类' in label: yield link
+            continue
         if host in MOKA:
             if urlsplit(link).path!=urlsplit(url).path: continue
             lines=[l.strip() for l in lines if l.strip() not in ('急','热','热招','急招','置顶','')]
             if not lines: continue
         title=lines[0]
-        if host.endswith('.jobs.feishu.cn') or host==XIAOMI:
+        if is_feishu(host):
             if len(lines)<2 or '实习' not in lines[1] or '正式' in lines[1]: continue
         if host=='careers.mediatek.com' and len(lines)>1:
             title=lines[1]
         if host in MOKA and not re.search('实习|intern',title,re.I) and not any(l.startswith('实习|') for l in lines[1:3]): continue
-        if not (category(title,'') or re.search('IC开发|系统验证|芯片验证',title,re.I)) or not re.search('实习|intern',''.join(lines[:3]),re.I):
+        if not (category(title,'') or directions.candidate(title) or re.search('IC开发|系统验证|芯片验证',title,re.I)) or not re.search('实习|intern',''.join(lines[:3]),re.I):
             continue
         if '/detail' in link or '#/job/' in link or '/careers/job?' in link or '/jobs/MSZ' in link:
             yield link

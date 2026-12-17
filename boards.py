@@ -1,5 +1,9 @@
 """Public board pagination shared by the collector and the coverage audit."""
 import re
+import quality
+
+# The scheduled collector handles one URL at a time.
+observation={}
 from urllib.parse import urlsplit, parse_qs
 
 def total(text):
@@ -34,7 +38,8 @@ def pages(page,limit=10):
         later=page.get_by_text('稍后再说',exact=True).first
         if later.is_visible():
             later.click(timeout=4000)
-    beisen=start[1].endswith('.zhiye.com')
+    beisen=start[1].endswith('.zhiye.com') or '分享列表全部' in text
+    multi=False
     for step in range(2,limit+1):
         if total(text)==0: break
         more=page.locator('[title="下一页"]:visible,[aria-label="下一页"]:visible,button[class*="sd-Pagination-forward"]:visible,.ant-pagination-next:visible').first
@@ -65,11 +70,14 @@ def pages(page,limit=10):
         except TimeoutError:
             break
         if beisen:
+            if body.count("招聘\n")>text.count("招聘\n"): multi=True
             if body==text: break
             text=body if body.count('招聘\n')>=text.count('招聘\n') else text
         fresh={u:l for u,l in links if u not in found and re.search(r'#/job/|/detail|/job/',u)}
         if not fresh and not beisen and start[1]!='career.huawei.com': break
+        if fresh: multi=True
         found.update(fresh)
+    observation.update(quality.measure(page.url,text,found.items(),total(text),multi))
     return text,list(found.items())
 
 def workday(url,fetch,city):

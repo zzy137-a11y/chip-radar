@@ -1,5 +1,5 @@
 """Local job tracker, Python 3.10+, standard library only."""
-import boards
+import boards, directions, quality
 import ipaddress, socket, bytedance, platforms, employers
 import argparse, datetime as dt, html, json, os, re, subprocess, sys, time, webbrowser
 from pathlib import Path
@@ -132,6 +132,9 @@ def nodes(obj):
         for v in obj.get('@graph',[]): yield from nodes(v)
 
 def category(title, body):
+    if directions.AVOID.search(title): return ''
+    if re.search(r'(?<![a-z])(?:USB|MIPI|PCIe|DDR|AXI|AMBA)(?![a-z])',title,re.I) and re.search('数字|控制器|逻辑|RTL|ASIC|接口IP',title,re.I) and not OTHER.search(title):
+        return '相关方向' if directions.RELATED.search(title) else '核心设计'
     if re.search('模拟芯片|热设计|平台研发实习生（AI芯片）|PISI实习|工程测试实习',title,re.I): return ''
     if re.search('SoC能效优化.*(?:手机助手|移动OS)',title,re.I): return ''
     if re.search('自研CPU Agentic AI',title,re.I): return '相关方向'
@@ -142,7 +145,12 @@ def category(title, body):
     if re.search(r'(?<![a-z])IP(?![a-z])',title,re.I) and not re.search(r'芯片|IP设计|RTL|ASIC|SoC|硬件|digital|hardware|silicon|verilog',title+' '+body,re.I): return ''
     if re.search(r'design verification|digital implementation|formal verification',title,re.I) and not OTHER.search(title):
         return '相关方向' if re.search('RTL|ASIC|SoC|Verilog|digital design|EDA',body,re.I) else ''
-    if OTHER.search(title) or not (ROLE.search(title) or (re.search(r'芯片|IC|ASIC',title,re.I) and ROLE.search(body))): return ''
+    if OTHER.search(title): return ''
+    if '芯片硬件研发' in title and re.search('RTL设计|Verilog',body,re.I): return '核心设计'
+    if not ROLE.search(title):
+        expanded=directions.expanded(title,body)
+        if expanded: return expanded
+        if not (re.search(r'芯片|IC|ASIC',title,re.I) and ROLE.search(body)): return ''
     return '相关方向' if ADJ.search(title) and not re.search(r'设计.{0,3}[与及/]?验证|design.{0,5}verification',title,re.I) else '核心设计'
 
 
@@ -167,7 +175,7 @@ def job(company,title,loc,pub,deadline,url,source,official='',note='',status='�
     if pub and pub>now().date().isoformat(): pub=''; date_note='来源日期异常，待核实'
     if deadline and deadline<now().date().isoformat(): status='已结束'
     d=now().date().isoformat()
-    return dict(company=company or '未标明公司',title=title,location=loc,published=pub,deadline=deadline,url=clean_url(url),source=source,official=clean_url(official),category=cat,status=status,note=note,date_note=date_note or ('来源明确发布日期' if pub else '未公开发布日期'),first_seen=d,last_seen=d)
+    return dict(company=company or '未标明公司',title=title,location=loc,published=pub,deadline=deadline,url=clean_url(url),source=source,official=clean_url(official),category=cat,status=status,note=note,date_note=date_note or ('来源明确发布日期' if pub else '未公开发布日期'),first_seen=d,last_seen=d,tags=directions.tags(title+" "+body[:4000]))
 
 def parse_jobs(page,url,source):
     out=[]; t=page.text; host=parse.urlsplit(url).hostname or ''; title=page.title
@@ -230,7 +238,7 @@ def parse_jobs(page,url,source):
         # Only accept generic detail pages with an explicit title, location and internship label.
         header=t[:2000]; loc=re.search(r'(?:工作地点|工作城市|职位地点|Job Location|Location)\s*[：:]\s*([^\n]{1,100})',header,re.I)
         kind=re.search(r'(?:招聘类型|职位类型|岗位类型|Employment Type)\s*[：:]\s*([^\n]{1,70})',header,re.I)
-        if title and len(title)<120 and loc and (INTERN.search(title) or (kind and INTERN.search(kind[1]))) and ROLE.search(title):
+        if title and len(title)<120 and loc and (INTERN.search(title) or (kind and INTERN.search(kind[1]))) and (ROLE.search(title) or directions.candidate(title)):
             p=re.search(r'(?:发布日期|发布时间|Date Posted)\s*[：:]?\s*'+DATE,header,re.I)
             deadline=re.search(r'(?:截止日期|截止时间)\s*[：:]?\s*'+DATE,header)
             obj=job(source.removeprefix('官网 · ') if source.startswith('官网') else '',title,loc[1],p.group(0) if p else '',deadline.group(0) if deadline else '',url,source,url if source.startswith('官网') else '',note='公开详情页；名额待核实',status='已结束' if CLOSED.search(header) else '待核实',body=t)
@@ -243,7 +251,7 @@ def discover(page,url):
         u=clean_url(parse.urljoin(url,href)); p=parse.urlsplit(u)
         if not u or p.hostname!=host or u==clean_url(url): continue
         is_detail=bool(re.search(r'/jobs/\d+\.html$|/jobs/detail/|/position/[^/]+/detail|/job[-_/]?detail|/intern/inn_|/job/[^/]+',p.path,re.I))
-        if is_detail and not OTHER.search(label) and (ROLE.search(label) or '查看职位' in label): out.append(u)
+        if is_detail and not OTHER.search(label) and (ROLE.search(label) or directions.candidate(label) or '查看职位' in label): out.append(u)
     return list(dict.fromkeys(out))
 
 def api_discover(cfg,report):
@@ -261,9 +269,14 @@ def api_discover(cfg,report):
     report.append({'name':'全网搜索 API','result':f'发现 {len(set(found))} 个候选网址，须进一步读取原网页'}); return list(dict.fromkeys(x for x in found if x))
 
 def source_for(url,cfg):
+    for name,root in cfg.get('intern_lists',[]):
+        p=parse.urlsplit(root)
+        if p.hostname==parse.urlsplit(url).hostname and p.path==parse.urlsplit(url).path and p.hostname in employers.MOKA:
+            return '官网 · '+name
     host=parse.urlsplit(url).hostname
     for s in cfg['sources']:
         if s['kind']=='官网' and host==parse.urlsplit(s['url']).hostname:
+            if host=='wecruit.hotjob.cn' and parse.urlsplit(url).path.split('/')[1]!=parse.urlsplit(s['url']).path.split('/')[1]: continue
             if host in ('app.mokahr.com','campus.51job.com','careers.smartrecruiters.com') and not parse.urlsplit(url).path.startswith(parse.urlsplit(s['url']).path.rsplit('/',1)[0]+'/'): continue
             return '官网 · '+s['name']
     return origin_name(url)
@@ -306,7 +319,7 @@ class OfficialClosure(Exception):
 def collect(url,source,follow):
     host=parse.urlsplit(url).hostname or ''
     dynamic=os.environ.get('RADAR_BROWSER')
-    if host=='ysyx.oscc.cc' or (dynamic and (host in employers.LISTS or host.endswith('.jobs.feishu.cn')) and source.startswith('官网')):
+    if host=='ysyx.oscc.cc' or (dynamic and (host in employers.LISTS or employers.is_feishu(host) or employers.is_beisen(host)) and source.startswith('官网')):
         if host=='ysyx.oscc.cc':
             text,cards=Page(fetch(url)).text,[]
         else:
@@ -316,7 +329,7 @@ def collect(url,source,follow):
             raise OfficialClosure(url)
         rows=list(employers.listings(url,text,cards))
         detail=employers.detail(url,text)
-        if not detail and host.endswith('.jobs.feishu.cn') and not follow:
+        if not detail and employers.is_feishu(host) and not follow:
             fields=bytedance.fields(text)
             if fields: detail=fields[0],fields[1],''
         if detail and detail not in rows: rows.append(detail)
@@ -356,7 +369,7 @@ def collect(url,source,follow):
         title,loc,code=fields
         obj=job('字节跳动',title,loc,'','',url,source,url,
                 '官网职位 '+code+'，当地名额待核实',
-                '已结束' if CLOSED.search(text.split('相关职位')[0]) else '待核实')
+                '已结束' if CLOSED.search(text.split('相关职位')[0]) else '待核实',body=text.split('相关职位')[0])
         return ([obj] if obj else []),[]
     page=Page(fetch(url))
     return parse_jobs(page,url,source),discover(page,url) if follow else []
@@ -364,10 +377,19 @@ def collect(url,source,follow):
 def update():
     cfg=read('config.json',{}); state=read('state.json',{'jobs':read('seed.json',[]),'report':[]}); report=[]; new=[]; queue=[]; visited=set(); ok=0
     blocked=set(); closed=set()
+    day=now().date().isoformat()
+    health=state.get('health',{})
+    primary={s['url']:s['name'] for s in cfg['sources'] if s['kind']=='官网'}
     def scan(url,source,name,follow):
         nonlocal ok
         host=parse.urlsplit(url).hostname
-        if url in visited or host in blocked: return
+        if url in visited: return
+        if host in blocked:
+            if url in primary:
+                health[name]=quality.check(health.get(name),day,{},True)
+                health[name]['alerts'].append('同域访问受限，本轮跳过')
+            return
+        boards.observation.clear()
         visited.add(url)
         try:
             jobs,links=collect(url,source,follow)
@@ -382,6 +404,10 @@ def update():
         except Exception as e:
             if isinstance(e,platforms.Restricted) or getattr(e,'code',0) in (403,429): blocked.add(host)
             msg='无法读取：'+(str(e).splitlines()[0][:125] if isinstance(e,(ValueError,error.HTTPError)) and str(e) else type(e).__name__); jobs=[]; links=[]
+        if url in primary:
+            key=primary[url]
+            health[key]=quality.check(health.get(key),day,boards.observation,msg.startswith('无法读取'))
+            if health[key]['alerts']: msg+=' · '+'，'.join(health[key]['alerts'])
         report.append({'name':name,'result':msg,'matched':len(jobs),'candidates':len(links),'outcome':'closed' if url in closed else 'error' if msg.startswith('无法读取') else ('matched' if jobs else ('candidates' if links else 'unparsed'))})
     for j in state['jobs']:
         if parse.urlsplit(j.get('official','')).path in ('','/'): j['official']=''
@@ -396,6 +422,7 @@ def update():
     for ref in cfg.get('details',[]):
         scan(ref['url'],'官网 · '+ref['company'],ref['url'],False)
     for s in cfg['sources']:
+        if s.get('directory_only'): continue
         if parse.urlsplit(s['url']).hostname==platforms.BOSS:
             report.append(dict(name=s['name'],result='参数搜索限手动访问，详情由本机任务补充',matched=0,candidates=0,outcome='manual'))
             continue
@@ -426,7 +453,21 @@ def update():
         x['date_note']=date_label(x)
         if x.get('deadline') and x['deadline']<now().date().isoformat(): x['status']='已结束'
     jobs.sort(key=lambda j:j.get('published',''),reverse=True)
-    state={'jobs':jobs,'report':report,'last_attempt':now().strftime('%Y-%m-%d %H:%M:%S'),'last_success':now().strftime('%Y-%m-%d %H:%M:%S') if ok else state.get('last_success',''),'new_count':len(jobs)-old_count,'run_message':f'本轮解析 {len(new)} 条匹配记录（含重复）；新增 {len(jobs)-old_count} 条；{ok} 个页面解析出岗位。' if ok else '本轮未取得可识别结果；保留历史记录，不能视为没有岗位。'}
+    previous=state.get('history',{})
+    history=quality.history(previous,new,closed,day)
+    for k,item in history.items():
+        if item['day']!=day: continue
+        h=health.setdefault(item['company'],{})
+        events=h.setdefault('events',{})
+        events.setdefault(item['event'],day)
+        if (h.get('level',0)>=4 and {'新增','变更','下架'}<=events.keys()
+                and len(set(events.values()))>=3):
+            h['level']=5
+    for j in new:
+        if j.get('official') and j['source'].startswith('官网') and j.get('location'):
+            h=health.setdefault(j['company'],{})
+            h['level']=max(4,h.get('level',0))
+    state={'health':health,'history':history,'jobs':jobs,'report':report,'last_attempt':now().strftime('%Y-%m-%d %H:%M:%S'),'last_success':now().strftime('%Y-%m-%d %H:%M:%S') if ok else state.get('last_success',''),'new_count':len(jobs)-old_count,'run_message':f'本轮解析 {len(new)} 条匹配记录（含重复）；新增 {len(jobs)-old_count} 条；{ok} 个页面解析出岗位。' if ok else '本轮未取得可识别结果；保留历史记录，不能视为没有岗位。'}
     preview='例行采集，复查已有记录和新增线索。'
     if os.getenv('GITHUB_EVENT_NAME')=='push':
         preview=cfg.get('release',{}).get('version','')+' · '+cfg.get('release',{}).get('summary','')
@@ -441,7 +482,7 @@ def update():
 
 def render(state=None,cfg=None):
     cfg=cfg or read('config.json',{}); state=state or read('state.json',{'jobs':read('seed.json',[]),'report':[],'run_message':'初始历史资料：2026-12-16；尚未执行云端采集。'})
-    payload=json.dumps({'state':state,'sources':cfg['sources'],'release':cfg.get('release',{}),'keywords':cfg.get('keywords',[]),'today':now().date().isoformat()},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    payload=json.dumps({'state':state,'sources':cfg['sources'],'release':cfg.get('release',{}),'directions':directions.GROUPS,'keywords':cfg.get('keywords',[]),'today':now().date().isoformat()},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     atomic('dashboard.html',(ROOT/'template.html').read_text(encoding='utf-8').replace('__PAYLOAD__',payload))
 
 def scheduled():

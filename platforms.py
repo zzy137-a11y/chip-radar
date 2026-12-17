@@ -1,6 +1,7 @@
 """Public search pages. No account, cookie reuse or access challenge handling."""
 import os
 import re
+import directions
 from urllib.parse import urljoin, urlsplit, quote
 
 BOSS = 'www.zhipin.com'
@@ -24,8 +25,10 @@ def queries(source, words, day):
     query = re.sub('工程师$', '', word) + '实习生'
     if word.endswith('Engineer'):
         query = word.replace('Engineer', 'Intern')
+    elif word.isascii():
+        query = word+' Intern'
     if offset == 2:
-        query = '深圳 ' + query
+        query = ('深圳 ' if (day + day//len(words))%2 else '上海 ') + query
     yield source['search'] + quote(query), source['name'] + ' · ' + word
 
 
@@ -37,7 +40,7 @@ def links(url, anchors, category):
         if u.hostname != host or not re.fullmatch(PATHS[host], u.path):
             continue
         title = (label.strip().splitlines() or [''])[0].split('【')[0]
-        if category(title, '') or (host == SXS and re.search('芯片|数字IC|逻辑设计|集成电路', title, re.I)):
+        if directions.candidate(title) or category(title, '') or (host == SXS and re.search('芯片|数字IC|逻辑设计|集成电路', title, re.I)):
             results.append('https://' + host + u.path)
     return list(dict.fromkeys(results))[:8]
 

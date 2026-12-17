@@ -7,10 +7,11 @@ class PlatformTests(unittest.TestCase):
     def test_search_coverage(self):
         cfg=t.read('config.json',{})
         words=cfg['keywords']
-        self.assertEqual(len(set(words)),40)
+        self.assertGreaterEqual(len(words),80)
+        self.assertEqual(len(set(words)),len(words))
         for s in cfg['sources']:
             if 'search' in s:
-                self.assertEqual(len({list(platforms.queries(s,words,d))[1][0] for d in range(40)}),40)
+                self.assertEqual(len({list(platforms.queries(s,words,d))[1][0] for d in range(len(words))}),len(words))
 
     def test_shixiseng(self):
         page=t.Page('<title>数字芯片设计工程师实习招聘-甲公司实习生招聘-实习僧</title><p>2026-01-08 刷新</p><p>150-200/天 深圳 本科 5天／周 实习3个月</p><p>职位描述</p><p>截止日期：2026-12-31</p>')

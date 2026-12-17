@@ -14,7 +14,10 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "tags": [
+        "Design Verification"
+      ]
     },
     {
       "company": "英伟达",
@@ -30,7 +33,8 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "tags": []
     },
     {
       "company": "量旋科技",
@@ -47,7 +51,8 @@
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "platform_url": "https://jinliqiuzhi.com/jobs/1139141.html"
+      "platform_url": "https://jinliqiuzhi.com/jobs/1139141.html",
+      "tags": []
     },
     {
       "company": "安克创新",
@@ -64,7 +69,8 @@
       "date_note": "锦鲤求职标注日期",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "platform_url": "https://jinliqiuzhi.com/jobs/926575.html"
+      "platform_url": "https://jinliqiuzhi.com/jobs/926575.html",
+      "tags": []
     },
     {
       "company": "英伟达",
@@ -80,7 +86,8 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "tags": []
     },
     {
       "company": "小米集团",
@@ -96,7 +103,10 @@
       "note": "官网明确显示该职位已下线或关闭",
       "date_note": "锦鲤求职标注日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": [
+        "芯片验证"
+      ]
     },
     {
       "company": "经纬恒润",
@@ -113,7 +123,8 @@
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "platform_url": "https://jinliqiuzhi.com/jobs/571233.html"
+      "platform_url": "https://jinliqiuzhi.com/jobs/571233.html",
+      "tags": []
     },
     {
       "company": "英伟达",
@@ -129,7 +140,8 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "字节跳动",
@@ -146,7 +158,8 @@
       "note": "官网职位 A168168，当地名额待核实",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "platform_url": "https://jinliqiuzhi.com/jobs/564087.html"
+      "platform_url": "https://jinliqiuzhi.com/jobs/564087.html",
+      "tags": []
     },
     {
       "company": "英伟达",
@@ -162,7 +175,8 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "英伟达",
@@ -178,7 +192,8 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "tags": []
     },
     {
       "company": "英伟达",
@@ -194,7 +209,8 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "tags": []
     },
     {
       "company": "英伟达",
@@ -210,7 +226,8 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "tags": []
     },
     {
       "company": "英伟达",
@@ -226,7 +243,85 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "tags": []
+    },
+    {
+      "company": "深圳国微电子",
+      "title": "数字电路验证工程师",
+      "location": "广东省·深圳市,四川省·成都市",
+      "published": "2026-07-06",
+      "deadline": "",
+      "url": "https://szssmec1.zhiye.com/intern/jobs",
+      "source": "官网 · 深圳国微电子",
+      "official": "",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "官网实习列表，较早发布，名额待核实",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": []
+    },
+    {
+      "company": "昆仑芯",
+      "title": "芯片硬件研发实习生",
+      "location": "北京市,上海市,深圳市",
+      "published": "2026-05-25",
+      "deadline": "",
+      "url": "https://kunlunxin1.zhiye.com/custom/xiangqing?jc=3&jobAdId=596f6c0a-a666-4464-ae1b-8f42d07a02e8",
+      "source": "官网 · 昆仑芯",
+      "official": "https://kunlunxin1.zhiye.com/custom/xiangqing?jc=3&jobAdId=596f6c0a-a666-4464-ae1b-8f42d07a02e8",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "RTL设计",
+        "Verilog",
+        "SystemVerilog",
+        "FPGA原型验证"
+      ]
+    },
+    {
+      "company": "昆仑芯",
+      "title": "验证实习生",
+      "location": "北京市,上海市",
+      "published": "2026-05-22",
+      "deadline": "",
+      "url": "https://kunlunxin1.zhiye.com/custom/xiangqing?jc=3&jobAdId=fbed933f-e658-418c-9164-21acb1e414be",
+      "source": "官网 · 昆仑芯",
+      "official": "https://kunlunxin1.zhiye.com/custom/xiangqing?jc=3&jobAdId=fbed933f-e658-418c-9164-21acb1e414be",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "Verilog",
+        "SystemVerilog",
+        "UVM"
+      ]
+    },
+    {
+      "company": "深圳国微电子",
+      "title": "数字电路设计工程师",
+      "location": "广东省·深圳市,四川省·成都市",
+      "published": "2025-08-29",
+      "deadline": "",
+      "url": "https://szssmec1.zhiye.com/intern/jobs",
+      "source": "官网 · 深圳国微电子",
+      "official": "",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "官网实习列表，较早发布，名额待核实",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "辉芒微电子",
@@ -242,7 +337,8 @@
       "status": "待核实",
       "note": "平台记录，原始公告和当前HC需确认",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "山东产研微电子",
@@ -258,7 +354,8 @@
       "status": "待核实",
       "note": "平台公开详情，实际名额待确认",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "恒一纪元科技",
@@ -274,7 +371,10 @@
       "status": "已结束",
       "note": "页面明确显示已结束；保留历史记录",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-16",
+      "tags": [
+        "数字IC前端"
+      ]
     },
     {
       "company": "字节跳动",
@@ -290,7 +390,8 @@
       "note": "官网职位 A134911，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "一生一芯",
@@ -306,7 +407,8 @@
       "note": "",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "字节跳动",
@@ -322,7 +424,8 @@
       "note": "官网职位 A188206A，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "字节跳动",
@@ -338,7 +441,10 @@
       "note": "官网职位 A217191A，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": [
+        "ESL"
+      ]
     },
     {
       "company": "字节跳动",
@@ -354,7 +460,8 @@
       "note": "官网职位 A241461A，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "字节跳动",
@@ -370,7 +477,8 @@
       "note": "官网详情标注实习，名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     },
     {
       "company": "小米集团",
@@ -386,7 +494,8 @@
       "note": "官网详情标注实习，名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-17",
+      "tags": []
     }
   ],
   "report": [
@@ -1290,7 +1399,7 @@
   ],
   "last_attempt": "2026-12-17 12:38:25",
   "last_success": "2026-12-17 12:38:25",
-  "new_count": 2,
+  "new_count": 4,
   "run_message": "本次人工补查官网，名额待核实。",
   "deployment": "2026-12-17 18:27:43 北京时间 · Cloud 5.0 · 新增 52 个企业入口与 8 个专项页审计，修复北森滚动、Moka 项目分页和飞书及字节列表漏读，区分受限、部分读取与无匹配。"
 }
