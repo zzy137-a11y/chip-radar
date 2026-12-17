@@ -12,6 +12,7 @@ def build():
     site = ROOT / 'site'
     site.mkdir(exist_ok=True)
     shutil.copyfile(ROOT/'dashboard.html', site/'index.html')
+    shutil.copyfile(ROOT/'audit.html',site/'audit.html')
     (site/'.nojekyll').touch()
     helper = ROOT / 'edge-helper'
     if helper.is_dir():

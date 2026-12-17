@@ -1,4 +1,5 @@
 """Extract role-specific fields from public employer pages."""
+import boards
 import os
 import re
 from urllib.parse import urlsplit
@@ -25,6 +26,11 @@ def render(url):
                 page.wait_for_function("""() => /工作职责|职位描述|全部职位|个职位|职位已下线|开启新的工作|招聘类型|工作地点|Security Verification|安全验证|MSZ20/.test(document.body.innerText)""",timeout=10000)
             except TimeoutError:
                 pass
+            if a_list := (urlsplit(url).fragment.startswith('/jobs') or '/position' in urlsplit(url).path and not urlsplit(url).path.endswith('/detail')):
+                try:
+                    page.locator('a[href*="#/job/"],a[href*="/detail"]').first.wait_for(timeout=8000)
+                except TimeoutError:
+                    pass
             page.wait_for_timeout(1200)
             a,b=urlsplit(url),urlsplit(page.url)
             if a.hostname!=b.hostname or (a.fragment and a.fragment!=b.fragment) or (a.path.endswith('/detail') and a.path!=b.path):
@@ -34,24 +40,9 @@ def render(url):
                 raise ValueError('需要登录或安全验证')
             if '当前网页已关停' in text[:80]:
                 raise ValueError('招聘入口已关停')
-            cards=page.locator('a[href]').evaluate_all('els=>els.map(a=>[a.href,a.innerText.slice(0,160)])')
-            if a.hostname in MOKA and a.fragment.startswith('/jobs'):
-                # Only operate public pagination controls inside this employer's list.
-                seen={u for u,_ in cards}
-                for _ in range(3):
-                    more=page.locator('button:visible,a:visible,[role=button]:visible').filter(
-                        has_text=re.compile(r'^\s*(下一页|加载更多|查看更多职位)\s*$')).first
-                    if not more.count() or not more.is_enabled(): break
-                    more.click(timeout=4000)
-                    page.wait_for_timeout(2200)
-                    dest=urlsplit(page.url)
-                    if (dest.hostname,dest.path)!=(a.hostname,a.path): break
-                    if re.search('安全验证|登录后查看|访问过于频繁',page.locator('body').inner_text()[:500]): break
-                    fresh=page.locator('a[href*="#/job/"]').evaluate_all('els=>els.map(a=>[a.href,a.innerText.slice(0,240)])')
-                    if not any(u not in seen for u,_ in fresh): break
-                    cards.extend((u,label) for u,label in fresh if u not in seen)
-                    seen.update(u for u,_ in fresh)
-            return text,cards
+            if (a.hostname in BEISEN and a.path.endswith('/jobs')) or a_list:
+                return boards.pages(page)
+            return boards.snapshot(page)
         finally:
             browser.close()
 
@@ -59,6 +50,7 @@ def render(url):
 def listings(url,text,cards):
     host=urlsplit(url).hostname
     if host in BEISEN:
+        text=text.split('\n热招职位\n')[0]
         for m in re.finditer(r'(?m)^([^\n]+)\n[^\n]*招聘\n实习\n([^\n]+)(?:\n[^\n]*类)?(?:\n(\d{4}-\d+-\d+) 发布)?',text):
             yield m[1],m[2],m[3] or ''
     if host=='ysyx.oscc.cc':
@@ -100,6 +92,8 @@ def anchors(url,cards,category):
             lines=[l.strip() for l in lines if l.strip() not in ('急','热','热招','急招','置顶','')]
             if not lines: continue
         title=lines[0]
+        if host.endswith('.jobs.feishu.cn') or host==XIAOMI:
+            if len(lines)<2 or '实习' not in lines[1] or '正式' in lines[1]: continue
         if host=='careers.mediatek.com' and len(lines)>1:
             title=lines[1]
         if host in MOKA and not re.search('实习|intern',title,re.I) and not any(l.startswith('实习|') for l in lines[1:3]): continue

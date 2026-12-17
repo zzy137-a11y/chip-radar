@@ -355,6 +355,38 @@
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17"
+    },
+    {
+      "company": "字节跳动",
+      "title": "【实习】AI芯片的架构/物理实现和系统设计（芯片物理）-芯片研发（北京/上海/深圳）",
+      "location": "上海",
+      "published": "",
+      "deadline": "",
+      "url": "https://jobs.bytedance.com/campus/position/7628566314354051381/detail",
+      "source": "官网 · 字节跳动",
+      "official": "https://jobs.bytedance.com/campus/position/7628566314354051381/detail",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "官网详情标注实习，名额待核实",
+      "date_note": "未公开发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    {
+      "company": "小米集团",
+      "title": "自研CPU Agentic AI实习岗",
+      "location": "上海",
+      "published": "",
+      "deadline": "",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7695965003716004132/detail",
+      "source": "官网 · 小米集团",
+      "official": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7695965003716004132/detail",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "官网详情标注实习，名额待核实",
+      "date_note": "未公开发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
     }
   ],
   "report": [
@@ -1258,7 +1290,7 @@
   ],
   "last_attempt": "2026-12-17 12:38:25",
   "last_success": "2026-12-17 12:38:25",
-  "new_count": 5,
+  "new_count": 2,
   "run_message": "本次人工补查官网，名额待核实。",
   "deployment": "2026-12-17 16:47:17 北京时间 · Cloud 4.2 · Edge 助手 2.0 支持侧边栏跟随 BOSS 当前岗位，核对列表与详情后提取岗位职责、任职要求和技术标签，个人库可搜索、导出。"
 }

@@ -1,5 +1,6 @@
 """Optional rendering of public ByteDance campus pages in an isolated browser."""
 import html
+import boards
 import os
 import re
 from urllib.parse import urlsplit
@@ -29,11 +30,11 @@ def render(url):
                 if not supports(page.url):
                     raise ValueError('官网发生跳转')
                 items = []
-                for card in cards.all():
-                    label = card.inner_text().splitlines()
-                    if len(label)>1 and '实习' in ''.join(label[:2]):
-                        href = html.escape(card.get_attribute('href') or '')
-                        items.append(f'<a href="{href}">{html.escape(label[0])}</a>')
+                for href,raw in boards.pages(page,22)[1]:
+                    label=raw.splitlines()
+                    if (supports(href) and DETAIL.fullmatch(urlsplit(href).path)
+                            and len(label)>1 and '实习' in label[1] and '正式' not in label[1]):
+                        items.append(f'<a href="{html.escape(href)}">{html.escape(label[0])}</a>')
                 return ''.join(items)
             page.get_by_text('职位描述',exact=True).first.wait_for(timeout=20000)
             if urlsplit(page.url).path != urlsplit(url).path:

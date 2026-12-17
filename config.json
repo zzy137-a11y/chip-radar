@@ -56,7 +56,7 @@
     },
     {
       "name": "中兴微电子",
-      "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705",
+      "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/jobs?project=100120264",
       "kind": "官网"
     },
     {
@@ -86,7 +86,7 @@
     },
     {
       "name": "大普微",
-      "url": "https://app.mokahr.com/campus-recruitment/dapustor/54046",
+      "url": "https://app.mokahr.com/campus-recruitment/dapustor/54046#/jobs?location=%E6%B7%B1%E5%9C%B3%E5%B8%82",
       "kind": "官网"
     },
     {
@@ -372,8 +372,8 @@
     "SoC Design Engineer"
   ],
   "release": {
-    "version": "Cloud 4.2",
-    "summary": "Edge 助手 2.0 支持侧边栏跟随 BOSS 当前岗位，核对列表与详情后提取岗位职责、任职要求和技术标签，个人库可搜索、导出。"
+    "version": "Cloud 5.0",
+    "summary": "新增 52 个企业入口与 8 个专项页审计，修复北森滚动、Moka 项目分页和飞书及字节列表漏读，区分受限、部分读取与无匹配。"
   },
   "details": [
     {
@@ -419,6 +419,14 @@
     {
       "company": "英伟达",
       "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/power-analysis-and-optimization-intern---2027_jr2025535"
+    },
+    {
+      "company": "字节跳动",
+      "url": "https://jobs.bytedance.com/campus/position/7628566314354051381/detail"
+    },
+    {
+      "company": "小米集团",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7695965003716004132/detail"
     }
   ],
   "public_postings": [],

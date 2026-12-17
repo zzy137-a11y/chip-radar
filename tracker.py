@@ -1,4 +1,5 @@
 """Local job tracker, Python 3.10+, standard library only."""
+import boards
 import ipaddress, socket, bytedance, platforms, employers
 import argparse, datetime as dt, html, json, os, re, subprocess, sys, time, webbrowser
 from pathlib import Path
@@ -131,7 +132,9 @@ def nodes(obj):
         for v in obj.get('@graph',[]): yield from nodes(v)
 
 def category(title, body):
+    if re.search('模拟芯片|热设计|平台研发实习生（AI芯片）|PISI实习|工程测试实习',title,re.I): return ''
     if re.search('SoC能效优化.*(?:手机助手|移动OS)',title,re.I): return ''
+    if re.search('自研CPU Agentic AI',title,re.I): return '相关方向'
     if re.search('物理实现|ESL建模',title) and '芯片' in title: return '相关方向'
     if re.search('技术文档|项目支持|招聘运营|法务|数字化应用',title): return ''
     if re.search('Power Analysis and Optimization Intern|Silicon Co-design Intern|系统验证实习生|IC开发工程师',title,re.I):
@@ -303,7 +306,7 @@ class OfficialClosure(Exception):
 def collect(url,source,follow):
     host=parse.urlsplit(url).hostname or ''
     dynamic=os.environ.get('RADAR_BROWSER')
-    if host=='ysyx.oscc.cc' or (dynamic and host in employers.LISTS and source.startswith('官网')):
+    if host=='ysyx.oscc.cc' or (dynamic and (host in employers.LISTS or host.endswith('.jobs.feishu.cn')) and source.startswith('官网')):
         if host=='ysyx.oscc.cc':
             text,cards=Page(fetch(url)).text,[]
         else:
@@ -313,6 +316,9 @@ def collect(url,source,follow):
             raise OfficialClosure(url)
         rows=list(employers.listings(url,text,cards))
         detail=employers.detail(url,text)
+        if not detail and host.endswith('.jobs.feishu.cn') and not follow:
+            fields=bytedance.fields(text)
+            if fields: detail=fields[0],fields[1],''
         if detail and detail not in rows: rows.append(detail)
         output=[]
         for title,city,pub in rows:
@@ -329,26 +335,18 @@ def collect(url,source,follow):
         else:
             anchors=Page(fetch(url)).links
         return [],platforms.links(url,anchors,category)
-    if dynamic and host.endswith('.jobs.feishu.cn') and follow:
+    if dynamic and host==platforms.BOSS and not follow:
         if not allowed(url): raise ValueError('robots 未允许或无法读取')
-        cards=platforms.dynamic(url,True)
-        return [],[clean_url(u) for u,label in cards if parse.urlsplit(u).hostname==host and '实习' in ''.join(label.splitlines()[:2]) and category(label.split('\n')[0],'')]
-    if dynamic and (host==platforms.BOSS or host.endswith('.jobs.feishu.cn')) and not follow:
-        if not allowed(url): raise ValueError('robots 未允许或无法读取')
-        page=Page(platforms.dynamic(url,False))
-        if host.endswith('.jobs.feishu.cn'):
-            fields=bytedance.fields(page.text)
-            if not fields: return [],[]
-            title,city,code=fields
-            obj=job(source.removeprefix('官网 · '),title,city,'','',url,source,url,note='官网职位 '+code+'，名额待核实')
-            return ([obj] if obj else []),[]
-        return parse_jobs(page,url,source),[]
+        return parse_jobs(Page(platforms.dynamic(url,False)),url,source),[]
     if host.endswith('.myworkdayjobs.com') and follow:
-        feed=url.rstrip('/')+'/siteMap.xml'
-        xml=fetch(feed)
-        links=re.findall(r'<loc>([^<]+)</loc>',xml)
-        return [],[u for u in links if u.startswith(url.rstrip('/')+'/job/') and CITY.search(u)
-                   and INTERN.search(u) and re.search(r'asic|soc-|rtl|digital-|design-verification|formal-verification',u,re.I)][:8]
+        return [],boards.workday(url,fetch,CITY)
+    if dynamic and host=='career.huawei.com' and follow:
+        if not allowed(url): raise ValueError('robots 未允许或无法读取')
+        rows=[]
+        for title,loc,link,body in boards.huawei(url,dynamic):
+            item=job(source.removeprefix('官网 · '),title,loc,'','',link,source,link,body=body)
+            if item: rows.append(item)
+        return rows,[]
     if bytedance.supports(url) and os.environ.get('RADAR_BROWSER'):
         if not allowed(url): raise ValueError('robots 未允许或无法读取')
         text=bytedance.render(url)

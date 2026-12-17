@@ -9,10 +9,12 @@ class CloudTest(unittest.TestCase):
             root=Path(tmp)
             (root/'config.json').write_text(json.dumps({'sources':[{'name':'测试公司','url':'https://example.com/job/123','kind':'官网'}], 'search_queries':[], 'max_detail_pages_per_run':5}),encoding='utf-8')
             (root/'template.html').write_text((cloud.ROOT/'template.html').read_text(encoding='utf-8'),encoding='utf-8')
+            (root/'audit.html').write_text('audit',encoding='utf8')
             (root/'seed.json').write_text('[]',encoding='utf-8')
             page='<script type="application/ld+json">{"@type":"JobPosting","title":"RTL Design Intern","employmentType":"INTERN","hiringOrganization":{"name":"测试公司"},"jobLocation":{"address":{"addressLocality":"Shenzhen"}},"datePosted":"2025-12-10"}</script>'
             with patch.object(tracker,'ROOT',root), patch.object(cloud,'ROOT',root), patch.object(tracker,'api_discover',return_value=[]), patch.object(tracker,'fetch',return_value=page):
                 self.assertTrue(tracker.update()); cloud.build()
+                self.assertEqual((root/'site/audit.html').read_text('utf8'),'audit')
                 self.assertEqual(tracker.read('state.json',{})['new_count'],1)
                 self.assertTrue((root/'site/index.html').exists()); self.assertEqual(len(json.loads((root/'site/jobs.json').read_text(encoding='utf-8'))['jobs']),1)
                 self.assertTrue(tracker.update()); self.assertEqual(tracker.read('state.json',{})['new_count'],0)
