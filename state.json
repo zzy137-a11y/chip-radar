@@ -995,6 +995,54 @@
       "id": "d6915f677215da6c3f8a"
     },
     {
+      "company": "云天励飞",
+      "title": "27届校招-数字前端设计/验证工程师（RTL开发）-深圳/西安/上海(J10776)",
+      "location": "广东省·深圳市,陕西省·西安市,上海市",
+      "published": "2026-08-12",
+      "deadline": "",
+      "url": "https://intellif.zhiye.com/campus/detail?jobAdId=35053b96-cc95-4372-aaf8-8428b17009cb",
+      "source": "官网 · 云天励飞",
+      "official": "https://intellif.zhiye.com/campus/detail?jobAdId=35053b96-cc95-4372-aaf8-8428b17009cb",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "官网校招详情",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "tags": [
+        "SystemVerilog",
+        "SoC集成",
+        "UVM",
+        "体系结构"
+      ],
+      "track": "graduate",
+      "id": "170097971d11f8510ce0"
+    },
+    {
+      "company": "云天励飞",
+      "title": "27届校招-AI建模工程师(J10883)",
+      "location": "上海市,陕西省·西安市,江苏省·南京市",
+      "published": "2026-08-12",
+      "deadline": "",
+      "url": "https://intellif.zhiye.com/campus/detail?jobAdId=c0534c11-0374-49b7-8f14-05f73876c53c",
+      "source": "官网 · 云天励飞",
+      "official": "https://intellif.zhiye.com/campus/detail?jobAdId=c0534c11-0374-49b7-8f14-05f73876c53c",
+      "category": "相关方向",
+      "status": "待核实",
+      "note": "官网校招详情",
+      "date_note": "官网标注发布日期",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "tags": [
+        "GPGPU",
+        "SystemC",
+        "性能建模",
+        "体系结构"
+      ],
+      "track": "graduate",
+      "id": "e9193d02f7e6e97fec48"
+    },
+    {
       "company": "豪威集团",
       "title": "SH004-数字芯片设计流程开发工程师(J11822)",
       "location": "上海市",
@@ -2382,25 +2430,6 @@
       "id": "64372b8290cb79091c38"
     },
     {
-      "company": "云天励飞",
-      "title": "27届校招-数字前端设计/验证工程师（RTL开发）-深圳/西安/上海(J10776)",
-      "location": "广东省·深圳市,陕西省·西安市,上海市",
-      "published": "",
-      "deadline": "",
-      "url": "https://intellif.zhiye.com/campus/jobs",
-      "source": "官网 · 云天励飞",
-      "official": "",
-      "category": "核心设计",
-      "status": "待核实",
-      "note": "官网校招列表，按职位名查找",
-      "date_note": "未公开发布日期",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "tags": [],
-      "track": "graduate",
-      "id": "170097971d11f8510ce0"
-    },
-    {
       "company": "曦望Sunrise",
       "title": "27届秋招-数字芯片设计工程师",
       "location": "北京、上海、杭州",
@@ -3171,6 +3200,28 @@
       "tags": [],
       "track": "graduate",
       "id": "2c39c996253de0aa3496"
+    },
+    {
+      "company": "歌尔股份",
+      "title": "2027届校招-芯片研发岗（精英）(048769)",
+      "location": "上海",
+      "published": "",
+      "deadline": "",
+      "url": "https://wecruit.hotjob.cn/SU63c50f8b0dcad47488052192/mc/position/campus",
+      "source": "官网 · 歌尔股份",
+      "official": "",
+      "category": "核心设计",
+      "status": "待核实",
+      "note": "官网校招列表，按职位名查找",
+      "date_note": "未公开发布日期",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "tags": [
+        "UVM",
+        "数字验证"
+      ],
+      "track": "graduate",
+      "id": "5fc1b33d71e4b938fd80"
     }
   ],
   "graduate_new": 2,
@@ -3257,41 +3308,50 @@
       }
     },
     "云豹智能": {
-      "level": 1,
+      "level": 0,
       "read": null,
       "total": null,
-      "pages": 1,
+      "pages": 0,
       "details": 0,
       "checked": "2026-12-18",
-      "error": "",
+      "error": "规则未放行或不可读",
       "url": "https://www.jaguarmicro.com/contact.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
-        "alerts": [],
-        "failures": 0,
+        "alerts": [
+          "本轮读取失败"
+        ],
+        "failures": 1,
         "level": 1
       }
     },
     "芯网动力": {
-      "level": 2,
+      "level": 4,
       "read": 10,
       "total": 10,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://www.sidynamic.com/recruitment.html",
+          "title": "数字验证工程师（2027届应届生）",
+          "location": "成都"
+        }
+      ],
       "url": "https://www.sidynamic.com/recruitment.html",
       "matched": 0,
-      "peak": 2,
+      "peak": 4,
       "audit": {
         "count": 10,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 2
+        "level": 4
       }
     },
     "摩尔线程": {
@@ -3539,13 +3599,13 @@
       }
     },
     "敦泰科技": {
-      "level": 0,
+      "level": 1,
       "read": null,
       "total": null,
-      "pages": 0,
+      "pages": 1,
       "details": 0,
       "checked": "2026-12-18",
-      "error": "HTTP 403",
+      "error": "",
       "url": "https://focaltech-electronics.com/zh-CN/University/index",
       "matched": 0,
       "peak": 1,
@@ -4467,22 +4527,29 @@
       "peak": 4
     },
     "地平线": {
-      "level": 1,
+      "level": 4,
       "read": null,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://wecruit.hotjob.cn/SU62d915040dcad43c775ec12c/mc/detail?postId=6b1921aefb4887e021789ba7&recruitType=campus&distance=0",
+          "title": "助理实习生热招",
+          "location": "上海市"
+        }
+      ],
       "url": "https://wecruit.hotjob.cn/SU62d915040dcad43c775ec12c/mc/position/campus",
       "matched": 0,
-      "peak": 1,
+      "peak": 4,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 1
+        "level": 4
       }
     },
     "燧原科技": {
@@ -4583,33 +4650,41 @@
       }
     },
     "长江存储": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 1,
+      "read": 0,
+      "total": 0,
       "pages": 1,
       "details": 0,
       "checked": "2026-12-18",
-      "error": "未核实招聘入口",
+      "error": "",
       "url": "https://ymtc-campus.zhiye.com/intern/jobs",
       "matched": 0,
+      "peak": 1,
+      "audit": {
+        "count": 0,
+        "day": "2026-12-18",
+        "alerts": [],
+        "failures": 0,
+        "level": 1
+      },
       "channels": [
         {
-          "level": 0,
-          "read": null,
-          "total": null,
+          "level": 1,
+          "read": 0,
+          "total": 0,
           "pages": 1,
           "details": 0,
           "checked": "2026-12-18",
-          "error": "未核实招聘入口",
+          "error": "",
           "url": "https://ymtc-campus.zhiye.com/intern/jobs",
           "matched": 0,
+          "peak": 1,
           "audit": {
             "count": 0,
             "day": "2026-12-18",
-            "alerts": [
-              "本轮读取失败"
-            ],
-            "failures": 1
+            "alerts": [],
+            "failures": 0,
+            "level": 1
           }
         },
         {
@@ -4631,8 +4706,7 @@
             "failures": 1
           }
         }
-      ],
-      "peak": 1
+      ]
     },
     "长鑫存储": {
       "level": 4,
@@ -4712,23 +4786,22 @@
       }
     },
     "艾为电子": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 1,
+      "read": 0,
+      "total": 0,
       "pages": 1,
       "details": 0,
       "checked": "2026-12-18",
-      "error": "未读取到正文",
+      "error": "",
       "url": "https://awinic.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1
+        "alerts": [],
+        "failures": 0,
+        "level": 1
       }
     },
     "上海微电子": {
@@ -4829,22 +4902,29 @@
       }
     },
     "匠芯创科技": {
-      "level": 1,
+      "level": 4,
       "read": null,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://www.artinchip.com/Join-Us",
+          "title": "IC数字电路工程师",
+          "location": "珠海/广州"
+        }
+      ],
       "url": "https://www.artinchip.com/Join-Us",
       "matched": 0,
-      "peak": 1,
+      "peak": 4,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 1
+        "level": 4
       }
     },
     "砺算科技": {
@@ -4868,21 +4948,23 @@
       }
     },
     "MPS芯源系统": {
-      "level": 1,
+      "level": 0,
       "read": null,
       "total": null,
-      "pages": 1,
+      "pages": 0,
       "details": 0,
       "checked": "2026-12-18",
-      "error": "",
+      "error": "规则未放行或不可读",
       "url": "https://www.monolithicpower.cn/cn/about-mps/careers/cn-hire.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
-        "alerts": [],
-        "failures": 0,
+        "alerts": [
+          "本轮读取失败"
+        ],
+        "failures": 1,
         "level": 1
       }
     },
@@ -5081,22 +5163,39 @@
       }
     },
     "云天励飞": {
-      "level": 2,
+      "level": 4,
       "read": 14,
       "total": 14,
       "pages": 1,
-      "details": 0,
+      "details": 4,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://intellif.zhiye.com/campus/detail?jobAdId=c0534c11-0374-49b7-8f14-05f73876c53c",
+          "title": "27届校招-AI建模工程师(J10883)",
+          "location": "上海市,陕西省·西安市,江苏省·南京市"
+        },
+        {
+          "url": "https://intellif.zhiye.com/campus/detail?jobAdId=802354eb-3b09-4df5-a2e6-5db3190aac60",
+          "title": "27届校招-核设计工程师(J10888)",
+          "location": "广东省·深圳市,上海市,陕西省·西安市,江苏省·南京市"
+        },
+        {
+          "url": "https://intellif.zhiye.com/campus/detail?jobAdId=a7a69d74-ac02-46b8-84d7-05072973a7ff",
+          "title": "27届校招-数字后端设计工程师-深圳/西安/上海(J10778)",
+          "location": "广东省·深圳市,陕西省·西安市,上海市"
+        }
+      ],
       "url": "https://intellif.zhiye.com/campus/jobs",
-      "matched": 1,
-      "peak": 2,
+      "matched": 2,
+      "peak": 4,
       "audit": {
         "count": 14,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 2
+        "level": 4
       }
     },
     "重庆芯联微电子": {
@@ -5190,41 +5289,65 @@
       "peak": 4
     },
     "裕太微电子": {
-      "level": 1,
+      "level": 4,
       "read": null,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://www.motor-comm.com/join/campus-recruitment",
+          "title": "模拟版图工程师【2026届】",
+          "location": "济南"
+        }
+      ],
       "url": "https://www.motor-comm.com/join/campus-recruitment",
       "matched": 0,
-      "peak": 1,
+      "peak": 4,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 1
+        "level": 4
       }
     },
     "华虹集团": {
-      "level": 3,
+      "level": 4,
       "read": 81,
       "total": 81,
       "pages": 3,
-      "details": 0,
+      "details": 3,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/huahong/78009#/job/ac3f0fdb-9460-47c2-abc9-0fcf92d5b81e",
+          "title": "OPC（光学临近效应修正）工程师（base成都）",
+          "location": "成都"
+        },
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/huahong/78009#/job/da90ef53-e706-4024-af6c-4aedac4ee57e",
+          "title": "仓库专员（base成都）",
+          "location": "成都"
+        },
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/huahong/78009#/job/136aef6b-f586-438b-9a68-4bbd428de61a",
+          "title": "物流工程师（base成都）",
+          "location": "成都"
+        }
+      ],
       "url": "https://app.mokahr.com/campus-recruitment/huahong/78009#/jobs",
       "matched": 0,
-      "peak": 3,
+      "peak": 4,
       "audit": {
         "count": 81,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 3
+        "level": 4
       }
     },
     "德明利": {
@@ -5442,22 +5565,39 @@
       }
     },
     "文远知行": {
-      "level": 3,
+      "level": 4,
       "read": 126,
       "total": 126,
       "pages": 5,
-      "details": 0,
+      "details": 5,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://app.mokahr.com/campus_apply/jingchi/2137#/job/7ac19d0e-3603-4fa5-b540-e54104b914dd",
+          "title": "自动驾驶系统验证实习生 - （2027届-可转正）",
+          "location": "广东·广州市"
+        },
+        {
+          "url": "https://app.mokahr.com/campus_apply/jingchi/2137#/job/46911f58-1135-498a-9110-214f615a6a97",
+          "title": "【2027届实习】感知/预测算法实习生（2027届-可转正）-环卫车事业部-武汉/广州/深圳",
+          "location": "湖北·武汉市、广东·深圳市、广东·广州市"
+        },
+        {
+          "url": "https://app.mokahr.com/campus_apply/jingchi/2137#/job/68f3e56b-4d43-4e40-a193-adb228bc919b",
+          "title": "【2027届实习】Pnc-决策/规划/控制算法实习生-环卫车事业部-广州/深圳/武汉",
+          "location": "湖北·武汉市、广东·深圳市、广东·广州市"
+        }
+      ],
       "url": "https://app.mokahr.com/campus_apply/jingchi/2137#/jobs",
       "matched": 0,
-      "peak": 3,
+      "peak": 4,
       "audit": {
         "count": 126,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 3
+        "level": 4
       }
     },
     "Momenta": {
@@ -5616,22 +5756,39 @@
       }
     },
     "烽火通信": {
-      "level": 3,
+      "level": 4,
       "read": 37,
       "total": 37,
       "pages": 2,
-      "details": 0,
+      "details": 5,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/whfhtx/73922#/job/657a103d-0fe3-483b-8e0c-deecb5e96236",
+          "title": "FPGA工程师",
+          "location": "湖北·武汉市"
+        },
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/whfhtx/73922#/job/a8455e52-2415-41fc-b6ca-38b58b386f37",
+          "title": "芯片开发工程师",
+          "location": "四川·成都市、湖北·武汉市、江苏·苏州市"
+        },
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/whfhtx/73922#/job/b47da156-1f2b-4689-b93e-d10c499ee7d7",
+          "title": "高级算法工程师（博士）",
+          "location": "湖北·武汉市"
+        }
+      ],
       "url": "https://app.mokahr.com/campus-recruitment/whfhtx/73922#/jobs",
       "matched": 0,
-      "peak": 3,
+      "peak": 4,
       "audit": {
         "count": 37,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 3
+        "level": 4
       }
     },
     "中电36所": {
@@ -5947,23 +6104,22 @@
       }
     },
     "京东方": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 1,
+      "read": 0,
+      "total": 0,
       "pages": 1,
       "details": 0,
       "checked": "2026-12-18",
-      "error": "未读取到正文",
+      "error": "",
       "url": "https://campus.boe.com/campus/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1
+        "alerts": [],
+        "failures": 0,
+        "level": 1
       }
     },
     "超聚变": {
@@ -6159,22 +6315,29 @@
       }
     },
     "歌尔股份": {
-      "level": 1,
+      "level": 4,
       "read": null,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://wecruit.hotjob.cn/SU63c50f8b0dcad47488052192/mc/position/campus",
+          "title": "2027届校招-芯片研发岗（精英）(048769)",
+          "location": "上海"
+        }
+      ],
       "url": "https://wecruit.hotjob.cn/SU63c50f8b0dcad47488052192/mc/position/campus",
-      "matched": 0,
-      "peak": 1,
+      "matched": 1,
+      "peak": 4,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 1
+        "level": 4
       }
     },
     "联想": {
@@ -6390,22 +6553,29 @@
       }
     },
     "赛昉科技": {
-      "level": 2,
+      "level": 4,
       "read": 17,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://www.starfivetech.com/index.php?c=category&id=6",
+          "title": "SoC验证工程师",
+          "location": "上海、成都"
+        }
+      ],
       "url": "https://www.starfivetech.com/index.php?c=category&id=6",
       "matched": 0,
-      "peak": 2,
+      "peak": 4,
       "audit": {
         "count": 17,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 2
+        "level": 4
       }
     },
     "天数智芯": {
@@ -6634,22 +6804,29 @@
       }
     },
     "华大九天": {
-      "level": 1,
+      "level": 4,
       "read": null,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://www.empyrean.com.cn/article/job-list.html",
+          "title": "软件开发工程师（时序分析）",
+          "location": "北京，成都，上海，深圳"
+        }
+      ],
       "url": "https://www.empyrean.com.cn/article/job-list.html",
       "matched": 0,
-      "peak": 1,
+      "peak": 4,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 1
+        "level": 4
       }
     },
     "比亚迪半导体（集团入口）": {
@@ -6676,9 +6853,26 @@
       "read": 131,
       "total": 131,
       "pages": 5,
-      "details": 5,
+      "details": 6,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/job/d47cb8ae-f9fe-4bc3-92d4-834176976970",
+          "title": "27届校招-销售代表(上海/南京）",
+          "location": "上海/南京"
+        },
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/job/a2d468b4-f3b3-4053-ab71-dd37ac0d23bc",
+          "title": "27届校招-销售代表(深圳)",
+          "location": "深圳"
+        },
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/job/4214c4f1-280e-4334-8cd1-556d3d9cec73",
+          "title": "27届校招-销售支持助理",
+          "location": "上海市 广西·桂林市"
+        }
+      ],
       "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/jobs",
       "matched": 0,
       "peak": 4,
@@ -6825,41 +7019,48 @@
       }
     },
     "TCL华星": {
-      "level": 1,
+      "level": 4,
       "read": null,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 1,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://wecruit.hotjob.cn/SU6491506a2f9d24316e91b81b/mc/detail?postId=6a8e60aa4315481304d5221d&recruitType=campus&distance=0",
+          "title": "供应链管培生（订单/计划/物控方向）热招",
+          "location": "惠州市"
+        }
+      ],
       "url": "https://wecruit.hotjob.cn/SU6491506a2f9d24316e91b81b/mc/position/campus",
       "matched": 0,
-      "peak": 1,
+      "peak": 4,
       "audit": {
         "count": 0,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 1
+        "level": 4
       }
     },
     "深科技": {
-      "level": 1,
-      "read": null,
+      "level": 4,
+      "read": 8,
       "total": null,
       "pages": 1,
-      "details": 0,
+      "details": 5,
       "checked": "2026-12-18",
       "error": "",
       "url": "https://zhaopin.kaifa.cn/Campus/Positions",
       "matched": 0,
-      "peak": 1,
+      "peak": 4,
       "audit": {
-        "count": 0,
+        "count": 8,
         "day": "2026-12-18",
         "alerts": [],
         "failures": 0,
-        "level": 1
+        "level": 4
       }
     },
     "锐明技术": {
@@ -6981,9 +7182,26 @@
       "read": 43,
       "total": 43,
       "pages": 2,
-      "details": 2,
+      "details": 6,
       "checked": "2026-12-18",
       "error": "",
+      "examples": [
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/anlogic/46366#/job/cdae102f-8f96-4c55-907e-f1385a204c10",
+          "title": "IP设计工程师-FPGA逻辑开发（上海）",
+          "location": "上海"
+        },
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/anlogic/46366#/job/c26272d8-98c7-4fa9-b2cc-06613ccadc96",
+          "title": "数字设计工程师（上海或成都）",
+          "location": "上海或成都"
+        },
+        {
+          "url": "https://app.mokahr.com/campus-recruitment/anlogic/46366#/job/84d27df9-b767-4378-abbd-65b02e380299",
+          "title": "数字验证工程师（上海）",
+          "location": "上海"
+        }
+      ],
       "url": "https://app.mokahr.com/campus-recruitment/anlogic/46366#/jobs",
       "matched": 0,
       "peak": 4,
@@ -7017,13 +7235,13 @@
       }
     },
     "中芯国际": {
-      "level": 0,
+      "level": 1,
       "read": null,
       "total": null,
-      "pages": 0,
+      "pages": 1,
       "details": 0,
       "checked": "2026-12-18",
-      "error": "规则未放行或不可读",
+      "error": "",
       "url": "https://careers.smics.com/Recruitment/job/searchJob.action",
       "matched": 0,
       "peak": 1,
@@ -7951,6 +8169,24 @@
         "deadline": "",
         "url": "https://innosilicon.zhiye.com/campus/detail?jobAdId=a186048c-c720-470f-8c47-227acb80d4c2",
         "ended": false
+      },
+      "4f6bd5c2991d8252c1e4": {
+        "company": "云天励飞",
+        "title": "27届校招-数字前端设计/验证工程师（RTL开发）-深圳/西安/上海(J10776)",
+        "location": "广东省·深圳市,陕西省·西安市,上海市",
+        "published": "2026-08-12",
+        "deadline": "",
+        "url": "https://intellif.zhiye.com/campus/detail?jobAdId=35053b96-cc95-4372-aaf8-8428b17009cb",
+        "ended": false
+      },
+      "0597e36ed78826308116": {
+        "company": "云天励飞",
+        "title": "27届校招-AI建模工程师(J10883)",
+        "location": "上海市,陕西省·西安市,江苏省·南京市",
+        "published": "2026-08-12",
+        "deadline": "",
+        "url": "https://intellif.zhiye.com/campus/detail?jobAdId=c0534c11-0374-49b7-8f14-05f73876c53c",
+        "ended": false
       }
     },
     "events": [
@@ -8061,6 +8297,24 @@
         "title": "系统部FPGA实习生",
         "diff": "",
         "url": "https://app.mokahr.com/social-recruitment/robosense/118867#/job/533040ed-76e4-4db6-937d-366b176edc76"
+      },
+      {
+        "day": "2026-12-18",
+        "track": "graduates",
+        "event": "新增",
+        "company": "云天励飞",
+        "title": "27届校招-数字前端设计/验证工程师（RTL开发）-深圳/西安/上海(J10776)",
+        "diff": "",
+        "url": "https://intellif.zhiye.com/campus/detail?jobAdId=35053b96-cc95-4372-aaf8-8428b17009cb"
+      },
+      {
+        "day": "2026-12-18",
+        "track": "graduates",
+        "event": "新增",
+        "company": "云天励飞",
+        "title": "27届校招-AI建模工程师(J10883)",
+        "diff": "",
+        "url": "https://intellif.zhiye.com/campus/detail?jobAdId=c0534c11-0374-49b7-8f14-05f73876c53c"
       }
     ],
     "evidence": {
@@ -8209,6 +8463,14 @@
         "events": []
       },
       "速腾聚创": {
+        "days": [
+          "2026-12-18"
+        ],
+        "events": [
+          "新增"
+        ]
+      },
+      "云天励飞": {
         "days": [
           "2026-12-18"
         ],

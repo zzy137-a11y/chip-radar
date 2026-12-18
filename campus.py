@@ -19,6 +19,13 @@ def beisen(text):
         title,project,kind,city,pub=m.groups()
         if LOC.search(city):yield title,city,pub or '',project+(kind or '')
 
+# Only accept an explicit terminal city list, never a department, footer or interview site.
+CITY_SUFFIX=re.compile(r'(?:[-（(]\s*)(?:base\s*)?((?:深圳|上海|成都|广州|北京|武汉|南京|杭州|西安|合肥|苏州)(?:市)?(?:[/、或](?:深圳|上海|成都|广州|北京|武汉|南京|杭州|西安|合肥|苏州)市?)*)(?:[）)])?$',re.I)
+
+def title_place(title):
+    m=CITY_SUFFIX.search(title.strip())
+    return m[1] if m else ''
+
 def card(u,label):
     lines=[x.strip() for x in label.splitlines() if x.strip() not in ('','急','热','置顶','热招','急招')]
     if len(lines)<2:return
@@ -33,10 +40,19 @@ def card(u,label):
         header=re.split(r'工作职责|岗位要求|职位描述|职位职责|任职资格|岗位职责|立即投递', '\n'.join(lines[1:]))[0]
         pub=re.search(r'发布于 ('+DATE+')',header)
         loc=next((x for x in header.splitlines() if LOC.search(x) and len(x)<85 and '招聘' not in x and '公司' not in x and '市场' not in x),'')
+        if not loc:loc=title_place(title)
         if loc:return title,loc,pub[1] if pub else '',header
     if '/custom/xiangqing' in u and '|' in lines[1]:
         pub=re.search(r'发布时间：('+DATE+')',label)
         return title,lines[1].split('|')[-1],pub[1] if pub else '',lines[1]
+
+def mobile_place(text,title):
+    head,sep,rest=text.partition('职位描述')
+    if not sep or title not in head.splitlines() or len(rest.strip())<45:return ''
+    info=rest.partition('职位信息')[2].split('公司信息')[0].split('查看更多职位')[0]
+    place=re.search(r'(?m)^工作地点\n([^\n]{2,120})$',info)
+    if place and LOC.search(place[1]):return place[1]
+    return ''
 
 def detail(u,text):
     host=urlsplit(u).hostname
@@ -63,8 +79,7 @@ def detail(u,text):
         if not LOC.search(loc) and alt:loc=alt[1]
         pub=re.search(r'发布于 ('+DATE+')',head)
         if not loc:
-            suffix=re.search(r'[-（(](深圳|上海)(?:市)?[)）]?$',m[1])
-            if suffix:loc=suffix[1]
+            loc=title_place(m[1])
         project=re.search(r'(?m)^([^\n]{0,30}(?:校园招聘|实习生招聘))允许投递',text)
         return m[1],loc,pub[1] if pub else '',m[2]+(project[1] if project else '')
     if '/position/' in u:
@@ -88,7 +103,7 @@ def graduate(url,fields):
 def role(name,url,fields,body='',direct=True):
     title,city,pub,kind=fields
     if not graduate(url,fields) or not t.CITY.search(city) or EXCLUDE.search(title):return
-    if not t.category(title,'') and not re.search('芯片|硬件|验证|电路|逻辑|处理器|ASIC|RTL|SoC|IC设计',title,re.I):return
+    if not t.category(title,'') and not re.search('AI建模|芯片|硬件|验证|电路|逻辑|处理器|ASIC|RTL|SoC|IC设计',title,re.I):return
     j=t.job(name,title,city,pub,'',url,'官网 · '+name,url if direct else '',
             note='官网校招详情' if direct else '官网校招列表，按职位名查找',body=body)
     if j:
@@ -101,6 +116,7 @@ def role(name,url,fields,body='',direct=True):
 # These sites publish full descriptions inline. Limit location evidence to a
 # single role's block, excluding the office addresses in the footer.
 INLINE={
+ '深科技':r'^([^\n]+?\(\d+\))\s+立即申请\s+岗位类别:[^\n]+工作地点: *([^\n]+)',
  '爱协生':r'^([^\n]{2,55}) (?:若干|\d+[人名]) (\S+) ('+DATE+r')$',
  '昂瑞微':r'^[一二三四五六七八九十]+、([^\n]+)\s+工作地点：([^\n]+)',
  '中科蓝讯':r'^[ \u00a0]*([^\n]{2,35}工程师(?:（[^\n]+）)?)[ \u00a0]*$',
@@ -122,6 +138,33 @@ def inline(name,text):
         if not re.search(r'珠海|南京|北京|上海|深圳|成都|苏州|杭州|西安|合肥|武汉|广州',city):continue
         kind='校招' if name in ('爱协生','昂瑞微','中科蓝讯') and '校园招聘' in text else ''
         yield (m[1].strip(),city,m[3] if name=='爱协生' else '',kind),bool(len(block.strip())>55 and re.search(r'岗位职责|工作职责|任职要求|岗位要求|职位描述|任职资格|1、',block))
+
+def expansion(d):
+    name=d['name']
+    if not d.get('expanded'):return
+    link,body=d['expanded']
+    if urlsplit(link).hostname!=urlsplit(d['url']).hostname or t.CLOSED.search(body[:180]):return
+    patterns={
+        '歌尔股份':r'^([^\n]+)\n[^\n]*招聘(?:若干|\d+)人([^\n]+)\n'+DATE+r'更新\n工作职责',
+        '地平线':r'^([^\n]+)\n([^\n]+?市)招聘[^\n]*\n[^\n]+更新\n工作职责',
+        'TCL华星':r'^([^\n]+)\n[^\n]*?(惠州市|深圳市|上海市|武汉市|苏州市|广州市)[^\n]*\n[^\n]+更新\n工作职责',
+        '芯网动力':r'^([^\n]+)\n(?:校招|社招)\n([^\n]+)\n(?:[^\n]*\n){4,6}岗位职责',
+        '匠芯创科技':r'^([^\n]+)\n[^\n]+\n([^\n]+)\n职位描述',
+        '赛昉科技':r'^([^\n]+)\n工作地点\n([^\n]+)\n收起\s+岗位职责',
+        '裕太微电子':r'^([^\n]+)\n[^\n]+\n([^\n]+)\n[^\n]+\n发布时间：[^\n]+\n岗位职责',
+    }
+    if name=='华大九天':
+        m=re.search(r'(?m)^([^\n]+)\s+说明：',body)
+        if not m or len(body[m.end():])<70:return
+        row=re.search(r'(?m)^('+re.escape(m[1])+r')\n([^\n]+)',d['text'])
+    elif name in patterns:
+        row=re.search(patterns[name],body,re.M)
+        if not row or len(body[row.end():].strip())<70:return
+    else:return
+    if not row or row[1] not in d['text'] or not re.search('上海|深圳|北京|成都|南京|广州|惠州|武汉|济南|珠海',row[2]):return
+    city=row[2]
+    if name=='歌尔股份' and '数字设计/数字验证方向-上海' in body:city='上海'
+    return row[1],city,'',''
 
 def analyze(d):
     url=d['url'];name=d['name'];text=d.get('text','')
@@ -178,11 +221,25 @@ def analyze(d):
             verified=1
             count=1
             add(url,fields,text)
+    examples=[]
+    def evidence(link,title,city):
+        if len(examples)<3:
+            examples.append(dict(url=link,title=title[:100],location=city[:100]))
+    if opened:=expansion(d):
+        verified+=1
+        link,body=d['expanded']
+        evidence(link,*opened[:2])
+        if name=='歌尔股份':
+            add(link,opened,body.split('工作职责',1)[1].split('方向2')[0],link!=url)
+    mobile=dict(d.get('mobile',[]))
     for u,body in d['details']:
         fields=detail(u,body)
         if u in cards and t.CLOSED.search(body[:220]):
             items={k:j for k,j in items.items() if j['url']!=u}
             continue
+        if fields and u in mobile and u in cards and fields[0] in cards[u].splitlines():
+            place=mobile_place(mobile[u],fields[0])
+            if place:fields=(fields[0],place,fields[2],fields[3])
         if fields and not fields[1] and u in cards:
             brief=card(u,cards[u])
             if brief and brief[0]==fields[0]:fields=(fields[0],brief[1],fields[2],fields[3])
@@ -190,6 +247,7 @@ def analyze(d):
             if '工作地点：' in body and '职位方向：' in body and len(body)>350:verified+=1
             continue
         verified+=1
+        if mobile or name=='云天励飞':evidence(u,*fields[:2])
         if u in cards:
             items={k:j for k,j in items.items() if j['url']!=u}
             brief=card(u,cards[u])
@@ -201,4 +259,5 @@ def analyze(d):
     if name=='睿思芯科' and not count:level=0
     stats=dict(level=level,read=count,total=total,pages=d['pages'],details=verified,
                checked=d['at'][:10],error=d.get('error','') or ('未核实招聘入口' if level==0 else ''))
+    if examples:stats['examples']=examples
     return list(items.values()),stats

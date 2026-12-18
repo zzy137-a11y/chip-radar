@@ -9,6 +9,8 @@ import boards
 import quality
 import tracker as t
 
+MISSING_CITY={'华虹集团','文远知行','烽火通信','移远通信','安路科技','芯驰科技','广电运通','德州仪器'}
+
 async def read(page):
     text=await page.locator('body').inner_text(timeout=4500)
     if re.search('安全验证|访问过于频繁|Security Verification|登录后查看|当前网页已关停',text[:500]):
@@ -41,6 +43,37 @@ async def open_page(p,u):
     if not r or r.status>=400: raise ValueError('HTTP '+str(r.status if r else 0))
     await p.wait_for_timeout(3300)
     if urlsplit(p.url).hostname!=urlsplit(u).hostname: raise ValueError('跨域跳转')
+
+EXPAND={
+    '芯网动力':r'验证工程师|芯片设计工程师','匠芯创科技':r'数字电路工程师|IC设计工程师',
+    '赛昉科技':r'CPU设计工程师|SoC验证工程师','华大九天':r'软件开发工程师',
+    '裕太微电子':r'工程师【','歌尔股份':r'展开',
+    '地平线':r'实习生|工程师','TCL华星':r'管培生|工程师','云天励飞':r'\(J\d+\)',
+}
+
+async def expanded(p,d):
+    name=d['name']
+    before=d['text']
+    ctx=p.context
+    candidates=list(dict.fromkeys(x.strip() for x in before.splitlines()
+                     if re.search(EXPAND[name],x) and 1<len(x)<90))
+    if name=='云天励飞':
+        candidates=[v for v in candidates if re.search('数字前端|核设计|建模|数字后端',v)]
+    for title in candidates[:4 if name=='云天励飞' else 1]:
+        if p.url!=d['url']:break
+        fresh=set(ctx.pages)
+        await p.get_by_text(title,exact=True).first.click(timeout=3500)
+        await p.wait_for_timeout(4800)
+        sub=next(iter(set(ctx.pages)-fresh),p)
+        url=sub.url
+        if urlsplit(url).hostname!=urlsplit(d['url']).hostname:return
+        if not await asyncio.to_thread(t.allowed,url):return
+        after=(await read(sub))[0]
+        if after!=before:
+            if name=='云天励飞' and '/detail' in url and title in after.splitlines():
+                d['details'].append([url,after[:9500]])
+            else:d['expanded']=[url,after[:18000]]
+        if sub!=p:await sub.close()
 
 async def probe(b,s):
     u=s['url']
@@ -143,7 +176,10 @@ async def probe(b,s):
         d['cards']=list(seen.items())
         def priority(title):
             return 0 if t.category(title,'') else 1 if re.search('芯片|硬件研发|验证实习',title) else 2
-        if beisen:
+        if s['name'] in EXPAND:
+            try:await expanded(p,d)
+            except Exception:pass
+        elif beisen:
             nodes=p.locator('[class*="STJobTitle-"]:visible')
             if not await nodes.count():
                 nodes=p.locator('[role="gridcell"] :is(div,span):visible').filter(has_text=re.compile(r'^[^\n]{2,75}\(J[0-9]+\)$'))
@@ -175,9 +211,13 @@ async def probe(b,s):
                 return (not local,priority(title)) if arm else (priority(title),not local)
             ranked=sorted(seen.items(),key=rank_card)
             samples=ranked[:5]
+            if any('#/job/' in link for link in seen):
+                from campus import title_place
+                located=[pair for pair in ranked if title_place(re.sub(r'^(急|热)\n','',pair[1]).splitlines()[0])]
+                samples.extend(located[:3])
             # Some campus boards only show location on the detail page.
             samples.extend(pair for pair in ranked[5:15] if '#/job/' in pair[0] and rank_card(pair)[0]==0)
-            for link,label in samples:
+            for link,label in dict(samples).items():
                 if not await asyncio.to_thread(t.allowed,link):continue
                 sub=await ctx.new_page()
                 try:
@@ -188,6 +228,26 @@ async def probe(b,s):
                     if str(ex) in ('HTTP 403','HTTP 429','访问受限'):break
                 except Exception:pass
                 finally:await sub.close()
+            # The public mobile layout sometimes includes work locations omitted on desktop.
+            if start[1]=='app.mokahr.com' and s['name'] in MISSING_CITY:
+                mobile=await b.new_context(is_mobile=True,has_touch=True,viewport={'width':390,'height':844},
+                    user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1')
+                try:
+                    for link,label in list(dict(samples).items())[:6]:
+                        if '#/job/' not in link:continue
+                        target=link.replace('app.mokahr.com/','app.mokahr.com/m/',1)
+                        if not await asyncio.to_thread(t.allowed,target):continue
+                        sub=await mobile.new_page()
+                        try:
+                            await open_page(sub,target)
+                            if boards.scope(sub.url)!=boards.scope(target):continue
+                            body=(await read(sub))[0][:9500]
+                            d.setdefault('mobile',[]).append([link,body])
+                        except ValueError as ex:
+                            if str(ex) in ('HTTP 403','HTTP 429','访问受限'):break
+                        except Exception:pass
+                        finally:await sub.close()
+                finally:await mobile.close()
         # Rotate old detail URLs independently of list presence. A missing URL,
         # HTTP error, redirect, or access restriction never implies a closure.
         prior=[v for v in s.get('tracked',[]) if urlsplit(v).hostname==start[1]

@@ -147,6 +147,7 @@ def category(title, body):
     if re.search(r'design verification|digital implementation|formal verification',title,re.I) and not OTHER.search(title):
         return '相关方向' if re.search('RTL|ASIC|SoC|Verilog|digital design|EDA',body,re.I) else ''
     if OTHER.search(title): return ''
+    if 'AI建模' in title and re.search('GPGPU芯片系统级建模|芯片架构性能建模',body):return '相关方向'
     if '芯片硬件研发' in title and re.search('RTL设计|Verilog',body,re.I): return '核心设计'
     if not ROLE.search(title) and re.search('芯片验证|IC验证|处理器核验证',title,re.I): return '相关方向'
     if not ROLE.search(title):
