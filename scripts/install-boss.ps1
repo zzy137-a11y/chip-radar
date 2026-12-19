@@ -26,7 +26,7 @@ foreach ($folder in @('src','src\analysis','src\collectors','src\monitoring','sc
 Set-Content -LiteralPath "$base\git-path.txt" -Value $git -Encoding utf8
 $name = 'ChipRadar-BOSS'
 $startup = Join-Path ([Environment]::GetFolderPath('Startup')) "$name.lnk"
-$argsLine = '"'+$base+'\boss_local.py"'
+$argsLine = '-m scripts.boss_local'
 $manual=$shell.CreateShortcut("$base\Retry.lnk")
 $manual.TargetPath=$pythonw
 $manual.Arguments=$argsLine

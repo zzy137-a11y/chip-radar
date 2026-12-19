@@ -78,3 +78,13 @@ class LocalTests(unittest.TestCase):
             self.assertEqual(git('rev-parse','HEAD^'),before)
             self.assertEqual(git('ls-tree','--name-only','HEAD'),'boss.json')
             self.assertEqual(json.loads(git('show','HEAD:boss.json')),[public_row(self.row)])
+
+
+class InstallerLayoutTest(unittest.TestCase):
+    def test_installed_entrypoint(self):
+        import importlib.util
+        import re
+        root=Path(__file__).resolve().parents[1]
+        script=(root/'scripts/install-boss.ps1').read_text('utf8')
+        module=re.search(r"(?m)^\$argsLine = '-m ([\w.]+)'",script)[1]
+        self.assertEqual(Path(importlib.util.find_spec(module).origin),root/'scripts/boss_local.py')
