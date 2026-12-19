@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - state.json
+      - data/state.json
       - 'site/**'
 permissions:
   contents: read
@@ -41,9 +41,9 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add state.json
+          git add data/state.json
           if ! git diff --cached --quiet; then
-            git commit -m "$(python -c 'import json; print(json.load(open("state.json"))["deployment"])')"
+            git commit -m "$(python -c 'import json; print(json.load(open("data/state.json"))["deployment"])')"
             git push origin HEAD:main
           fi
       - uses: actions/upload-pages-artifact@v4

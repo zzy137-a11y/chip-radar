@@ -1,0 +1,1877 @@
+{
+  "max_detail_pages_per_run": 60,
+  "search_queries": [
+    "深圳 数字IC设计 实习生 RTL 芯片",
+    "深圳 SoC IP 芯片设计 实习生",
+    "深圳 CPU GPU NPU RISC-V AI芯片 设计 实习生",
+    "深圳 ASIC design intern RTL Shenzhen",
+    "深圳 芯片前端设计 实习 site:zhipin.com",
+    "深圳 数字芯片设计 实习 site:nowcoder.com",
+    "深圳 芯片设计 实习 site:shixiseng.com",
+    "深圳 数字IC RTL 实习 site:jinliqiuzhi.com",
+    "深圳 芯片设计 实习 site:jobs.bytedance.com",
+    "深圳 芯片设计 实习 site:career.huawei.com",
+    "深圳 数字芯片 实习 site:zhiye.com",
+    "深圳 数字IC设计 实习生 site:liepin.com",
+    "深圳 SoC ASIC 实习 site:jobs.feishu.cn",
+    "上海 数字IC设计 RTL 实习生",
+    "上海 SoC ASIC 实习生 site:jobs.bytedance.com",
+    "Shanghai ASIC Design Intern site:myworkdayjobs.com"
+  ],
+  "sources": [
+    {
+      "name": "华为海思",
+      "url": "https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=INTERN",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则重定向",
+      "checked": "2026-12-17",
+      "alias": "海思"
+    },
+    {
+      "name": "字节跳动",
+      "url": "https://jobs.bytedance.com/campus/position?keywords=%E8%8A%AF%E7%89%87",
+      "kind": "官网",
+      "level": 4,
+      "evidence": "已核对职位详情与地点",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "睿思芯科",
+      "url": "https://rivai-ic.com.cn/careers",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "仅见公司介绍",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "清微智能",
+      "url": "https://tsingmicro.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 3,
+      "evidence": "已读取多页或滚动列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "云豹智能",
+      "url": "https://www.jaguarmicro.com/contact.html",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯网动力",
+      "url": "https://www.sidynamic.com/recruitment.html",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "摩尔线程",
+      "url": "https://mthreads.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 3,
+      "evidence": "已读取多页或滚动列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中兴微电子",
+      "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/jobs?project=100120264",
+      "kind": "官网",
+      "level": 3,
+      "evidence": "已读取多页或滚动列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "瑞芯微",
+      "url": "https://www.rock-chips.com/a/cn/jobs/xiaoyuanzhaopin/index.html",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯海科技",
+      "url": "https://chipsea.zhiye.com/intern/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "星宸科技",
+      "url": "https://sigmastar.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 3,
+      "evidence": "已读取多页或滚动列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "汇顶科技",
+      "url": "https://www.goodix.com/zh/about_goodix/careers/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "紫光同创",
+      "url": "https://campus.51job.com/Pango/job.html",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则重定向",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "大普微",
+      "url": "https://app.mokahr.com/campus-recruitment/dapustor/54046#/jobs?location=%E6%B7%B1%E5%9C%B3%E5%B8%82",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "国民技术",
+      "url": "https://nsingtech.jobs.feishu.cn/campus/position/list",
+      "kind": "官网",
+      "level": 3,
+      "evidence": "已读取多页或滚动列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "大疆",
+      "url": "https://apply.careers.dji.com/social-recruitment/dji/168240",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "爱协生",
+      "url": "https://www.aixiesheng.com/sss",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "敦泰科技",
+      "url": "https://focaltech-electronics.com/zh-CN/University/index",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "元始智能",
+      "url": "https://www.rwkvos.com/careers",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "一生一芯",
+      "url": "https://ysyx.oscc.cc/job/team.html",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "联发科",
+      "url": "https://careers.mediatek.com/en/jobs?query=Shenzhen",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯原股份",
+      "url": "https://www.verisilicon.com/recruit/RecruitCampus.html",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "国芯微",
+      "url": "https://nationalchip.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "华创微",
+      "url": "https://hcmicro.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "帝奥微",
+      "url": "https://dioo.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "兆芯",
+      "url": "https://zhaoxin.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "奕斯伟",
+      "url": "https://eswin.zhiye.com/intern",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "纽创信安",
+      "url": "https://osr-tech.jobs.feishu.cn/255687/position/list",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "Apple",
+      "url": "https://jobs.apple.com/en-us/search?location=shenzhen-SHZ&team=internships-STDNT-INTRN",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则重定向",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "Arm",
+      "url": "https://careers.arm.com/business/custom_fields.experiencelevel/intern/33099/5",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "新思科技",
+      "url": "https://careers.synopsys.com/location/china-jobs/44408/1814991/2",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "AMD",
+      "url": "https://careers.amd.com/students/",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "HTTP 403 拒绝访问",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "瑞萨电子",
+      "url": "https://careers.smartrecruiters.com/RenesasElectronics",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则重定向",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "高通",
+      "url": "https://careers.qualcomm.com/careers?query=Intern&location=Shenzhen",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "量旋科技",
+      "url": "https://spinq.zhiye.com/intern/detail?jobAdId=159668fc-835b-44bd-b35a-63432942264e",
+      "kind": "官网",
+      "level": 4,
+      "evidence": "仅核实单个职位与地点",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "安克创新",
+      "url": "https://anker-in.jobs.feishu.cn/campushirecn/position?keywords=%E8%8A%AF%E7%89%87",
+      "kind": "官网",
+      "level": 4,
+      "evidence": "已核对职位详情与地点",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "小米集团",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position?keywords=%E8%8A%AF%E7%89%87",
+      "kind": "官网",
+      "level": 4,
+      "evidence": "已核对职位详情与地点",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "经纬恒润",
+      "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/job/f336a4d6-36cc-4176-9710-4ec19bb3a44c",
+      "kind": "官网",
+      "level": 4,
+      "evidence": "仅核实单个职位与地点",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "BOSS直聘",
+      "url": "https://www.zhipin.com/web/geek/jobs?city=101280600&query=%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+      "kind": "平台",
+      "search": "https://www.zhipin.com/web/geek/jobs?city=101280600&query="
+    },
+    {
+      "name": "猎聘",
+      "url": "https://www.liepin.com/zhaopin/?dq=050090&key=%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+      "kind": "平台",
+      "search": "https://www.liepin.com/zhaopin/?dq=050090&key="
+    },
+    {
+      "name": "实习僧",
+      "url": "https://www.shixiseng.com/interns?city=%E6%B7%B1%E5%9C%B3&keyword=%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+      "kind": "平台",
+      "search": "https://www.shixiseng.com/interns?city=%E6%B7%B1%E5%9C%B3&keyword="
+    },
+    {
+      "name": "牛客",
+      "url": "https://www.nowcoder.com/jobs/intern?query=%E6%B7%B1%E5%9C%B3%20%E6%95%B0%E5%AD%97IC%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%B9%A0%E7%94%9F",
+      "kind": "平台",
+      "search": "https://www.nowcoder.com/jobs/intern?query="
+    },
+    {
+      "name": "锦鲤求职 · 深圳芯片实习",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shixi/bandaoti-xinpian/",
+      "kind": "平台"
+    },
+    {
+      "name": "锦鲤求职 · 深圳数字前端",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shuziqianduanshejishi/",
+      "kind": "平台"
+    },
+    {
+      "name": "昕原半导体（招聘检索）",
+      "url": "https://gdc.stu.edu.cn/Job/27115",
+      "kind": "平台"
+    },
+    {
+      "name": "锦鲤求职 · 深圳电子硬件实习",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shixi/dianzi-yingjiankaifa/",
+      "kind": "平台"
+    },
+    {
+      "name": "锦鲤求职 · 深圳数字前端第 2 页",
+      "url": "https://jinliqiuzhi.com/jobs/shenzhen/shuziqianduanshejishi/p2.html",
+      "kind": "平台"
+    },
+    {
+      "name": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "HTTP 429 限流",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "Cadence",
+      "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "HTTP 429 限流",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "Marvell",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "HTTP 429 限流",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中科寒武纪",
+      "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs",
+      "kind": "官网",
+      "level": 3,
+      "evidence": "已读取多页或滚动列表",
+      "checked": "2026-12-17",
+      "alias": "寒武纪"
+    },
+    {
+      "name": "壁仞科技",
+      "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs",
+      "kind": "官网",
+      "level": 3,
+      "evidence": "已读取多页或滚动列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "思特威",
+      "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/jobs",
+      "kind": "官网",
+      "level": 3,
+      "evidence": "已读取多页或滚动列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中兴通讯",
+      "url": "https://app.mokahr.com/campus-recruitment/zte/46903#/jobs",
+      "kind": "官网",
+      "level": 4,
+      "evidence": "已核对职位详情与地点",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "行芯科技",
+      "url": "https://app.mokahr.com/campus-recruitment/phlexing/100123#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "珠海全志科技",
+      "url": "https://campus.allwinnertech.com/campus-recruitment/allwinnertech/146026#/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "恒玄科技",
+      "url": "https://bestechnic.zhiye.com/intern/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "佰维存储",
+      "url": "https://biwin1.zhiye.com/intern/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "得一微电子",
+      "url": "https://yeestor.zhiye.com/intern/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "江波龙",
+      "url": "https://longsys.zhiye.com/intern/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "杰华特微电子",
+      "url": "https://joulwatt.zhiye.com/intern/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "地平线",
+      "url": "https://wecruit.hotjob.cn/SU62d915040dcad43c775ec12c/mc/position/campus",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "燧原科技",
+      "url": "https://app.mokahr.com/campus_apply/enflame/40892#/jobs",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "本次连接失败",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "炬芯科技",
+      "url": "https://www.actions-semi.com/index.php?id=join",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "兆易创新",
+      "url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215#/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "阿里平头哥",
+      "url": "https://recruitment.t-head.cn/campus/home",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "晶晨半导体",
+      "url": "https://amlogicsh.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "长江存储",
+      "url": "https://ymtc-campus.zhiye.com/intern/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "长鑫存储",
+      "url": "https://cxmt.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "黑芝麻智能",
+      "url": "https://bsthr.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "沐曦股份",
+      "url": "https://app.mokahr.com/campus-recruitment/metax-tech/58131#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "荣湃半导体",
+      "url": "https://app.mokahr.com/campus-recruitment/rongpai/96314#/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "艾为电子",
+      "url": "https://awinic.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "上海微电子",
+      "url": "https://smee.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "睿创微纳",
+      "url": "https://raytrontek.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "广立微",
+      "url": "https://app.mokahr.com/campus-recruitment/semitronix/140043#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "复旦微电子",
+      "url": "https://www.fmsh.com/school/",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "新凯来",
+      "url": "https://career.sicarrier.com/#/campus",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "HTTP 403 拒绝访问",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "匠芯创科技",
+      "url": "https://www.artinchip.com/Join-Us",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "砺算科技",
+      "url": "https://www.lisuantech.com/join-us/school.html",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "本次连接失败",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "MPS芯源系统",
+      "url": "https://www.monolithicpower.cn/cn/about-mps/careers/cn-hire.html",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "比特大陆",
+      "url": "https://jobs.bitmain.com.cn/students",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯动科技",
+      "url": "https://innosilicon.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "昂瑞微",
+      "url": "https://www.onmicro.com.cn/xyzp/230.html",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "泰凌微电子",
+      "url": "https://telink.m.zhiye.com/#/jobs?jc=2",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "北方华创",
+      "url": "https://www.naura.com/join/index.html",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘说明，未确认职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "南芯科技",
+      "url": "https://nanxin.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "德州仪器",
+      "url": "https://app.mokahr.com/campus-recruitment/ti/143986",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "思朗科技",
+      "url": "https://smartlogictech.jobs.feishu.cn/referral/campus/position/",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "公开校招内推列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "豪威集团",
+      "url": "https://ovt-omnivision.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "恩智浦",
+      "url": "https://campus.51job.com/nxp/graduates.html",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "云天励飞",
+      "url": "https://intellif.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "重庆芯联微电子",
+      "url": "https://xlmec.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中科蓝讯",
+      "url": "https://www.bluetrum.com/joinus/show.php?id=70",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "深圳国微电子",
+      "url": "https://szssmec1.zhiye.com/intern/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "裕太微电子",
+      "url": "https://www.motor-comm.com/join/campus-recruitment",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "华虹集团",
+      "url": "https://app.mokahr.com/campus-recruitment/huahong/78009#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "德明利",
+      "url": "https://www.twsc.com.cn/job/index.html",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯行纪",
+      "url": "https://www.xtimes-da.com/index.php/Mobile?a=page&p=joinus_school",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "HTTP 403 拒绝访问",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "盛科通信",
+      "url": "https://centec.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "鹏芯微",
+      "url": "https://career.pxwsemi.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "卓胜微电子",
+      "url": "https://maxscend.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "曦望Sunrise",
+      "url": "https://jobs.sunrise-ai.com/campus/position/list",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "鲲云科技",
+      "url": "https://app.mokahr.com/campus-recruitment/corerain/100220#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "海康威视",
+      "url": "https://campushr.hikvision.com/",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "大华股份",
+      "url": "https://dahua1.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "奥比中光",
+      "url": "https://app.mokahr.com/campus_apply/orbbec/2679#/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "小马智行",
+      "url": "https://ponyai.jobs.feishu.cn/ponycampus/position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "文远知行",
+      "url": "https://app.mokahr.com/campus_apply/jingchi/2137#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "Momenta",
+      "url": "https://momenta.jobs.feishu.cn/campus/position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "蔚来",
+      "url": "https://nio.jobs.feishu.cn/campus/position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "腾讯",
+      "url": "https://join.qq.com/",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "百度",
+      "url": "https://talent.baidu.com/jobs/index",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "未读取到页面正文",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "OPPO",
+      "url": "https://careers.oppo.com/university/oppo/recruitment/post",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "未读取到页面正文",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "小鹏汽车",
+      "url": "https://xiaopeng.jobs.feishu.cn/398875/position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "速腾聚创",
+      "url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "禾赛科技",
+      "url": "https://kwh0jtf778.jobs.feishu.cn/229043/position/list",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "烽火通信",
+      "url": "https://app.mokahr.com/campus-recruitment/whfhtx/73922#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中电36所",
+      "url": "https://cetc36.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "华测导航",
+      "url": "https://huace.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "鼎桥通信",
+      "url": "https://td-tech.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "海格通信",
+      "url": "https://haige.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "成都新易盛通信",
+      "url": "https://eoptolink.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "锐捷网络",
+      "url": "https://app.mokahr.com/campus-recruitment/ruijie/136206#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "华勤",
+      "url": "https://app.mokahr.com/campus-recruitment/hq/44757#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中科曙光",
+      "url": "https://sugon.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "广和通",
+      "url": "https://fibocom.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中信科移动",
+      "url": "https://cictmobile.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "德赛西威",
+      "url": "https://yesv-desaysv.jobs.feishu.cn/campus/position/list",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "光迅科技",
+      "url": "https://wecruit.hotjob.cn/SU62dfba912f9d2438100f9a1d/pb/school.html",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "官网维护中",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中电52所",
+      "url": "https://wecruit.hotjob.cn/SU62feff93bef57c3179e09a34/pb/school.html",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "荣耀",
+      "url": "https://career.honor.com/SU60eea919bef57c1023f6fe78/pb/school.html",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "vivo",
+      "url": "https://hr-campus.vivo.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "新华三",
+      "url": "https://career.h3c.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "京东方",
+      "url": "https://campus.boe.com/campus/jobs",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "超聚变",
+      "url": "https://career.xfusion.com/OfficialPortal/#/campusList?subChannel=1",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "TP-LINK",
+      "url": "https://hr.tp-link.com.cn/",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "阿里云",
+      "url": "https://careers.aliyun.com/campus/home",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "依图",
+      "url": "https://www.yitutech.com/cn/join-us",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "鼎阳科技",
+      "url": "https://siglent.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "海能达",
+      "url": "https://zpxz.hytera.com/",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "理想汽车",
+      "url": "https://li.jobs.feishu.cn/referral/campus/position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "公开校招内推列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "瑞声科技",
+      "url": "https://talent.aactechnologies.com/campus/position/list",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "立讯技术",
+      "url": "https://luxshare-tech.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "轻舟智航",
+      "url": "https://qcraft.jobs.feishu.cn/campus/position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "歌尔股份",
+      "url": "https://wecruit.hotjob.cn/SU63c50f8b0dcad47488052192/mc/position/campus",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "联想",
+      "url": "https://talent.lenovo.com.cn/position",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "卓驭",
+      "url": "https://we.zyt.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "富士康",
+      "url": "https://foxconn.hotjob.cn/wt/Foxconn/web/index/CompFoxconnPagerecruit_School",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中科创达",
+      "url": "https://thundersoft.jobs.feishu.cn/campus/position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "迈瑞医疗",
+      "url": "https://mindray.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "纳睿雷达",
+      "url": "https://www.naruida.com/linian_1/5.html",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "HTTP 403 拒绝访问",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "华睿科技",
+      "url": "https://irayple.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "广电运通",
+      "url": "https://app.mokahr.com/campus-recruitment/grgbanking/39448#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "龙芯中科",
+      "url": "https://www.loongson.cn/application/list?id=43",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "海光信息",
+      "url": "https://app.mokahr.com/campus-recruitment/hygon/169939#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯来科技",
+      "url": "https://www.nucleisys.com/",
+      "kind": "官网",
+      "directory_only": true,
+      "level": 0,
+      "evidence": "仅企业主页，招聘入口待核验",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "赛昉科技",
+      "url": "https://www.starfivetech.com/index.php?c=category&id=6",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "天数智芯",
+      "url": "https://app.mokahr.com/campus-recruitment/iluvatar/44785#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "昆仑芯",
+      "url": "https://kunlunxin1.zhiye.com/custom/shixisheng?hideAll=true",
+      "kind": "官网",
+      "level": 4,
+      "evidence": "已核对职位详情与地点",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "紫光展锐",
+      "url": "https://www.unisoc.com/cn/about/join-us",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "翱捷科技",
+      "url": "https://app.mokahr.com/campus-recruitment/asrmicro/71887#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "移芯通信",
+      "url": "https://www.eigencomm.com/",
+      "kind": "官网",
+      "directory_only": true,
+      "level": 0,
+      "evidence": "仅企业主页，招聘入口待核验",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯翼信息",
+      "url": "https://www.xinyisemi.com/cn/about-us/recruitment-position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯驰科技",
+      "url": "https://app.mokahr.com/campus-recruitment/semidrive/42941#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "爱芯元智",
+      "url": "https://zhaopin.axera-tech.com/home",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "后摩智能",
+      "url": "https://houmo.jobs.feishu.cn/campus/position/list",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "芯华章",
+      "url": "https://www.x-epic.com/index.html#/zh/joinUs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "华大九天",
+      "url": "https://www.empyrean.com.cn/article/job-list.html",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "比亚迪半导体（集团入口）",
+      "url": "https://job.byd.com/portal/pc/#/school/home",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "集团校招，未确认独立半导体项目",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "移远通信",
+      "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "智元机器人",
+      "url": "https://agirobot.jobs.feishu.cn/campusrecruitment/position",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "汇川技术",
+      "url": "https://recruit.inovance.com/#/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "亿联网络",
+      "url": "https://yealink.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "联影",
+      "url": "https://united-imaging.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "海信集团",
+      "url": "https://jobs.hisense.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "影石",
+      "url": "https://arashivision.jobs.feishu.cn/campus/position/list",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "传音",
+      "url": "https://transsion.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "TCL华星",
+      "url": "https://wecruit.hotjob.cn/SU6491506a2f9d24316e91b81b/mc/position/campus",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "深科技",
+      "url": "https://zhaopin.kaifa.cn/Campus/Positions",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "锐明技术",
+      "url": "https://streamax.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "先导科技",
+      "url": "https://vital.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中新赛克",
+      "url": "https://recruit.sinovatio.com/positions",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "华曦达",
+      "url": "https://job.sdmctech.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "长园深瑞继保",
+      "url": "https://sznari.zhiye.com/campus/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "元戎启行",
+      "url": "https://app.mokahr.com/campus-recruitment/deeproute/145894#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "安路科技",
+      "url": "https://app.mokahr.com/campus-recruitment/anlogic/46366#/jobs",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "乐鑫科技",
+      "url": "https://www.espressif.com/zh-hans/join-us/job-search?field_job_classification_tid%5B0%5D=2575",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "中芯国际",
+      "url": "https://careers.smics.com/Recruitment/job/searchJob.action",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "上海贝岭",
+      "url": "https://www.belling.com.cn/recruitment.html",
+      "kind": "官网",
+      "level": 2,
+      "evidence": "可读取职位列表",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "士兰微",
+      "url": "https://www.silan.com.cn/about/campus.html",
+      "kind": "官网",
+      "level": 1,
+      "evidence": "可打开招聘入口",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "微芯科技",
+      "url": "https://www.microchip.com/en-us/about/careers/intern-and-graduate-programs",
+      "kind": "官网",
+      "level": 0,
+      "evidence": "访问规则未放行或不可读",
+      "checked": "2026-12-17"
+    }
+  ],
+  "keywords": [
+    "数字IC设计工程师",
+    "数字设计工程师",
+    "数字电路设计工程师",
+    "数字集成电路设计工程师",
+    "数字芯片设计工程师",
+    "数字逻辑设计工程师",
+    "数字前端设计工程师",
+    "数字芯片前端设计工程师",
+    "数字前端开发工程师",
+    "数字IC前端工程师",
+    "芯片设计工程师",
+    "芯片开发工程师",
+    "处理器设计工程师",
+    "SoC设计工程师",
+    "SoC数字设计工程师",
+    "SoC系统设计工程师",
+    "SoC前端工程师",
+    "SoC芯片设计工程师",
+    "ASIC设计工程师",
+    "DDR数字设计工程师",
+    "DDR设计工程师",
+    "GPUIP设计工程师",
+    "IP设计工程师",
+    "ISP逻辑设计工程师",
+    "CIM数字设计工程师",
+    "逻辑设计与验证工程师",
+    "数字IC验证工程师",
+    "芯片DFT设计工程师",
+    "数字验证工程师",
+    "FPGA工程师",
+    "数字前中端设计工程师",
+    "SoC数字实现工程师",
+    "数字电路验证工程师",
+    "逻辑验证工程师",
+    "AI视觉芯片",
+    "MCU数字前端",
+    "RTL设计",
+    "CPU设计",
+    "NPU设计",
+    "SoC Design Engineer",
+    "数字逻辑",
+    "前端开发",
+    "逻辑电路设计",
+    "RTL Design",
+    "Verilog",
+    "SystemVerilog",
+    "微架构",
+    "流水线",
+    "缓存",
+    "一致性协议",
+    "处理器核",
+    "RISC-V",
+    "Microarchitecture",
+    "Cache Coherence",
+    "总线互联",
+    "总线互连",
+    "NoC",
+    "AMBA",
+    "AXI",
+    "SoC Integration",
+    "片上系统",
+    "SoC集成",
+    "NPU",
+    "DPU",
+    "GPGPU",
+    "AI Accelerator",
+    "计算架构",
+    "AI加速器",
+    "张量处理器",
+    "DDR",
+    "PCIe",
+    "USB",
+    "MIPI",
+    "接口控制器",
+    "存储控制器",
+    "IP核设计",
+    "UVM",
+    "Design Verification",
+    "DV",
+    "形式验证",
+    "Formal Verification",
+    "芯片验证",
+    "ESL",
+    "SystemC",
+    "性能建模",
+    "体系结构",
+    "Architecture Modeling",
+    "FPGA原型验证",
+    "硬件仿真",
+    "低功耗设计",
+    "硬件加速仿真",
+    "Low Power Design"
+  ],
+  "release": {
+    "version": "Cloud 6.2.1",
+    "summary": "按采集、分析、监测、网页、数据、脚本和测试整理目录，同步更新自动部署及 Windows 安装路径。保留企业配置、岗位历史和访问地址。"
+  },
+  "details": [
+    {
+      "company": "小米集团",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7687577932026186011/detail"
+    },
+    {
+      "company": "安克创新",
+      "url": "https://anker-in.jobs.feishu.cn/campushirecn/position/7699688019418253595/detail"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Design-Verification-Intern---2027_JR2031097"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Design-and-Verification-Intern--SOC---2027_JR2024860"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Physical-Design-Intern---2027_JR2023914"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-Engineering-Intern--Networking-Chip-Design---2027_JR2023920-1"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/SOC-Design-Team-Methodology-Intern---2027_JR2024861"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/ASIC-TOP-Floorplan-Intern--2027_JR2027469"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Silicon-Co-design-Intern---2027_JR2025055-1"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/power-analysis-and-optimization-intern---2027_jr2025535"
+    },
+    {
+      "company": "字节跳动",
+      "url": "https://jobs.bytedance.com/campus/position/7628566314354051381/detail"
+    },
+    {
+      "company": "小米集团",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7695965003716004132/detail"
+    },
+    {
+      "company": "昆仑芯",
+      "url": "https://kunlunxin1.zhiye.com/custom/xiangqing?jc=3&jobAdId=596f6c0a-a666-4464-ae1b-8f42d07a02e8"
+    },
+    {
+      "company": "昆仑芯",
+      "url": "https://kunlunxin1.zhiye.com/custom/xiangqing?jc=3&jobAdId=fbed933f-e658-418c-9164-21acb1e414be"
+    }
+  ],
+  "public_postings": [],
+  "intern_lists": [
+    [
+      "vivo",
+      "https://hr-campus.vivo.com/intern/jobs"
+    ],
+    [
+      "中兴通讯",
+      "https://app.mokahr.com/campus-recruitment/zte/46903#/jobs?project=100076448"
+    ],
+    [
+      "中科寒武纪",
+      "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs?project=100008669"
+    ],
+    [
+      "中科寒武纪",
+      "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs?project=100104477"
+    ],
+    [
+      "中科曙光",
+      "https://sugon.zhiye.com/intern/jobs"
+    ],
+    [
+      "华睿科技",
+      "https://irayple.zhiye.com/intern/jobs"
+    ],
+    [
+      "卓胜微电子",
+      "https://maxscend.zhiye.com/intern/jobs"
+    ],
+    [
+      "南芯科技",
+      "https://nanxin.zhiye.com/intern/jobs"
+    ],
+    [
+      "大华股份",
+      "https://dahua1.zhiye.com/intern/jobs"
+    ],
+    [
+      "奥比中光",
+      "https://app.mokahr.com/campus_apply/orbbec/28375#/jobs"
+    ],
+    [
+      "字节跳动",
+      "https://jobs.bytedance.com/campus/position?keywords=RTL"
+    ],
+    [
+      "字节跳动",
+      "https://jobs.bytedance.com/campus/position?keywords=SoC"
+    ],
+    [
+      "字节跳动",
+      "https://jobs.bytedance.com/campus/position?keywords=ASIC"
+    ],
+    [
+      "广和通",
+      "https://fibocom.zhiye.com/intern/jobs"
+    ],
+    [
+      "新华三",
+      "https://career.h3c.com/intern/jobs"
+    ],
+    [
+      "晶晨半导体",
+      "https://amlogicsh.zhiye.com/intern/jobs"
+    ],
+    [
+      "沐曦股份",
+      "https://app.mokahr.com/campus-recruitment/metax-tech/170510?locale=zh-CN#/jobs"
+    ],
+    [
+      "海格通信",
+      "https://haige.zhiye.com/intern/jobs"
+    ],
+    [
+      "清微智能",
+      "https://tsingmicro.zhiye.com/intern/jobs"
+    ],
+    [
+      "睿创微纳",
+      "https://raytrontek.zhiye.com/intern/jobs"
+    ],
+    [
+      "立讯技术",
+      "https://luxshare-tech.zhiye.com/intern/jobs"
+    ],
+    [
+      "联发科技",
+      "https://mediatek.zhiye.com/intern/jobs"
+    ],
+    [
+      "芯动科技",
+      "https://innosilicon.zhiye.com/intern/jobs"
+    ],
+    [
+      "豪威集团",
+      "https://ovt-omnivision.zhiye.com/intern/jobs"
+    ],
+    [
+      "迈瑞医疗",
+      "https://mindray.zhiye.com/intern/jobs"
+    ],
+    [
+      "速腾聚创",
+      "https://app.mokahr.com/social-recruitment/robosense/118867#/jobs"
+    ],
+    [
+      "重庆芯联微电子",
+      "https://xlmec.zhiye.com/intern/jobs"
+    ],
+    [
+      "长鑫存储",
+      "https://cxmt.zhiye.com/intern/jobs"
+    ],
+    [
+      "黑芝麻智能",
+      "https://bsthr.zhiye.com/intern/jobs"
+    ],
+    [
+      "鼎桥通信",
+      "https://td-tech.zhiye.com/intern/jobs"
+    ],
+    [
+      "鼎阳科技",
+      "https://siglent.zhiye.com/intern/jobs"
+    ]
+  ],
+  "campus_lists": [
+    [
+      "芯海科技",
+      "https://chipsea.zhiye.com/campus/jobs"
+    ],
+    [
+      "量旋科技",
+      "https://spinq.zhiye.com/campus/jobs"
+    ],
+    [
+      "恒玄科技",
+      "https://bestechnic.zhiye.com/campus/jobs"
+    ],
+    [
+      "佰维存储",
+      "https://biwin1.zhiye.com/campus/jobs"
+    ],
+    [
+      "得一微电子",
+      "https://yeestor.zhiye.com/campus/jobs"
+    ],
+    [
+      "江波龙",
+      "https://longsys.zhiye.com/campus/jobs"
+    ],
+    [
+      "杰华特微电子",
+      "https://joulwatt.zhiye.com/campus/jobs"
+    ],
+    [
+      "长江存储",
+      "https://ymtc-campus.zhiye.com/campus/jobs"
+    ],
+    [
+      "深圳国微电子",
+      "https://szssmec1.zhiye.com/campus/jobs"
+    ],
+    [
+      "昆仑芯",
+      "https://kunlunxin1.zhiye.com/custom/xiaoyuan?hideAll=true"
+    ],
+    [
+      "经纬恒润",
+      "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/jobs"
+    ],
+    [
+      "小米集团",
+      "https://xiaomi.jobs.f.mioffice.cn/campus/position?keywords=%E8%8A%AF%E7%89%87"
+    ]
+  ]
+}

@@ -1,18 +1,18 @@
 """Build a static site and persist the public job database. No local browser/scheduler."""
 import argparse, json, shutil, os
 from pathlib import Path
-import tracker
+from src import tracker
 from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parent
 
 def build():
-    state = tracker.read('state.json', {'jobs': tracker.read('seed.json', []), 'report': [], 'run_message': '初始历史资料；尚未执行云端采集。'})
+    state = tracker.read('data/state.json', {'jobs': tracker.read('data/seed.json', []), 'report': [], 'run_message': '初始历史资料；尚未执行云端采集。'})
     tracker.render(state)
     site = ROOT / 'site'
     site.mkdir(exist_ok=True)
     shutil.copyfile(ROOT/'dashboard.html', site/'index.html')
-    shutil.copyfile(ROOT/'audit.html',site/'audit.html')
+    shutil.copyfile(ROOT/'web/audit.html',site/'audit.html')
     (site/'.nojekyll').touch()
     helper = ROOT / 'edge-helper'
     if helper.is_dir():
@@ -24,13 +24,13 @@ def build():
 
 def publish_snapshot():
     """Publish reviewed changes immediately. Scheduled and manual runs still crawl."""
-    from local_feed import import_jobs
-    state=tracker.read('state.json',{'jobs':[]})
+    from scripts.local_feed import import_jobs
+    state=tracker.read('data/state.json',{'jobs':[]})
     rows=tracker.read('boss.json',[])
     before=len(state['jobs'])
     tracker.merge(state['jobs'],list(import_jobs(rows,tracker.job)))
     state['jobs'].sort(key=lambda j:j.get('published',''),reverse=True)
-    release=tracker.read('config.json',{})['release']
+    release=tracker.read('config/config.json',{})['release']
     message=release['version']+' · '+release['summary']
     event=os.getenv('GITHUB_EVENT_PATH')
     if event:
@@ -39,7 +39,7 @@ def publish_snapshot():
             state['new_count']=len(state['jobs'])-before
             message='同步 BOSS 直聘本机核实记录，新增 '+str(state['new_count'])+' 条，保留历史。'
     state['deployment']=tracker.now().strftime('%Y-%m-%d %H:%M:%S')+' 北京时间 · '+message
-    tracker.save('state.json',state)
+    tracker.save('data/state.json',state)
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf8') as f:
             print('## 芯职雷达更新说明',state['deployment'],sep='\n\n',file=f)
@@ -54,7 +54,7 @@ if __name__ == '__main__':
             publish_snapshot()
         else:
             if os.getenv('RADAR_BROWSER'):
-                import depth
+                from src.monitoring import depth
                 depth.refresh()
             tracker.update()
     build()

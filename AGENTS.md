@@ -9,7 +9,7 @@
 - README 的空仓库初始化命令不再适用。优先在独立目录 clone 现有仓库，确认其状态后复制本目录的源文件（包括隐藏的 .github/），保留现有 .git 和其他用户改动；不要 force push 或重写历史。
 
 ## 执行顺序
-1. 检查 Python 3.10+、Git 和本地项目目录；阅读 README、tracker.py、cloud.py、config.json、测试与 workflow；注意不要将 API 密钥、简历或个人信息放进公开仓库。
+1. 检查 Python 3.10+、Git 和本地项目目录；阅读 README、src/tracker.py、cloud.py、config/config.json、测试与 workflow；注意不要将 API 密钥、简历或个人信息放进公开仓库。
 2. 运行 `python -m unittest -v` 和 `python cloud.py`，然后运行 `python -m http.server 8000 --directory site`，通过 `http://localhost:8000` 验证 PC/手机尺寸、发布日期排序、筛选、收藏、投递进度、CSV 导出。若端口占用改用其他端口。测试数据不当作真实数据。
 3. 在用户允许的网络条件下运行 `python cloud.py --update`，逐源核实能否解析招聘详情。遵守网站访问规则，不绕过登录、验证码或限流。未知发布日期排在末尾；不能读取不代表已下架；区分历史、待核实和明确结束。不要编造招聘岗位、日期或来源。
 4. 核实搜索范围仅深圳数字 IC 前端、RTL、SoC、CPU、IP、ASIC、GPU/NPU/AI 芯片等实习；FPGA、数字验证、中后端仅为备选。优先企业官网及公开招聘平台，排除明显无关岗位。按发布日期从新到旧，记录数据源健康与最后更新状态。
