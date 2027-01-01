@@ -14,7 +14,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "4eee6b97cfe2240af0fc"
@@ -33,7 +33,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "形式验证"
       ],
@@ -134,7 +134,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "SystemVerilog",
         "总线互联",
@@ -162,7 +162,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "数字IC前端",
@@ -192,7 +192,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog",
@@ -304,7 +304,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "数字逻辑",
         "Verilog",
@@ -327,7 +327,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "数字逻辑",
         "Verilog",
@@ -350,7 +350,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "ff3fe6d7c29abe40b74e"
@@ -369,7 +369,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "形式验证",
         "数字验证"
@@ -391,7 +391,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
       "tags": [
         "SoC集成",
         "NPU"
@@ -679,7 +679,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "faa6289f6c7794a3d4d3"
@@ -720,7 +720,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "GPGPU",
         "SystemC",
@@ -927,7 +927,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "AMBA",
@@ -1008,7 +1008,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "SystemVerilog",
         "SoC集成",
@@ -1032,7 +1032,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "GPGPU",
         "SystemC",
@@ -1056,7 +1056,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "53b1f88e9bd3b29c1364"
@@ -1075,7 +1075,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "形式验证"
       ],
@@ -1096,7 +1096,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "Verilog",
@@ -1356,7 +1356,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "Verilog",
@@ -1518,7 +1518,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "SystemVerilog",
         "UVM"
@@ -1565,7 +1565,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog"
       ],
@@ -1586,7 +1586,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "Verilog",
@@ -1609,7 +1609,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "总线互联",
         "NoC",
@@ -1633,7 +1633,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SoC集成"
@@ -1655,7 +1655,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "形式验证"
       ],
@@ -1676,7 +1676,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "形式验证"
       ],
@@ -1772,7 +1772,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "数字逻辑",
         "NPU",
@@ -1797,7 +1797,7 @@
       "note": "官网校招详情",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "UVM"
@@ -1819,7 +1819,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog"
@@ -1841,7 +1841,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "2dda284a2ec08f3707a0"
@@ -1860,7 +1860,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "43c8505f1e16b0ac1224"
@@ -1879,7 +1879,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "tags": [
         "数字验证"
       ],
@@ -1900,7 +1900,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "faeb2e93afc4a39a825d"
@@ -1919,7 +1919,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "微架构",
@@ -1942,7 +1942,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "芯片验证"
       ],
@@ -1963,7 +1963,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "微架构",
@@ -1986,7 +1986,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "65ef46eb7ecc8024b17a"
@@ -2005,7 +2005,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "853ba1e77e9e345d0332"
@@ -2024,7 +2024,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "f4f8ec7f5c3e2c83e579"
@@ -2043,7 +2043,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "19914ac7cd69177758f2"
@@ -2062,7 +2062,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "0f6b3d146265b65bd30f"
@@ -2081,7 +2081,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "ESL"
       ],
@@ -2102,7 +2102,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "3939ea94dc214bab17b4"
@@ -2121,7 +2121,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "3f30fc10bedc2c96e591"
@@ -2140,7 +2140,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "00812bf659ab50e5e8a5"
@@ -2159,7 +2159,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "b094c66505c1a3e0c8ab"
@@ -2178,7 +2178,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "微架构",
@@ -2205,7 +2205,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "微架构",
@@ -2228,7 +2228,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "微架构",
@@ -2254,7 +2254,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "芯片验证"
       ],
@@ -2275,7 +2275,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "数字逻辑",
         "Verilog",
@@ -2298,7 +2298,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog",
@@ -2322,7 +2322,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "NPU",
         "UVM",
@@ -2391,7 +2391,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "体系结构"
       ],
@@ -2412,7 +2412,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "数字逻辑",
         "Verilog",
@@ -2454,7 +2454,7 @@
       "source": "官网 · 曦望Sunrise",
       "official": "https://jobs.sunrise-ai.com/campus/position/7674623568772270399/detail",
       "category": "核心设计",
-      "status": "待核实",
+      "status": "已结束",
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
@@ -2581,7 +2581,7 @@
       "source": "官网 · 曦望Sunrise",
       "official": "https://jobs.sunrise-ai.com/campus/position/7674623661764888895/detail",
       "category": "相关方向",
-      "status": "待核实",
+      "status": "已结束",
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
@@ -2613,7 +2613,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "微架构",
         "AXI",
@@ -2636,7 +2636,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog",
@@ -2659,7 +2659,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog",
@@ -2685,7 +2685,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "NPU"
       ],
@@ -2706,7 +2706,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog"
       ],
@@ -2727,7 +2727,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "SystemVerilog",
         "RISC-V",
@@ -2756,7 +2756,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog",
@@ -2804,7 +2804,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog"
       ],
@@ -2825,7 +2825,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog"
       ],
@@ -2846,7 +2846,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "5d5c7d655a1a10173921"
@@ -2865,7 +2865,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog",
@@ -2889,7 +2889,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "芯片验证"
       ],
@@ -2910,7 +2910,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "316ca63604884d5d4320"
@@ -2929,7 +2929,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "b0caaa488734508fd01a"
@@ -2948,7 +2948,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "7345d69be6c0c648e40d"
@@ -2967,7 +2967,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "bac57557627d16e374c4"
@@ -2986,7 +2986,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "42d7fe84f963a10fa478"
@@ -3005,7 +3005,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "DDR"
       ],
@@ -3026,7 +3026,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "fff604160420f78f7778"
@@ -3045,7 +3045,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "ESL"
       ],
@@ -3066,7 +3066,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "14f240a704e37f4f380c"
@@ -3085,7 +3085,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "bce16805fdde04016873"
@@ -3104,7 +3104,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "fda34c940cefc786494a"
@@ -3123,7 +3123,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "UVM",
@@ -3146,7 +3146,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog"
@@ -3168,7 +3168,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [],
       "track": "graduate",
       "id": "cc50dbb378d15b4f111f"
@@ -3187,7 +3187,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog",
@@ -3211,7 +3211,7 @@
       "note": "官网校招详情",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "计算架构"
@@ -3255,7 +3255,7 @@
       "note": "官网校招列表，按职位名查找",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "Verilog"
@@ -3272,35 +3272,36 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://career.huawei.com/cn/campus-recruitment-job-list?recruitmentType=INTERN",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "字节跳动": {
       "level": 4,
-      "read": 188,
-      "total": 188,
-      "pages": 19,
+      "read": 175,
+      "total": 175,
+      "pages": 18,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://jobs.bytedance.com/campus/position?keywords=%E8%8A%AF%E7%89%87",
       "matched": 18,
+      "rechecked": 32,
       "peak": 4,
       "audit": {
-        "count": 188,
-        "day": "2026-12-31",
+        "count": 175,
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -3312,39 +3313,37 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未核实招聘入口",
       "url": "https://rivai-ic.com.cn/careers",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "清微智能": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 44,
+      "total": 44,
+      "pages": 3,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://tsingmicro.zhiye.com/campus/jobs",
-      "matched": 0,
+      "matched": 2,
       "peak": 4,
       "audit": {
-        "count": 0,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 2,
+        "count": 44,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -3354,19 +3353,19 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.jaguarmicro.com/contact.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14,
+        "failures": 15,
         "level": 1
       }
     },
@@ -3376,7 +3375,7 @@
       "total": 10,
       "pages": 1,
       "details": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "examples": [
         {
@@ -3390,30 +3389,31 @@
       "peak": 4,
       "audit": {
         "count": 10,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
       }
     },
     "摩尔线程": {
-      "level": 0,
+      "level": 1,
       "read": null,
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://mthreads.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 64,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
+          "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 2,
+        "failures": 3,
         "level": 4
       }
     },
@@ -3423,19 +3423,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/sanechips/102705#/jobs?project=100120264",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 106,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -3445,68 +3445,68 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.rock-chips.com/a/cn/jobs/xiaoyuanzhaopin/index.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 13,
+        "failures": 14,
         "level": 1
       }
     },
     "芯海科技": {
-      "level": 4,
-      "read": 20,
-      "total": 20,
+      "level": 1,
+      "read": 0,
+      "total": 0,
       "pages": 1,
-      "details": 5,
-      "checked": "2026-12-31",
+      "details": 0,
+      "checked": "2027-01-01",
       "error": "",
-      "url": "https://chipsea.zhiye.com/campus/jobs",
-      "matched": 1,
+      "url": "https://chipsea.zhiye.com/intern/jobs",
+      "matched": 0,
       "channels": [
+        {
+          "level": 1,
+          "read": 0,
+          "total": 0,
+          "pages": 1,
+          "details": 0,
+          "checked": "2027-01-01",
+          "error": "",
+          "url": "https://chipsea.zhiye.com/intern/jobs",
+          "matched": 0,
+          "audit": {
+            "count": 0,
+            "day": "2027-01-01",
+            "alerts": [],
+            "failures": 0,
+            "level": 4
+          }
+        },
         {
           "level": 0,
           "read": null,
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
-          "url": "https://chipsea.zhiye.com/intern/jobs",
+          "url": "https://chipsea.zhiye.com/campus/jobs",
           "matched": 0,
           "audit": {
-            "count": 1,
-            "day": "2026-12-31",
+            "count": 20,
+            "day": "2027-01-01",
             "alerts": [
               "本轮读取失败"
             ],
-            "failures": 2,
-            "level": 4
-          }
-        },
-        {
-          "level": 4,
-          "read": 20,
-          "total": 20,
-          "pages": 1,
-          "details": 5,
-          "checked": "2026-12-31",
-          "error": "",
-          "url": "https://chipsea.zhiye.com/campus/jobs",
-          "matched": 1,
-          "audit": {
-            "count": 20,
-            "day": "2026-12-31",
-            "alerts": [],
-            "failures": 0,
+            "failures": 1,
             "level": 4
           }
         }
@@ -3514,23 +3514,21 @@
       "peak": 4
     },
     "星宸科技": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 32,
+      "total": 32,
+      "pages": 2,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://sigmastar.zhiye.com/campus/jobs",
-      "matched": 0,
+      "matched": 5,
       "peak": 4,
       "audit": {
         "count": 32,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 2,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -3540,14 +3538,14 @@
       "total": null,
       "pages": 1,
       "details": 4,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.goodix.com/zh/about_goodix/careers/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 4,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -3559,19 +3557,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://campus.51job.com/Pango/job.html",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "大普微": {
@@ -3580,19 +3578,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/dapustor/54046#/jobs?location=%E6%B7%B1%E5%9C%B3%E5%B8%82",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 8,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -3602,14 +3600,14 @@
       "total": 11,
       "pages": 2,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://nsingtech.jobs.feishu.cn/campus/position/list",
       "matched": 1,
       "peak": 4,
       "audit": {
         "count": 11,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -3621,19 +3619,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://apply.careers.dji.com/social-recruitment/dji/168240",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 4,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -3643,14 +3641,14 @@
       "total": null,
       "pages": 1,
       "details": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.aixiesheng.com/sss",
       "matched": 2,
       "peak": 4,
       "audit": {
         "count": 10,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -3662,19 +3660,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 403",
       "url": "https://focaltech-electronics.com/zh-CN/University/index",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "元始智能": {
@@ -3683,14 +3681,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.rwkvos.com/careers",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -3702,14 +3700,14 @@
       "total": null,
       "pages": 1,
       "details": 9,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://ysyx.oscc.cc/job/team.html",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 9,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -3721,14 +3719,14 @@
       "total": 5,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://careers.mediatek.com/en/jobs?query=Shenzhen",
       "matched": 0,
       "peak": 2,
       "audit": {
         "count": 5,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 2
@@ -3740,124 +3738,117 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.verisilicon.com/recruit/RecruitCampus.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
       }
     },
     "国芯微": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 4,
+      "read": 10,
+      "total": 10,
       "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://nationalchip.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 10,
-        "day": "2026-12-31",
-        "alerts": [
-          "连续至少三次跨日采集失败",
-          "本轮读取失败"
-        ],
-        "failures": 3,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
     "华创微": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 4,
+      "read": 12,
+      "total": 12,
       "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://hcmicro.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 0,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 2,
+        "count": 12,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
     "帝奥微": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 4,
+      "read": 15,
+      "total": 15,
       "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://dioo.zhiye.com/campus/jobs",
-      "matched": 0,
+      "matched": 1,
       "peak": 4,
       "audit": {
         "count": 15,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 2,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
     "兆芯": {
-      "level": 1,
+      "level": 0,
       "read": null,
       "total": null,
-      "pages": 1,
+      "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
-      "error": "",
+      "checked": "2027-01-01",
+      "error": "TimeoutError",
       "url": "https://zhaoxin.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 1
       }
     },
     "奕斯伟": {
-      "level": 1,
+      "level": 0,
       "read": null,
       "total": null,
-      "pages": 1,
+      "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
-      "error": "",
+      "checked": "2027-01-01",
+      "error": "TimeoutError",
       "url": "https://eswin.zhiye.com/intern",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 1
       }
     },
@@ -3867,14 +3858,14 @@
       "total": 1,
       "pages": 1,
       "details": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://osr-tech.jobs.feishu.cn/255687/position/list",
       "matched": 1,
       "peak": 4,
       "audit": {
         "count": 1,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -3886,19 +3877,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://jobs.apple.com/en-us/search?location=shenzhen-SHZ&team=internships-STDNT-INTRN",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "Arm": {
@@ -3907,14 +3898,14 @@
       "total": 27,
       "pages": 2,
       "details": 2,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://careers.arm.com/business/custom_fields.experiencelevel/intern/33099/5",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 27,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -3922,18 +3913,18 @@
     },
     "新思科技": {
       "level": 4,
-      "read": 37,
+      "read": 35,
       "total": null,
       "pages": 3,
       "details": 3,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://careers.synopsys.com/location/china-jobs/44408/1814991/2",
       "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 37,
-        "day": "2026-12-31",
+        "count": 35,
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -3945,19 +3936,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://careers.amd.com/students/",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "瑞萨电子": {
@@ -3966,19 +3957,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://careers.smartrecruiters.com/RenesasElectronics",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "高通": {
@@ -3987,19 +3978,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://careers.qualcomm.com/careers?query=Intern&location=Shenzhen",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "量旋科技": {
@@ -4008,28 +3999,26 @@
       "total": 15,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://spinq.zhiye.com/campus/jobs",
       "matched": 1,
       "channels": [
         {
-          "level": 0,
-          "read": null,
+          "level": 4,
+          "read": 1,
           "total": null,
           "pages": 1,
-          "details": 0,
-          "checked": "2026-12-31",
-          "error": "未读取到正文",
+          "details": 1,
+          "checked": "2027-01-01",
+          "error": "",
           "url": "https://spinq.zhiye.com/intern/detail?jobAdId=159668fc-835b-44bd-b35a-63432942264e",
           "matched": 0,
           "audit": {
             "count": 1,
-            "day": "2026-12-31",
-            "alerts": [
-              "本轮读取失败"
-            ],
-            "failures": 1,
+            "day": "2027-01-01",
+            "alerts": [],
+            "failures": 0,
             "level": 4
           }
         },
@@ -4039,13 +4028,13 @@
           "total": 15,
           "pages": 1,
           "details": 5,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "",
           "url": "https://spinq.zhiye.com/campus/jobs",
           "matched": 1,
           "audit": {
             "count": 15,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [],
             "failures": 0,
             "level": 4
@@ -4056,32 +4045,30 @@
     },
     "安克创新": {
       "level": 4,
-      "read": 21,
+      "read": 22,
       "total": 22,
       "pages": 3,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://anker-in.jobs.feishu.cn/campushirecn/position?keywords=%E8%8A%AF%E7%89%87",
       "matched": 2,
       "peak": 4,
       "audit": {
-        "count": 21,
-        "day": "2026-12-31",
-        "alerts": [
-          "疑似漏页，读取 21/22"
-        ],
+        "count": 22,
+        "day": "2027-01-01",
+        "alerts": [],
         "failures": 0,
         "level": 4
       }
     },
     "小米集团": {
       "level": 4,
-      "read": 74,
+      "read": 75,
       "total": 75,
       "pages": 8,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position?keywords=%E8%8A%AF%E7%89%87",
       "matched": 16,
@@ -4092,13 +4079,13 @@
           "total": 20,
           "pages": 2,
           "details": 5,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "",
           "url": "https://xiaomi.jobs.f.mioffice.cn/internship/position?keywords=%E8%8A%AF%E7%89%87",
           "matched": 0,
           "audit": {
             "count": 20,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [],
             "failures": 0,
             "level": 4
@@ -4106,20 +4093,18 @@
         },
         {
           "level": 4,
-          "read": 74,
+          "read": 75,
           "total": 75,
           "pages": 8,
           "details": 5,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "",
           "url": "https://xiaomi.jobs.f.mioffice.cn/campus/position?keywords=%E8%8A%AF%E7%89%87",
           "matched": 16,
           "audit": {
-            "count": 74,
-            "day": "2026-12-31",
-            "alerts": [
-              "疑似漏页，读取 74/75"
-            ],
+            "count": 75,
+            "day": "2027-01-01",
+            "alerts": [],
             "failures": 0,
             "level": 4
           }
@@ -4133,7 +4118,7 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/job/f336a4d6-36cc-4176-9710-4ec19bb3a44c",
       "matched": 0,
@@ -4144,18 +4129,18 @@
           "total": null,
           "pages": 0,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "HTTP 405",
           "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/job/f336a4d6-36cc-4176-9710-4ec19bb3a44c",
           "matched": 0,
           "audit": {
             "count": 1,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "连续至少三次跨日采集失败",
               "本轮读取失败"
             ],
-            "failures": 10,
+            "failures": 11,
             "level": 4
           }
         },
@@ -4165,18 +4150,18 @@
           "total": null,
           "pages": 0,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "HTTP 405",
           "url": "https://app.mokahr.com/campus-recruitment/jingweihengrun/168294#/jobs",
           "matched": 0,
           "audit": {
             "count": 456,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "连续至少三次跨日采集失败",
               "本轮读取失败"
             ],
-            "failures": 10,
+            "failures": 11,
             "level": 4
           }
         }
@@ -4189,19 +4174,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
       "matched": 0,
       "peak": 2,
       "audit": {
         "count": 20,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 2
       }
     },
@@ -4211,19 +4196,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "Marvell": {
@@ -4232,19 +4217,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "中科寒武纪": {
@@ -4253,19 +4238,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/cambricon/44201#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 58,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -4275,19 +4260,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/biren/44727#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 44,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -4297,19 +4282,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus_apply/smartsenstech1/56088#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 74,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -4319,19 +4304,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/zte/46903#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 101,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -4341,19 +4326,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/phlexing/100123#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 4,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -4363,19 +4348,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://campus.allwinnertech.com/campus-recruitment/allwinnertech/146026#/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 1
       }
     },
@@ -4385,28 +4370,26 @@
       "total": 51,
       "pages": 3,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://bestechnic.zhiye.com/campus/jobs",
       "matched": 4,
       "channels": [
         {
-          "level": 0,
-          "read": null,
-          "total": null,
+          "level": 4,
+          "read": 3,
+          "total": 3,
           "pages": 1,
-          "details": 0,
-          "checked": "2026-12-31",
-          "error": "未读取到正文",
+          "details": 3,
+          "checked": "2027-01-01",
+          "error": "",
           "url": "https://bestechnic.zhiye.com/intern/jobs",
           "matched": 0,
           "audit": {
             "count": 3,
-            "day": "2026-12-31",
-            "alerts": [
-              "本轮读取失败"
-            ],
-            "failures": 1,
+            "day": "2027-01-01",
+            "alerts": [],
+            "failures": 0,
             "level": 4
           }
         },
@@ -4416,13 +4399,13 @@
           "total": 51,
           "pages": 3,
           "details": 5,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "",
           "url": "https://bestechnic.zhiye.com/campus/jobs",
           "matched": 4,
           "audit": {
             "count": 51,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [],
             "failures": 0,
             "level": 4
@@ -4432,51 +4415,51 @@
       "peak": 4
     },
     "佰维存储": {
-      "level": 4,
-      "read": 108,
-      "total": 108,
-      "pages": 6,
-      "details": 5,
-      "checked": "2026-12-31",
+      "level": 1,
+      "read": 0,
+      "total": 0,
+      "pages": 1,
+      "details": 0,
+      "checked": "2027-01-01",
       "error": "",
-      "url": "https://biwin1.zhiye.com/campus/jobs",
+      "url": "https://biwin1.zhiye.com/intern/jobs",
       "matched": 0,
       "channels": [
+        {
+          "level": 1,
+          "read": 0,
+          "total": 0,
+          "pages": 1,
+          "details": 0,
+          "checked": "2027-01-01",
+          "error": "",
+          "url": "https://biwin1.zhiye.com/intern/jobs",
+          "matched": 0,
+          "audit": {
+            "count": 0,
+            "day": "2027-01-01",
+            "alerts": [],
+            "failures": 0,
+            "level": 1
+          }
+        },
         {
           "level": 0,
           "read": null,
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
-          "url": "https://biwin1.zhiye.com/intern/jobs",
-          "matched": 0,
-          "audit": {
-            "count": 0,
-            "day": "2026-12-31",
-            "alerts": [
-              "本轮读取失败"
-            ],
-            "failures": 1,
-            "level": 1
-          }
-        },
-        {
-          "level": 4,
-          "read": 108,
-          "total": 108,
-          "pages": 6,
-          "details": 5,
-          "checked": "2026-12-31",
-          "error": "",
           "url": "https://biwin1.zhiye.com/campus/jobs",
           "matched": 0,
           "audit": {
             "count": 108,
-            "day": "2026-12-31",
-            "alerts": [],
-            "failures": 0,
+            "day": "2027-01-01",
+            "alerts": [
+              "本轮读取失败"
+            ],
+            "failures": 1,
             "level": 4
           }
         }
@@ -4489,28 +4472,26 @@
       "total": 14,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://yeestor.zhiye.com/campus/jobs",
       "matched": 0,
       "channels": [
         {
-          "level": 0,
-          "read": null,
-          "total": null,
+          "level": 4,
+          "read": 1,
+          "total": 1,
           "pages": 1,
-          "details": 0,
-          "checked": "2026-12-31",
-          "error": "未读取到正文",
+          "details": 1,
+          "checked": "2027-01-01",
+          "error": "",
           "url": "https://yeestor.zhiye.com/intern/jobs",
           "matched": 0,
           "audit": {
             "count": 1,
-            "day": "2026-12-31",
-            "alerts": [
-              "本轮读取失败"
-            ],
-            "failures": 1,
+            "day": "2027-01-01",
+            "alerts": [],
+            "failures": 0,
             "level": 4
           }
         },
@@ -4520,13 +4501,13 @@
           "total": 14,
           "pages": 1,
           "details": 5,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "",
           "url": "https://yeestor.zhiye.com/campus/jobs",
           "matched": 0,
           "audit": {
             "count": 14,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [],
             "failures": 0,
             "level": 4
@@ -4541,28 +4522,26 @@
       "total": 79,
       "pages": 4,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://longsys.zhiye.com/campus/jobs",
       "matched": 0,
       "channels": [
         {
-          "level": 0,
-          "read": null,
-          "total": null,
+          "level": 1,
+          "read": 0,
+          "total": 0,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
-          "error": "未读取到正文",
+          "checked": "2027-01-01",
+          "error": "",
           "url": "https://longsys.zhiye.com/intern/jobs",
           "matched": 0,
           "audit": {
-            "count": 9,
-            "day": "2026-12-31",
-            "alerts": [
-              "本轮读取失败"
-            ],
-            "failures": 1,
+            "count": 0,
+            "day": "2027-01-01",
+            "alerts": [],
+            "failures": 0,
             "level": 4
           }
         },
@@ -4572,13 +4551,13 @@
           "total": 79,
           "pages": 4,
           "details": 5,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "",
           "url": "https://longsys.zhiye.com/campus/jobs",
           "matched": 0,
           "audit": {
             "count": 79,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [],
             "failures": 0,
             "level": 4
@@ -4593,7 +4572,7 @@
       "total": 26,
       "pages": 2,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://joulwatt.zhiye.com/campus/jobs",
       "matched": 1,
@@ -4604,17 +4583,17 @@
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
           "url": "https://joulwatt.zhiye.com/intern/jobs",
           "matched": 0,
           "audit": {
             "count": 1,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "本轮读取失败"
             ],
-            "failures": 1,
+            "failures": 2,
             "level": 4
           }
         },
@@ -4624,13 +4603,13 @@
           "total": 26,
           "pages": 2,
           "details": 5,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "",
           "url": "https://joulwatt.zhiye.com/campus/jobs",
           "matched": 1,
           "audit": {
             "count": 26,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [],
             "failures": 0,
             "level": 4
@@ -4640,23 +4619,30 @@
       "peak": 4
     },
     "地平线": {
-      "level": 0,
+      "level": 4,
       "read": null,
       "total": null,
-      "pages": 0,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "TimeoutError",
+      "pages": 1,
+      "details": 1,
+      "checked": "2027-01-01",
+      "error": "",
+      "examples": [
+        {
+          "url": "https://wecruit.hotjob.cn/SU62d915040dcad43c775ec12c/mc/detail?postId=6b1921aefb4887e021789ba7&recruitType=campus&distance=0",
+          "title": "助理实习生热招",
+          "location": "上海市"
+        }
+      ],
       "url": "https://wecruit.hotjob.cn/SU62d915040dcad43c775ec12c/mc/position/campus",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "本轮读取失败"
         ],
-        "failures": 1,
+        "failures": 2,
         "level": 4
       }
     },
@@ -4666,19 +4652,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus_apply/enflame/40892#/jobs",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "炬芯科技": {
@@ -4687,19 +4673,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://www.actions-semi.com/index.php?id=join",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "兆易创新": {
@@ -4708,19 +4694,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/gigadevice/92215#/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 1
       }
     },
@@ -4730,40 +4716,38 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://recruitment.t-head.cn/campus/home",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 5,
+        "failures": 6,
         "level": 1
       }
     },
     "晶晨半导体": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 28,
+      "total": 28,
+      "pages": 2,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://amlogicsh.zhiye.com/campus/jobs",
-      "matched": 0,
+      "matched": 2,
       "peak": 4,
       "audit": {
         "count": 28,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -4773,7 +4757,7 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://ymtc-campus.zhiye.com/intern/jobs",
       "matched": 0,
@@ -4784,18 +4768,18 @@
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
           "url": "https://ymtc-campus.zhiye.com/intern/jobs",
           "matched": 0,
           "audit": {
             "count": 0,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "连续至少三次跨日采集失败",
               "本轮读取失败"
             ],
-            "failures": 13,
+            "failures": 14,
             "level": 1
           }
         },
@@ -4805,62 +4789,58 @@
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
           "url": "https://ymtc-campus.zhiye.com/campus/jobs",
           "matched": 0,
           "audit": {
             "count": 0,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "连续至少三次跨日采集失败",
               "本轮读取失败"
             ],
-            "failures": 14
+            "failures": 15
           }
         }
       ],
       "peak": 1
     },
     "长鑫存储": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 200,
+      "total": 200,
+      "pages": 10,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://cxmt.zhiye.com/campus/jobs",
-      "matched": 0,
+      "matched": 3,
       "peak": 4,
       "audit": {
-        "count": 0,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "count": 200,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
     "黑芝麻智能": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 1,
+      "read": 0,
+      "total": 0,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://bsthr.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 1
       }
     },
@@ -4870,19 +4850,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/metax-tech/58131#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 71,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -4892,19 +4872,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/rongpai/96314#/jobs",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "艾为电子": {
@@ -4913,61 +4893,57 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://awinic.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 13,
+        "failures": 14,
         "level": 1
       }
     },
     "上海微电子": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 25,
+      "total": 25,
+      "pages": 2,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://smee.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 25,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
     "睿创微纳": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 4,
+      "read": 11,
+      "total": 11,
       "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://raytrontek.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 11,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -4977,19 +4953,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/semitronix/140043#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 69,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -4999,19 +4975,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://www.fmsh.com/school/",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "新凯来": {
@@ -5020,40 +4996,47 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 403",
       "url": "https://career.sicarrier.com/#/campus",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "匠芯创科技": {
-      "level": 0,
+      "level": 4,
       "read": null,
       "total": null,
-      "pages": 0,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "规则未放行或不可读",
+      "pages": 1,
+      "details": 1,
+      "checked": "2027-01-01",
+      "error": "",
+      "examples": [
+        {
+          "url": "https://www.artinchip.com/Join-Us",
+          "title": "IC数字电路工程师",
+          "location": "珠海/广州"
+        }
+      ],
       "url": "https://www.artinchip.com/Join-Us",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -5063,19 +5046,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "Error",
       "url": "https://www.lisuantech.com/join-us/school.html",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "MPS芯源系统": {
@@ -5084,19 +5067,19 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.monolithicpower.cn/cn/about-mps/careers/cn-hire.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14,
+        "failures": 15,
         "level": 1
       }
     },
@@ -5106,14 +5089,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://jobs.bitmain.com.cn/students",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -5125,14 +5108,14 @@
       "total": 24,
       "pages": 2,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://innosilicon.zhiye.com/campus/jobs",
       "matched": 3,
       "peak": 4,
       "audit": {
         "count": 24,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -5144,14 +5127,14 @@
       "total": null,
       "pages": 1,
       "details": 7,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.onmicro.com.cn/xyzp/230.html",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 7,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -5163,60 +5146,58 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://telink.m.zhiye.com/#/jobs?jc=2",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "北方华创": {
       "level": 0,
       "read": null,
       "total": null,
-      "pages": 0,
+      "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
-      "error": "TimeoutError",
+      "checked": "2027-01-01",
+      "error": "未核实招聘入口",
       "url": "https://www.naura.com/join/index.html",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "南芯科技": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 115,
+      "total": 115,
+      "pages": 6,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://nanxin.zhiye.com/campus/jobs",
-      "matched": 0,
+      "matched": 2,
       "peak": 4,
       "audit": {
         "count": 115,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -5226,19 +5207,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/ti/143986",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 1
       }
     },
@@ -5248,39 +5229,37 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未核实招聘入口",
       "url": "https://smartlogictech.jobs.feishu.cn/referral/campus/position/",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "豪威集团": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 64,
+      "total": 64,
+      "pages": 4,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://ovt-omnivision.zhiye.com/campus/jobs",
-      "matched": 0,
+      "matched": 6,
       "peak": 4,
       "audit": {
         "count": 64,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -5290,60 +5269,73 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://campus.51job.com/nxp/graduates.html",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "云天励飞": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 4,
+      "read": 14,
+      "total": 14,
       "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "details": 4,
+      "checked": "2027-01-01",
+      "error": "",
+      "examples": [
+        {
+          "url": "https://intellif.zhiye.com/campus/detail?jobAdId=c0534c11-0374-49b7-8f14-05f73876c53c",
+          "title": "27届校招-AI建模工程师(J10883)",
+          "location": "上海市,陕西省·西安市,江苏省·南京市"
+        },
+        {
+          "url": "https://intellif.zhiye.com/campus/detail?jobAdId=802354eb-3b09-4df5-a2e6-5db3190aac60",
+          "title": "27届校招-核设计工程师(J10888)",
+          "location": "广东省·深圳市,上海市,陕西省·西安市,江苏省·南京市"
+        },
+        {
+          "url": "https://intellif.zhiye.com/campus/detail?jobAdId=a7a69d74-ac02-46b8-84d7-05072973a7ff",
+          "title": "27届校招-数字后端设计工程师-深圳/西安/上海(J10778)",
+          "location": "广东省·深圳市,陕西省·西安市,上海市"
+        }
+      ],
       "url": "https://intellif.zhiye.com/campus/jobs",
-      "matched": 0,
+      "matched": 2,
       "peak": 4,
       "audit": {
         "count": 14,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
     "重庆芯联微电子": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 21,
+      "total": 21,
+      "pages": 2,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://xlmec.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 21,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -5353,14 +5345,14 @@
       "total": null,
       "pages": 1,
       "details": 13,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.bluetrum.com/joinus/show.php?id=70",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 13,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -5372,7 +5364,7 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://szssmec1.zhiye.com/intern/jobs",
       "matched": 0,
@@ -5383,18 +5375,18 @@
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
           "url": "https://szssmec1.zhiye.com/intern/jobs",
           "matched": 0,
           "audit": {
             "count": 4,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "连续至少三次跨日采集失败",
               "本轮读取失败"
             ],
-            "failures": 14
+            "failures": 15
           }
         },
         {
@@ -5403,41 +5395,48 @@
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
           "url": "https://szssmec1.zhiye.com/campus/jobs",
           "matched": 0,
           "audit": {
             "count": 0,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "连续至少三次跨日采集失败",
               "本轮读取失败"
             ],
-            "failures": 14
+            "failures": 15
           }
         }
       ],
       "peak": 4
     },
     "裕太微电子": {
-      "level": 0,
+      "level": 4,
       "read": null,
       "total": null,
-      "pages": 0,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "TimeoutError",
+      "pages": 1,
+      "details": 1,
+      "checked": "2027-01-01",
+      "error": "",
+      "examples": [
+        {
+          "url": "https://www.motor-comm.com/join/campus-recruitment",
+          "title": "模拟版图工程师【2026届】",
+          "location": "济南"
+        }
+      ],
       "url": "https://www.motor-comm.com/join/campus-recruitment",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "本轮读取失败"
         ],
-        "failures": 1,
+        "failures": 2,
         "level": 4
       }
     },
@@ -5447,41 +5446,41 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/huahong/78009#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 81,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
     "德明利": {
-      "level": 0,
+      "level": 1,
       "read": null,
       "total": null,
-      "pages": 0,
+      "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
-      "error": "规则未放行或不可读",
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://www.twsc.com.cn/job/index.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "芯行纪": {
@@ -5490,19 +5489,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 403",
       "url": "https://www.xtimes-da.com/index.php/Mobile?a=page&p=joinus_school",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "盛科通信": {
@@ -5511,76 +5510,74 @@
       "total": 14,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://centec.zhiye.com/campus/jobs",
       "matched": 1,
       "peak": 4,
       "audit": {
         "count": 14,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
       }
     },
     "鹏芯微": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 21,
+      "total": 21,
+      "pages": 2,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://career.pxwsemi.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 21,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
     "卓胜微电子": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 64,
+      "total": 64,
+      "pages": 4,
+      "details": 5,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://maxscend.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 64,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
     "曦望Sunrise": {
-      "level": 4,
-      "read": 25,
-      "total": 25,
-      "pages": 3,
-      "details": 5,
-      "checked": "2026-12-31",
+      "level": 1,
+      "read": 0,
+      "total": 0,
+      "pages": 1,
+      "details": 0,
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://jobs.sunrise-ai.com/campus/position/list",
-      "matched": 5,
+      "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 25,
-        "day": "2026-12-31",
-        "alerts": [],
+        "count": 0,
+        "day": "2027-01-01",
+        "alerts": [
+          "可读职位数下降至少一半"
+        ],
         "failures": 0,
         "level": 4
       }
@@ -5591,19 +5588,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/corerain/100220#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 5,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -5613,37 +5610,35 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://campushr.hikvision.com/",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
       }
     },
     "大华股份": {
-      "level": 0,
-      "read": null,
-      "total": null,
-      "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "level": 4,
+      "read": 129,
+      "total": 129,
+      "pages": 7,
+      "details": 4,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://dahua1.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 128,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "count": 129,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -5653,19 +5648,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus_apply/orbbec/2679#/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 1
       }
     },
@@ -5675,14 +5670,14 @@
       "total": 8,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://ponyai.jobs.feishu.cn/ponycampus/position",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 8,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -5694,19 +5689,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus_apply/jingchi/2137#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 126,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -5716,14 +5711,14 @@
       "total": 35,
       "pages": 4,
       "details": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://momenta.jobs.feishu.cn/campus/position",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 35,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -5731,18 +5726,18 @@
     },
     "蔚来": {
       "level": 4,
-      "read": 584,
-      "total": 584,
-      "pages": 59,
+      "read": 563,
+      "total": 563,
+      "pages": 57,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://nio.jobs.feishu.cn/campus/position",
       "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 584,
-        "day": "2026-12-31",
+        "count": 563,
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -5754,19 +5749,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://join.qq.com/",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "百度": {
@@ -5775,19 +5770,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "跨域跳转",
       "url": "https://talent.baidu.com/jobs/index",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "OPPO": {
@@ -5796,35 +5791,35 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://careers.oppo.com/university/oppo/recruitment/post",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "小鹏汽车": {
       "level": 4,
-      "read": 361,
-      "total": 361,
-      "pages": 37,
+      "read": 360,
+      "total": 360,
+      "pages": 36,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://xiaopeng.jobs.feishu.cn/398875/position",
       "matched": 4,
       "peak": 4,
       "audit": {
-        "count": 361,
-        "day": "2026-12-31",
+        "count": 360,
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -5836,19 +5831,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/robosense/69887#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 61,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -5858,14 +5853,14 @@
       "total": 148,
       "pages": 15,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://kwh0jtf778.jobs.feishu.cn/229043/position/list",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 148,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -5877,40 +5872,38 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/whfhtx/73922#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 37,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
     "中电36所": {
-      "level": 0,
-      "read": null,
-      "total": null,
+      "level": 4,
+      "read": 4,
+      "total": 4,
       "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "未读取到正文",
+      "details": 4,
+      "checked": "2027-01-01",
+      "error": "",
       "url": "https://cetc36.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 4,
-        "day": "2026-12-31",
-        "alerts": [
-          "本轮读取失败"
-        ],
-        "failures": 1,
+        "day": "2027-01-01",
+        "alerts": [],
+        "failures": 0,
         "level": 4
       }
     },
@@ -5920,18 +5913,18 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://huace.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 32,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "本轮读取失败"
         ],
-        "failures": 1,
+        "failures": 2,
         "level": 4
       }
     },
@@ -5941,19 +5934,19 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://td-tech.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 48,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "海格通信": {
@@ -5962,18 +5955,18 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://haige.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 19,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "本轮读取失败"
         ],
-        "failures": 1,
+        "failures": 2,
         "level": 4
       }
     },
@@ -5983,18 +5976,18 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://eoptolink.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 38,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "本轮读取失败"
         ],
-        "failures": 1,
+        "failures": 2,
         "level": 4
       }
     },
@@ -6004,19 +5997,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/ruijie/136206#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 10,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -6026,37 +6019,39 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/hq/44757#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 51,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
     "中科曙光": {
-      "level": 3,
-      "read": 75,
-      "total": 75,
-      "pages": 4,
+      "level": 2,
+      "read": 3,
+      "total": 3,
+      "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://sugon.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 3,
       "audit": {
-        "count": 75,
-        "day": "2026-12-31",
-        "alerts": [],
+        "count": 3,
+        "day": "2027-01-01",
+        "alerts": [
+          "可读职位数下降至少一半"
+        ],
         "failures": 0,
         "level": 3
       }
@@ -6067,18 +6062,18 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://fibocom.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 1,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "本轮读取失败"
         ],
-        "failures": 1,
+        "failures": 2,
         "level": 4
       }
     },
@@ -6088,35 +6083,35 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://cictmobile.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 53,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "本轮读取失败"
         ],
-        "failures": 1,
+        "failures": 2,
         "level": 4
       }
     },
     "德赛西威": {
       "level": 3,
-      "read": 121,
-      "total": 121,
-      "pages": 13,
+      "read": 79,
+      "total": 79,
+      "pages": 8,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://yesv-desaysv.jobs.feishu.cn/campus/position/list",
       "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 121,
-        "day": "2026-12-31",
+        "count": 79,
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6128,19 +6123,19 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "官网维护中",
       "url": "https://wecruit.hotjob.cn/SU62dfba912f9d2438100f9a1d/pb/school.html",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "中电52所": {
@@ -6149,14 +6144,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://wecruit.hotjob.cn/SU62feff93bef57c3179e09a34/pb/school.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -6168,35 +6163,37 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://career.honor.com/SU60eea919bef57c1023f6fe78/pb/school.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
       }
     },
     "vivo": {
-      "level": 4,
-      "read": 27,
-      "total": 27,
-      "pages": 2,
-      "details": 5,
-      "checked": "2026-12-31",
-      "error": "",
+      "level": 0,
+      "read": null,
+      "total": null,
+      "pages": 1,
+      "details": 0,
+      "checked": "2027-01-01",
+      "error": "未读取到正文",
       "url": "https://hr-campus.vivo.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 27,
-        "day": "2026-12-31",
-        "alerts": [],
-        "failures": 0,
+        "day": "2027-01-01",
+        "alerts": [
+          "本轮读取失败"
+        ],
+        "failures": 1,
         "level": 4
       }
     },
@@ -6206,37 +6203,39 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://career.h3c.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 81,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "京东方": {
-      "level": 1,
-      "read": 0,
-      "total": 0,
+      "level": 0,
+      "read": null,
+      "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
-      "error": "",
+      "checked": "2027-01-01",
+      "error": "未读取到正文",
       "url": "https://campus.boe.com/campus/jobs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
-        "alerts": [],
-        "failures": 0,
+        "day": "2027-01-01",
+        "alerts": [
+          "本轮读取失败"
+        ],
+        "failures": 1,
         "level": 1
       }
     },
@@ -6246,14 +6245,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://career.xfusion.com/OfficialPortal/#/campusList?subChannel=1",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -6265,14 +6264,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://hr.tp-link.com.cn/",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -6284,14 +6283,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://careers.aliyun.com/campus/home",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -6303,14 +6302,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.yitutech.com/cn/join-us",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -6322,14 +6321,14 @@
       "total": 21,
       "pages": 2,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://siglent.zhiye.com/campus/jobs",
       "matched": 1,
       "peak": 4,
       "audit": {
         "count": 21,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6341,19 +6340,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://zpxz.hytera.com/",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "理想汽车": {
@@ -6362,19 +6361,19 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未核实招聘入口",
       "url": "https://li.jobs.feishu.cn/referral/campus/position",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "瑞声科技": {
@@ -6383,14 +6382,14 @@
       "total": 0,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://talent.aactechnologies.com/campus/position/list",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6402,14 +6401,14 @@
       "total": 57,
       "pages": 3,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://luxshare-tech.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 57,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6421,45 +6420,38 @@
       "total": 7,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://qcraft.jobs.feishu.cn/campus/position",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 7,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
       }
     },
     "歌尔股份": {
-      "level": 4,
+      "level": 0,
       "read": null,
       "total": null,
-      "pages": 1,
-      "details": 1,
-      "checked": "2026-12-31",
-      "error": "",
-      "examples": [
-        {
-          "url": "https://wecruit.hotjob.cn/SU63c50f8b0dcad47488052192/mc/position/campus",
-          "title": "2027届校招-结构研发岗（精英、歌尔之翼）(048756)",
-          "location": "东莞市、济南市、嘉兴市、青岛市、上海市、深圳市、潍坊市、威海市"
-        }
-      ],
+      "pages": 0,
+      "details": 0,
+      "checked": "2027-01-01",
+      "error": "TimeoutError",
       "url": "https://wecruit.hotjob.cn/SU63c50f8b0dcad47488052192/mc/position/campus",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 9,
+        "failures": 10,
         "level": 4
       }
     },
@@ -6469,14 +6461,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://talent.lenovo.com.cn/position",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -6488,14 +6480,14 @@
       "total": 0,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://we.zyt.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6507,14 +6499,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://foxconn.hotjob.cn/wt/Foxconn/web/index/CompFoxconnPagerecruit_School",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -6526,34 +6518,36 @@
       "total": 141,
       "pages": 15,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://thundersoft.jobs.feishu.cn/campus/position",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 141,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
       }
     },
     "迈瑞医疗": {
-      "level": 4,
-      "read": 66,
-      "total": 66,
-      "pages": 4,
-      "details": 5,
-      "checked": "2026-12-31",
+      "level": 1,
+      "read": 0,
+      "total": 0,
+      "pages": 1,
+      "details": 0,
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://mindray.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 66,
-        "day": "2026-12-31",
-        "alerts": [],
+        "count": 0,
+        "day": "2027-01-01",
+        "alerts": [
+          "可读职位数下降至少一半"
+        ],
         "failures": 0,
         "level": 4
       }
@@ -6564,19 +6558,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 403",
       "url": "https://www.naruida.com/linian_1/5.html",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "华睿科技": {
@@ -6585,14 +6579,14 @@
       "total": 59,
       "pages": 3,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://irayple.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 59,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6604,19 +6598,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/grgbanking/39448#/jobs",
       "matched": 0,
       "peak": 3,
       "audit": {
         "count": 34,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 3
       }
     },
@@ -6626,19 +6620,19 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未核实招聘入口",
       "url": "https://www.loongson.cn/application/list?id=43",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "海光信息": {
@@ -6647,19 +6641,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/hygon/169939#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 18,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -6669,19 +6663,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "仅企业主页",
       "url": "https://www.nucleisys.com/",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "赛昉科技": {
@@ -6690,7 +6684,7 @@
       "total": null,
       "pages": 1,
       "details": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "examples": [
         {
@@ -6704,7 +6698,7 @@
       "peak": 4,
       "audit": {
         "count": 17,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6716,19 +6710,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/iluvatar/44785#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 12,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -6738,7 +6732,7 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://kunlunxin1.zhiye.com/custom/shixisheng?hideAll=true",
       "matched": 0,
@@ -6749,18 +6743,18 @@
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
           "url": "https://kunlunxin1.zhiye.com/custom/shixisheng?hideAll=true",
           "matched": 0,
           "audit": {
             "count": 9,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "连续至少三次跨日采集失败",
               "本轮读取失败"
             ],
-            "failures": 14
+            "failures": 15
           }
         },
         {
@@ -6769,18 +6763,18 @@
           "total": null,
           "pages": 1,
           "details": 0,
-          "checked": "2026-12-31",
+          "checked": "2027-01-01",
           "error": "未读取到正文",
           "url": "https://kunlunxin1.zhiye.com/custom/xiaoyuan?hideAll=true",
           "matched": 0,
           "audit": {
             "count": 0,
-            "day": "2026-12-31",
+            "day": "2027-01-01",
             "alerts": [
               "连续至少三次跨日采集失败",
               "本轮读取失败"
             ],
-            "failures": 13,
+            "failures": 14,
             "level": 1
           }
         }
@@ -6793,19 +6787,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://www.unisoc.com/cn/about/join-us",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "翱捷科技": {
@@ -6814,19 +6808,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/asrmicro/71887#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 16,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -6836,19 +6830,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "仅企业主页",
       "url": "https://www.eigencomm.com/",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "芯翼信息": {
@@ -6857,14 +6851,14 @@
       "total": null,
       "pages": 1,
       "details": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.xinyisemi.com/cn/about-us/recruitment-position",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 1,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6876,19 +6870,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/semidrive/42941#/jobs",
       "matched": 0,
       "peak": 2,
       "audit": {
         "count": 8,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 2
       }
     },
@@ -6898,19 +6892,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://zhaopin.axera-tech.com/home",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "后摩智能": {
@@ -6919,14 +6913,14 @@
       "total": 10,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://houmo.jobs.feishu.cn/campus/position/list",
       "matched": 2,
       "peak": 4,
       "audit": {
         "count": 10,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6938,40 +6932,33 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.x-epic.com/index.html#/zh/joinUs",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
       }
     },
     "华大九天": {
-      "level": 4,
+      "level": 1,
       "read": null,
       "total": null,
       "pages": 1,
-      "details": 1,
-      "checked": "2026-12-31",
+      "details": 0,
+      "checked": "2027-01-01",
       "error": "",
-      "examples": [
-        {
-          "url": "https://www.empyrean.com.cn/article/job-list.html",
-          "title": "软件开发工程师（时序分析）",
-          "location": "北京，成都，上海，深圳"
-        }
-      ],
       "url": "https://www.empyrean.com.cn/article/job-list.html",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -6983,14 +6970,14 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://job.byd.com/portal/pc/#/school/home",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 1
@@ -7002,19 +6989,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 131,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -7024,35 +7011,37 @@
       "total": 343,
       "pages": 35,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://agirobot.jobs.feishu.cn/campusrecruitment/position",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 343,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
       }
     },
     "汇川技术": {
-      "level": 4,
-      "read": 297,
-      "total": 297,
-      "pages": 15,
-      "details": 4,
-      "checked": "2026-12-31",
-      "error": "",
+      "level": 0,
+      "read": null,
+      "total": null,
+      "pages": 0,
+      "details": 0,
+      "checked": "2027-01-01",
+      "error": "TimeoutError",
       "url": "https://recruit.inovance.com/#/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 297,
-        "day": "2026-12-31",
-        "alerts": [],
-        "failures": 0,
+        "day": "2027-01-01",
+        "alerts": [
+          "本轮读取失败"
+        ],
+        "failures": 1,
         "level": 4
       }
     },
@@ -7062,14 +7051,14 @@
       "total": 59,
       "pages": 3,
       "details": 4,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://yealink.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 59,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7081,35 +7070,35 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "未读取到正文",
       "url": "https://united-imaging.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 141,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "海信集团": {
       "level": 4,
-      "read": 82,
-      "total": 82,
-      "pages": 5,
+      "read": 68,
+      "total": 68,
+      "pages": 4,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://jobs.hisense.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 82,
-        "day": "2026-12-31",
+        "count": 68,
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7121,14 +7110,14 @@
       "total": 140,
       "pages": 14,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://arashivision.jobs.feishu.cn/campus/position/list",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 140,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7140,38 +7129,45 @@
       "total": 152,
       "pages": 8,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://transsion.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 152,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
       }
     },
     "TCL华星": {
-      "level": 0,
+      "level": 4,
       "read": null,
       "total": null,
-      "pages": 0,
-      "details": 0,
-      "checked": "2026-12-31",
-      "error": "TimeoutError",
+      "pages": 1,
+      "details": 1,
+      "checked": "2027-01-01",
+      "error": "",
+      "examples": [
+        {
+          "url": "https://wecruit.hotjob.cn/SU6491506a2f9d24316e91b81b/mc/detail?postId=6a8e60aa4315481304d5221d&recruitType=campus&distance=0",
+          "title": "供应链管培生（订单/计划/物控方向）热招",
+          "location": "惠州市"
+        }
+      ],
       "url": "https://wecruit.hotjob.cn/SU6491506a2f9d24316e91b81b/mc/position/campus",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 11,
+        "failures": 12,
         "level": 4
       }
     },
@@ -7181,14 +7177,14 @@
       "total": null,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://zhaopin.kaifa.cn/Campus/Positions",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 8,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7200,14 +7196,14 @@
       "total": 1,
       "pages": 2,
       "details": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://streamax.zhiye.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 1,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7219,14 +7215,14 @@
       "total": 102,
       "pages": 6,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://vital.zhiye.com/campus/jobs",
       "matched": 3,
       "peak": 4,
       "audit": {
         "count": 102,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7238,14 +7234,14 @@
       "total": null,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://recruit.sinovatio.com/positions",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 6,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7257,14 +7253,14 @@
       "total": 7,
       "pages": 1,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://job.sdmctech.com/campus/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 7,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7276,14 +7272,14 @@
       "total": 36,
       "pages": 2,
       "details": 5,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://sznari.zhiye.com/campus/jobs",
       "matched": 1,
       "peak": 4,
       "audit": {
         "count": 36,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7295,19 +7291,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/deeproute/145894#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 5,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
@@ -7317,41 +7313,40 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "HTTP 405",
       "url": "https://app.mokahr.com/campus-recruitment/anlogic/46366#/jobs",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 43,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 4
       }
     },
     "乐鑫科技": {
-      "level": 1,
-      "read": null,
-      "total": 74,
+      "level": 4,
+      "read": 4,
+      "total": 83,
       "pages": 1,
-      "details": 0,
-      "checked": "2026-12-31",
+      "details": 4,
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.espressif.com/zh-hans/join-us/job-search?field_job_classification_tid%5B0%5D=2575",
       "matched": 0,
       "peak": 4,
       "audit": {
-        "count": 8,
-        "day": "2026-12-31",
+        "count": 4,
+        "day": "2027-01-01",
         "alerts": [
-          "连续至少三次跨日采集失败",
-          "本轮读取失败"
+          "疑似漏页，读取 4/83"
         ],
-        "failures": 8,
+        "failures": 0,
         "level": 4
       }
     },
@@ -7361,19 +7356,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://careers.smics.com/Recruitment/job/searchJob.action",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     },
     "上海贝岭": {
@@ -7382,14 +7377,14 @@
       "total": null,
       "pages": 1,
       "details": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.belling.com.cn/recruitment.html",
       "matched": 0,
       "peak": 4,
       "audit": {
         "count": 1,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [],
         "failures": 0,
         "level": 4
@@ -7401,19 +7396,19 @@
       "total": null,
       "pages": 1,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "",
       "url": "https://www.silan.com.cn/about/campus.html",
       "matched": 0,
       "peak": 1,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 10,
+        "failures": 11,
         "level": 1
       }
     },
@@ -7423,19 +7418,19 @@
       "total": null,
       "pages": 0,
       "details": 0,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "error": "规则未放行或不可读",
       "url": "https://www.microchip.com/en-us/about/careers/intern-and-graduate-programs",
       "matched": 0,
       "peak": 0,
       "audit": {
         "count": 0,
-        "day": "2026-12-31",
+        "day": "2027-01-01",
         "alerts": [
           "连续至少三次跨日采集失败",
           "本轮读取失败"
         ],
-        "failures": 14
+        "failures": 15
       }
     }
   },
@@ -8006,7 +8001,7 @@
         "published": "",
         "deadline": "",
         "url": "https://jobs.sunrise-ai.com/campus/position/7674623568772270399/detail",
-        "ended": false
+        "ended": true
       },
       "bfd9fb084e54d1c2b696": {
         "company": "曦望Sunrise",
@@ -8051,7 +8046,7 @@
         "published": "",
         "deadline": "",
         "url": "https://jobs.sunrise-ai.com/campus/position/7674623661764888895/detail",
-        "ended": false
+        "ended": true
       },
       "bd8a528e39c4a5d72c6e": {
         "company": "小鹏汽车",
@@ -8459,6 +8454,24 @@
         "title": "27届秋招-GPU建模工程师",
         "diff": "",
         "url": "https://jobs.sunrise-ai.com/campus/position/7674619464089192723/detail"
+      },
+      {
+        "day": "2027-01-01",
+        "track": "graduates",
+        "event": "下架",
+        "company": "曦望Sunrise",
+        "title": "27届秋招-数字验证工程师",
+        "diff": "",
+        "url": "https://jobs.sunrise-ai.com/campus/position/7674623661764888895/detail"
+      },
+      {
+        "day": "2027-01-01",
+        "track": "graduates",
+        "event": "下架",
+        "company": "曦望Sunrise",
+        "title": "27届秋招-数字芯片设计工程师",
+        "diff": "",
+        "url": "https://jobs.sunrise-ai.com/campus/position/7674623568772270399/detail"
       }
     ],
     "evidence": {
@@ -8478,7 +8491,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": [
           "新增"
@@ -8500,7 +8514,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8550,7 +8565,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8565,7 +8581,8 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8584,7 +8601,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8628,7 +8646,8 @@
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-30"
+          "2026-12-30",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8647,7 +8666,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": [
           "新增"
@@ -8668,7 +8688,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": [
           "下架"
@@ -8688,7 +8709,8 @@
           "2026-12-27",
           "2026-12-28",
           "2026-12-29",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8725,7 +8747,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8743,7 +8766,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8760,7 +8784,8 @@
           "2026-12-28",
           "2026-12-29",
           "2026-12-30",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": [
           "新增"
@@ -8777,7 +8802,8 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-29",
-          "2026-12-31"
+          "2026-12-31",
+          "2027-01-01"
         ],
         "events": []
       },
@@ -8815,7 +8841,8 @@
           "2026-12-24",
           "2026-12-25",
           "2026-12-28",
-          "2026-12-30"
+          "2026-12-30",
+          "2027-01-01"
         ],
         "events": [
           "新增"
@@ -8831,7 +8858,8 @@
           "2026-12-26",
           "2026-12-27",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2027-01-01"
         ],
         "events": []
       }
@@ -9048,15 +9076,15 @@
   },
   "health": {
     "华为海思": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "字节跳动": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 4,
@@ -9064,30 +9092,30 @@
       "projects": []
     },
     "睿思芯科": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "清微智能": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
-      "count": 49,
+      "count": 44,
       "projects": []
     },
     "云豹智能": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "芯网动力": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "摩尔线程": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9095,23 +9123,23 @@
       "projects": []
     },
     "中兴微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 106,
       "projects": []
     },
     "瑞芯微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "芯海科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9119,7 +9147,7 @@
       "projects": []
     },
     "星宸科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9127,31 +9155,31 @@
       "projects": []
     },
     "汇顶科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "紫光同创": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "大普微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 8,
       "projects": []
     },
     "国民技术": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9159,38 +9187,38 @@
       "projects": []
     },
     "大疆": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 4,
       "projects": []
     },
     "爱协生": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "敦泰科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "元始智能": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "一生一芯": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "联发科": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "疑似漏页，读取 0/5"
       ],
@@ -9199,20 +9227,20 @@
       "projects": []
     },
     "芯原股份": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "国芯微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
-      "count": 0,
+      "count": 10,
       "projects": []
     },
     "华创微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9220,7 +9248,7 @@
       "projects": []
     },
     "帝奥微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9228,23 +9256,19 @@
       "projects": []
     },
     "兆芯": {
-      "day": "2026-12-31",
-      "alerts": [
-        "本轮读取失败"
-      ],
-      "failures": 2,
+      "day": "2027-01-01",
+      "alerts": [],
+      "failures": 0,
       "level": 1,
       "projects": []
     },
     "奕斯伟": {
-      "day": "2026-12-31",
-      "alerts": [
-        "本轮读取失败"
-      ],
-      "failures": 2
+      "day": "2027-01-01",
+      "alerts": [],
+      "failures": 0
     },
     "纽创信安": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9252,66 +9276,65 @@
       "projects": []
     },
     "Apple": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "Arm": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "新思科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "AMD": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "瑞萨电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "高通": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "量旋科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 4
     },
     "安克创新": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
-        "疑似漏页，读取 21/22",
         "2 条宽泛实习标题需复核关键词"
       ],
       "failures": 0,
       "level": 4,
-      "count": 21,
+      "count": 22,
       "projects": []
     },
     "小米集团": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "5 条宽泛实习标题需复核关键词"
       ],
@@ -9321,106 +9344,106 @@
       "projects": []
     },
     "经纬恒润": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 4
     },
     "英伟达": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "Cadence": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "Marvell": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "中科寒武纪": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 58,
       "projects": []
     },
     "壁仞科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 44,
       "projects": []
     },
     "思特威": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 74,
       "projects": []
     },
     "中兴通讯": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 101,
       "projects": []
     },
     "行芯科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 4,
       "projects": []
     },
     "珠海全志科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 1,
       "count": 0,
       "projects": []
     },
     "恒玄科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9428,7 +9451,7 @@
       "projects": []
     },
     "佰维存储": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 1,
@@ -9436,7 +9459,7 @@
       "projects": []
     },
     "得一微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9444,7 +9467,7 @@
       "projects": []
     },
     "江波龙": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9452,7 +9475,7 @@
       "projects": []
     },
     "杰华特微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9460,44 +9483,44 @@
       "projects": []
     },
     "地平线": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "燧原科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "炬芯科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "兆易创新": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 1,
       "count": 0,
       "projects": []
     },
     "阿里平头哥": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "晶晨半导体": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9505,7 +9528,7 @@
       "projects": []
     },
     "长江存储": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 1,
@@ -9513,7 +9536,7 @@
       "projects": []
     },
     "长鑫存储": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9521,7 +9544,7 @@
       "projects": []
     },
     "黑芝麻智能": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 1,
@@ -9529,26 +9552,26 @@
       "projects": []
     },
     "沐曦股份": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 71,
       "projects": []
     },
     "荣湃半导体": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "艾为电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 1,
@@ -9556,7 +9579,7 @@
       "projects": []
     },
     "上海微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9564,7 +9587,7 @@
       "projects": []
     },
     "睿创微纳": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9572,59 +9595,59 @@
       "projects": []
     },
     "广立微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 69,
       "projects": []
     },
     "复旦微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "新凯来": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "匠芯创科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "本轮读取失败"
       ],
-      "failures": 1
+      "failures": 2
     },
     "砺算科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "MPS芯源系统": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "比特大陆": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "芯动科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9632,25 +9655,25 @@
       "projects": []
     },
     "昂瑞微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "泰凌微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "北方华创": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "南芯科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9658,22 +9681,22 @@
       "projects": []
     },
     "德州仪器": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10
+      "failures": 11
     },
     "思朗科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 1,
       "projects": []
     },
     "豪威集团": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9681,15 +9704,15 @@
       "projects": []
     },
     "恩智浦": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "云天励飞": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9697,7 +9720,7 @@
       "projects": []
     },
     "重庆芯联微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9705,12 +9728,12 @@
       "projects": []
     },
     "中科蓝讯": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "深圳国微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9720,35 +9743,33 @@
       ]
     },
     "裕太微电子": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "华虹集团": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 81,
       "projects": []
     },
     "德明利": {
-      "day": "2026-12-31",
-      "alerts": [
-        "本轮读取失败"
-      ],
-      "failures": 1
+      "day": "2027-01-01",
+      "alerts": [],
+      "failures": 0
     },
     "芯行纪": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "盛科通信": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9756,7 +9777,7 @@
       "projects": []
     },
     "鹏芯微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9764,58 +9785,62 @@
       "projects": []
     },
     "卓胜微电子": {
-      "day": "2026-12-31",
-      "alerts": [],
+      "day": "2027-01-01",
+      "alerts": [
+        "3 条宽泛实习标题需复核关键词"
+      ],
       "failures": 0,
       "level": 3,
       "count": 64,
       "projects": []
     },
     "曦望Sunrise": {
-      "day": "2026-12-31",
-      "alerts": [],
+      "day": "2027-01-01",
+      "alerts": [
+        "可读职位数下降至少一半"
+      ],
       "failures": 0,
       "level": 3,
-      "count": 25,
+      "count": 0,
       "projects": []
     },
     "鲲云科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 5,
       "projects": []
     },
     "海康威视": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "大华股份": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
-      "count": 128,
+      "count": 129,
       "projects": []
     },
     "奥比中光": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 1,
       "count": 0,
       "projects": []
     },
     "小马智行": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9823,18 +9848,18 @@
       "projects": []
     },
     "文远知行": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 126,
       "projects": []
     },
     "Momenta": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9842,59 +9867,59 @@
       "projects": []
     },
     "蔚来": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "1 条宽泛实习标题需复核关键词"
       ],
       "failures": 0,
       "level": 3,
-      "count": 584,
+      "count": 563,
       "projects": [
         "b5d1ae49822b"
       ]
     },
     "腾讯": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "百度": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "OPPO": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "小鹏汽车": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
-      "count": 361,
+      "count": 360,
       "projects": []
     },
     "速腾聚创": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 4,
       "count": 61,
       "projects": []
     },
     "禾赛科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9902,18 +9927,18 @@
       "projects": []
     },
     "烽火通信": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 37,
       "projects": []
     },
     "中电36所": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -9921,7 +9946,7 @@
       "projects": []
     },
     "华测导航": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9929,17 +9954,15 @@
       "projects": []
     },
     "鼎桥通信": {
-      "day": "2026-12-31",
-      "alerts": [
-        "可读职位数下降至少一半"
-      ],
+      "day": "2027-01-01",
+      "alerts": [],
       "failures": 0,
       "level": 3,
       "count": 10,
       "projects": []
     },
     "海格通信": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9947,7 +9970,7 @@
       "projects": []
     },
     "成都新易盛通信": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9955,37 +9978,39 @@
       "projects": []
     },
     "锐捷网络": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 10,
       "projects": []
     },
     "华勤": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 51,
       "projects": []
     },
     "中科曙光": {
-      "day": "2026-12-31",
-      "alerts": [],
+      "day": "2027-01-01",
+      "alerts": [
+        "可读职位数下降至少一半"
+      ],
       "failures": 0,
       "level": 3,
-      "count": 75,
+      "count": 3,
       "projects": []
     },
     "广和通": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -9993,7 +10018,7 @@
       "projects": []
     },
     "中信科移动": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10001,30 +10026,30 @@
       "projects": []
     },
     "德赛西威": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
-      "count": 121,
+      "count": 79,
       "projects": []
     },
     "光迅科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "中电52所": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "荣耀": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "vivo": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10032,7 +10057,7 @@
       "projects": []
     },
     "新华三": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10040,7 +10065,7 @@
       "projects": []
     },
     "京东方": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 1,
@@ -10048,27 +10073,27 @@
       "projects": []
     },
     "超聚变": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "TP-LINK": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "阿里云": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "依图": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "鼎阳科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10076,22 +10101,22 @@
       "projects": []
     },
     "海能达": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "理想汽车": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 1,
       "projects": []
     },
     "瑞声科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10099,7 +10124,7 @@
       "projects": []
     },
     "立讯技术": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10107,7 +10132,7 @@
       "projects": []
     },
     "轻舟智航": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10115,17 +10140,17 @@
       "projects": []
     },
     "歌尔股份": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "联想": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "卓驭": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10133,15 +10158,15 @@
       "projects": []
     },
     "富士康": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "中科创达": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10149,7 +10174,7 @@
       "projects": []
     },
     "迈瑞医疗": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10157,12 +10182,12 @@
       "projects": []
     },
     "纳睿雷达": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "华睿科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10170,99 +10195,99 @@
       "projects": []
     },
     "广电运通": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 34,
       "projects": []
     },
     "龙芯中科": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "海光信息": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 18,
       "projects": []
     },
     "赛昉科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "天数智芯": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 12,
       "projects": []
     },
     "昆仑芯": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 4
     },
     "紫光展锐": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "翱捷科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 16,
       "projects": []
     },
     "芯翼信息": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "芯驰科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 8,
       "projects": []
     },
     "爱芯元智": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "后摩智能": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -10270,33 +10295,33 @@
       "projects": []
     },
     "芯华章": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "华大九天": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "比亚迪半导体（集团入口）": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "移远通信": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 131,
       "projects": []
     },
     "智元机器人": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "1 条宽泛实习标题需复核关键词"
       ],
@@ -10306,12 +10331,12 @@
       "projects": []
     },
     "汇川技术": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "亿联网络": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10319,7 +10344,7 @@
       "projects": []
     },
     "联影": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10327,15 +10352,15 @@
       "projects": []
     },
     "海信集团": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
-      "count": 82,
+      "count": 68,
       "projects": []
     },
     "影石": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10343,7 +10368,7 @@
       "projects": []
     },
     "传音": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10351,17 +10376,17 @@
       "projects": []
     },
     "TCL华星": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "深科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "锐明技术": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10369,7 +10394,7 @@
       "projects": []
     },
     "先导科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10377,12 +10402,12 @@
       "projects": []
     },
     "中新赛克": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "华曦达": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 2,
@@ -10390,7 +10415,7 @@
       "projects": []
     },
     "长园深瑞继保": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0,
       "level": 3,
@@ -10398,62 +10423,62 @@
       "projects": []
     },
     "元戎启行": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 2,
       "count": 5,
       "projects": []
     },
     "安路科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 10,
+      "failures": 11,
       "level": 3,
       "count": 43,
       "projects": []
     },
     "乐鑫科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "中芯国际": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     },
     "上海贝岭": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "士兰微": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [],
       "failures": 0
     },
     "微芯科技": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "alerts": [
         "连续至少三次跨日采集失败",
         "本轮读取失败"
       ],
-      "failures": 14
+      "failures": 15
     }
   },
   "history": {
     "908de75f2ad7b09d7154": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "c5284beccc4bffa6",
       "ended": false,
       "event": "复查",
@@ -10467,21 +10492,21 @@
       "company": "字节跳动"
     },
     "bfe7fe2b2813f8f33a36": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "6e56e525e019242f",
       "ended": false,
       "event": "复查",
       "company": "小米集团"
     },
     "48cfbecd3c03b7e740fb": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "e3738f6802c4dd95",
       "ended": false,
       "event": "复查",
       "company": "昆仑芯"
     },
     "22034035cb671396b085": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "34f29936e7449fe9",
       "ended": false,
       "event": "复查",
@@ -10502,35 +10527,35 @@
       "company": "经纬恒润"
     },
     "d3c0ad6151e9936a889c": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "9ff6cb0aba41c91e",
       "ended": false,
       "event": "复查",
       "company": "字节跳动"
     },
     "f619b0a0c63fef9ac8b5": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "73118ef9b80d8f54",
       "ended": false,
       "event": "复查",
       "company": "字节跳动"
     },
     "17bfa3678c09c734f290": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "b70652bd86afef67",
       "ended": false,
       "event": "复查",
       "company": "字节跳动"
     },
     "9e9f5a0b16c474541964": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "5002e74e6a3c405b",
       "ended": false,
       "event": "复查",
       "company": "字节跳动"
     },
     "1f16be58adb1327ce631": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "648010f9d4d49208",
       "ended": false,
       "event": "复查",
@@ -10544,7 +10569,7 @@
       "company": "速腾聚创"
     },
     "f6bc99d2004203f6f68c": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "sig": "59d58f1ee918eb26",
       "ended": false,
       "event": "复查",
@@ -10620,7 +10645,7 @@
       "note": "",
       "date_note": "锦鲤求职标注日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "platform_url": "https://jinliqiuzhi.com/jobs/926575.html",
       "tags": [
         "Verilog"
@@ -10657,7 +10682,7 @@
       "note": "官网明确显示该职位已下线或关闭",
       "date_note": "锦鲤求职标注日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "芯片验证"
       ]
@@ -10714,7 +10739,7 @@
       "status": "待核实",
       "note": "官网职位 A168168，当地名额待核实",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "platform_url": "https://jinliqiuzhi.com/jobs/564087.html",
       "tags": [
         "RTL设计",
@@ -10820,7 +10845,7 @@
       "note": "官网实习列表，较早发布，名额待核实",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": []
     },
     {
@@ -10856,7 +10881,7 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "Verilog",
@@ -10878,7 +10903,7 @@
       "note": "",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "SystemVerilog",
@@ -10899,7 +10924,7 @@
       "note": "官网实习列表，较早发布，名额待核实",
       "date_note": "官网标注发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": []
     },
     {
@@ -10937,7 +10962,7 @@
       "status": "待核实",
       "note": "平台公开详情，实际名额待确认",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": []
     },
     {
@@ -10973,7 +10998,7 @@
       "note": "官网职位 A134911，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "AMBA",
@@ -10995,7 +11020,7 @@
       "note": "",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": []
     },
     {
@@ -11012,7 +11037,7 @@
       "note": "官网职位 A188206A，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "RTL设计",
         "微架构",
@@ -11033,7 +11058,7 @@
       "note": "官网职位 A217191A，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "微架构",
         "NoC",
@@ -11057,7 +11082,7 @@
       "note": "官网职位 A241461A，当地名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "Verilog",
         "流水线",
@@ -11102,7 +11127,7 @@
       "note": "官网详情标注实习，名额待核实",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": []
     },
     {
@@ -11119,7 +11144,7 @@
       "note": "",
       "date_note": "未公开发布日期",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "tags": [
         "低功耗设计"
       ]
@@ -11205,10 +11230,10 @@
     },
     {
       "name": "https://jobs.bytedance.com/campus/position/7628566314354051381/detail",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
       "candidates": 0,
-      "outcome": "matched"
+      "outcome": "unparsed"
     },
     {
       "name": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7695965003716004132/detail",
@@ -11408,17 +11433,17 @@
     },
     {
       "name": "兆芯",
-      "result": "无法读取：TimeoutError · 本轮读取失败",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
-      "outcome": "error"
+      "outcome": "unparsed"
     },
     {
       "name": "奕斯伟",
-      "result": "无法读取：TimeoutError · 本轮读取失败",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
-      "outcome": "error"
+      "outcome": "unparsed"
     },
     {
       "name": "纽创信安",
@@ -11443,9 +11468,9 @@
     },
     {
       "name": "新思科技",
-      "result": "读取 0 个匹配岗位，发现 9 个详情候选",
+      "result": "读取 0 个匹配岗位，发现 11 个详情候选",
       "matched": 0,
-      "candidates": 9,
+      "candidates": 11,
       "outcome": "candidates"
     },
     {
@@ -11478,7 +11503,7 @@
     },
     {
       "name": "安克创新",
-      "result": "读取 0 个匹配岗位，发现 1 个详情候选 · 疑似漏页，读取 21/22，2 条宽泛实习标题需复核关键词",
+      "result": "读取 0 个匹配岗位，发现 1 个详情候选 · 2 条宽泛实习标题需复核关键词",
       "matched": 0,
       "candidates": 1,
       "outcome": "candidates"
@@ -11512,7 +11537,7 @@
       "outcome": "unparsed"
     },
     {
-      "name": "猎聘 · MCU数字前端",
+      "name": "猎聘 · RTL设计",
       "result": "无法读取：来源拒绝访问或跳转，停止读取",
       "matched": 0,
       "candidates": 0,
@@ -11526,7 +11551,7 @@
       "outcome": "candidates"
     },
     {
-      "name": "实习僧 · 总线互连",
+      "name": "实习僧 · NoC",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
@@ -11793,7 +11818,7 @@
     },
     {
       "name": "匠芯创科技",
-      "result": "无法读取：robots 未允许或无法读取 · 本轮读取失败",
+      "result": "无法读取：URLError · 本轮读取失败",
       "matched": 0,
       "candidates": 0,
       "outcome": "error"
@@ -11926,10 +11951,10 @@
     },
     {
       "name": "德明利",
-      "result": "无法读取：robots 未允许或无法读取 · 本轮读取失败",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
-      "outcome": "error"
+      "outcome": "unparsed"
     },
     {
       "name": "芯行纪",
@@ -11954,14 +11979,14 @@
     },
     {
       "name": "卓胜微电子",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认 · 3 条宽泛实习标题需复核关键词",
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
     },
     {
       "name": "曦望Sunrise",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认 · 可读职位数下降至少一半",
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
@@ -12087,7 +12112,7 @@
     },
     {
       "name": "鼎桥通信",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认 · 可读职位数下降至少一半",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
@@ -12122,7 +12147,7 @@
     },
     {
       "name": "中科曙光",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认 · 可读职位数下降至少一半",
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
@@ -12654,9 +12679,9 @@
     },
     {
       "name": "字节跳动 · 实习专栏",
-      "result": "读取 0 个匹配岗位，发现 8 个详情候选",
+      "result": "读取 0 个匹配岗位，发现 6 个详情候选",
       "matched": 0,
-      "candidates": 8,
+      "candidates": 6,
       "outcome": "candidates"
     },
     {
@@ -12804,14 +12829,14 @@
       "outcome": "matched"
     },
     {
-      "name": "https://jobs.bytedance.com/campus/position/7628834529873381637/detail",
+      "name": "https://jobs.bytedance.com/campus/position/7597296621126273333/detail",
       "result": "读取 1 个匹配岗位，发现 0 个详情候选",
       "matched": 1,
       "candidates": 0,
       "outcome": "matched"
     },
     {
-      "name": "https://jobs.bytedance.com/campus/position/7597296621126273333/detail",
+      "name": "https://jobs.bytedance.com/campus/position/7628834529873381637/detail",
       "result": "读取 1 个匹配岗位，发现 0 个详情候选",
       "matched": 1,
       "candidates": 0,
@@ -12854,13 +12879,6 @@
     },
     {
       "name": "https://careers.arm.com/job/lund/gpu-compiler-intern/33099/102539121920",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
-      "name": "https://careers.synopsys.com/job/wuhan/lpddr-ip-design-staff-engineer/44408/103805646128",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
@@ -12923,6 +12941,27 @@
       "outcome": "unparsed"
     },
     {
+      "name": "https://careers.synopsys.com/job/wuhan/lpddr-phy-ip-verification-engineer/44408/103777668640",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/hsinchu/asic-digital-design-verification-engineer-principal-architect/44408/105274686544",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://careers.synopsys.com/job/bengaluru/lpddr-ip-design-staff-engineer/44408/103805646128",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
       "name": "https://xiaomi.jobs.f.mioffice.cn/internship/position/7687578377737750794/detail",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -12951,20 +12990,6 @@
       "outcome": "matched"
     },
     {
-      "name": "https://jobs.bytedance.com/campus/position/7592209292465998085/detail",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
-      "name": "https://jobs.bytedance.com/campus/position/7592207663335246133/detail",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
       "name": "https://jobs.bytedance.com/campus/position/7694642999108094261/detail",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -12972,25 +12997,18 @@
       "outcome": "unparsed"
     },
     {
-      "name": "https://jinliqiuzhi.com/jobs/571233.html",
+      "name": "https://jinliqiuzhi.com/jobs/1139141.html",
       "result": "读取 1 个匹配岗位，发现 0 个详情候选",
       "matched": 1,
       "candidates": 0,
       "outcome": "matched"
     },
     {
-      "name": "https://jinliqiuzhi.com/jobs/564087.html",
+      "name": "https://jinliqiuzhi.com/jobs/926575.html",
       "result": "读取 1 个匹配岗位，发现 0 个详情候选",
       "matched": 1,
       "candidates": 0,
       "outcome": "matched"
-    },
-    {
-      "name": "https://app.mokahr.com/social-recruitment/robosense/118867#/job/533040ed-76e4-4db6-937d-366b176edc76",
-      "result": "无法读取：官网未返回有效页面",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "error"
     },
     {
       "name": "https://jobs.bytedance.com/campus/position/7658211751401425205/detail",
@@ -13007,14 +13025,7 @@
       "outcome": "matched"
     },
     {
-      "name": "https://jinliqiuzhi.com/jobs/1139141.html",
-      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
-      "matched": 1,
-      "candidates": 0,
-      "outcome": "matched"
-    },
-    {
-      "name": "https://jinliqiuzhi.com/jobs/926575.html",
+      "name": "https://jinliqiuzhi.com/jobs/564087.html",
       "result": "读取 1 个匹配岗位，发现 0 个详情候选",
       "matched": 1,
       "candidates": 0,
@@ -13063,13 +13074,6 @@
       "outcome": "unparsed"
     },
     {
-      "name": "https://jinliqiuzhi.com/jobs/825866.html",
-      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
-      "matched": 0,
-      "candidates": 0,
-      "outcome": "unparsed"
-    },
-    {
       "name": "https://jinliqiuzhi.com/jobs/1043874.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
@@ -13091,20 +13095,41 @@
       "outcome": "unparsed"
     },
     {
-      "name": "https://jinliqiuzhi.com/jobs/1136981.html",
+      "name": "https://jinliqiuzhi.com/jobs/1179926.html",
       "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
       "matched": 0,
       "candidates": 0,
       "outcome": "unparsed"
     },
     {
+      "name": "https://jinliqiuzhi.com/jobs/825866.html",
+      "result": "未解析到匹配岗位；可能动态加载、列表结构变化或确无匹配，需人工确认",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "unparsed"
+    },
+    {
+      "name": "https://jinliqiuzhi.com/jobs/571233.html",
+      "result": "读取 1 个匹配岗位，发现 0 个详情候选",
+      "matched": 1,
+      "candidates": 0,
+      "outcome": "matched"
+    },
+    {
+      "name": "https://app.mokahr.com/social-recruitment/robosense/118867#/job/533040ed-76e4-4db6-937d-366b176edc76",
+      "result": "无法读取：官网未返回有效页面",
+      "matched": 0,
+      "candidates": 0,
+      "outcome": "error"
+    },
+    {
       "name": "详情上限",
       "result": "本轮仅处理前 60 个候选，其余未核实"
     }
   ],
-  "last_attempt": "2026-12-31 13:17:06",
-  "last_success": "2026-12-31 13:17:06",
+  "last_attempt": "2027-01-01 13:16:22",
+  "last_success": "2027-01-01 13:16:22",
   "new_count": 0,
-  "run_message": "本轮解析 20 条匹配记录（含重复）；新增 0 条；19 个页面解析出岗位。",
-  "deployment": "2026-12-31 13:17:06 北京时间 · 每日实习与校招复查，新增校招 0 条，复核分页与详情。 实习新增 0 条。"
+  "run_message": "本轮解析 19 条匹配记录（含重复）；新增 0 条；18 个页面解析出岗位。",
+  "deployment": "2027-01-01 13:16:22 北京时间 · 每日实习与校招复查，新增校招 0 条，复核分页与详情。 实习新增 0 条。"
 }
